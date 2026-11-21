@@ -1,0 +1,198 @@
+{
+  "version": 1,
+  "historyId": "b2622d71-dac8-475a-b993-1e55a69a3ae9",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/beat-01.jpg": {
+      "hash": "f67893134ee4174691046d1f58468b4c4c989cfe6022190459e6a06d1a3667d5",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/f6/f67893134ee4174691046d1f58468b4c4c989cfe6022190459e6a06d1a3667d5"
+    },
+    "assets/beat-02.jpg": {
+      "hash": "19d68e1f548144872e4a932974419c770b2c11f8fa1ece467c67761534f925ec",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/19/19d68e1f548144872e4a932974419c770b2c11f8fa1ece467c67761534f925ec"
+    },
+    "assets/beat-03.jpg": {
+      "hash": "b0f069a191563d90421e5fd9efd0969cb5fe8299eb9bfae613569faa4ff91922",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/b0/b0f069a191563d90421e5fd9efd0969cb5fe8299eb9bfae613569faa4ff91922"
+    },
+    "assets/beat-04.jpg": {
+      "hash": "bd87d007017601070599de7ab5fe5b068bd4345fe48dc32d3dc0c94827d3a2cc",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/bd/bd87d007017601070599de7ab5fe5b068bd4345fe48dc32d3dc0c94827d3a2cc"
+    },
+    "assets/beat-05.jpg": {
+      "hash": "ff61213009f942fbbe64c219d9ed5b6f965206724a922a57a357a53cc33654e1",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/ff/ff61213009f942fbbe64c219d9ed5b6f965206724a922a57a357a53cc33654e1"
+    },
+    "assets/beat-06.jpg": {
+      "hash": "6a365c21f4cdc7efd5fd96f1bf48dd703096207907da7937c132be04c832b020",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/6a/6a365c21f4cdc7efd5fd96f1bf48dd703096207907da7937c132be04c832b020"
+    },
+    "assets/beat-07.jpg": {
+      "hash": "4f0baae1f95f1227a240965238e4b0732b3cb6c30cd1b33bf61e36af42182d5d",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/4f/4f0baae1f95f1227a240965238e4b0732b3cb6c30cd1b33bf61e36af42182d5d"
+    },
+    "assets/beat-08.jpg": {
+      "hash": "b0f069a191563d90421e5fd9efd0969cb5fe8299eb9bfae613569faa4ff91922",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/b0/b0f069a191563d90421e5fd9efd0969cb5fe8299eb9bfae613569faa4ff91922"
+    },
+    "assets/beat-09.jpg": {
+      "hash": "038e7a39dd4b7d2156f2f2e75cab2e28cca1125e713cd9277ed6f2eda64987b6",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/03/038e7a39dd4b7d2156f2f2e75cab2e28cca1125e713cd9277ed6f2eda64987b6"
+    },
+    "assets/beat-10.jpg": {
+      "hash": "19d68e1f548144872e4a932974419c770b2c11f8fa1ece467c67761534f925ec",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/19/19d68e1f548144872e4a932974419c770b2c11f8fa1ece467c67761534f925ec"
+    },
+    "assets/beat-11.jpg": {
+      "hash": "e84b5bbb3377eae0a671490be915f1ced10d7452576f133499ec447408ee2a23",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/e8/e84b5bbb3377eae0a671490be915f1ced10d7452576f133499ec447408ee2a23"
+    },
+    "assets/beat-13.jpg": {
+      "hash": "7b463610894107eb442814d284bf23bcda36c72435270c2dc2e259b2f3183fc5",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/7b/7b463610894107eb442814d284bf23bcda36c72435270c2dc2e259b2f3183fc5"
+    },
+    "assets/beat-14.jpg": {
+      "hash": "b0f069a191563d90421e5fd9efd0969cb5fe8299eb9bfae613569faa4ff91922",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/b0/b0f069a191563d90421e5fd9efd0969cb5fe8299eb9bfae613569faa4ff91922"
+    },
+    "assets/cover-shot-00.jpg": {
+      "hash": "9e3c3b577797b828db9d0af0e19729c313fb828c0723ddb8fc3e7fc22baffff7",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/9e/9e3c3b577797b828db9d0af0e19729c313fb828c0723ddb8fc3e7fc22baffff7"
+    },
+    "assets/kuyang-adzan-agony.jpg": {
+      "hash": "4f0baae1f95f1227a240965238e4b0732b3cb6c30cd1b33bf61e36af42182d5d",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/4f/4f0baae1f95f1227a240965238e4b0732b3cb6c30cd1b33bf61e36af42182d5d"
+    },
+    "assets/kuyang-daytime-market.jpg": {
+      "hash": "038e7a39dd4b7d2156f2f2e75cab2e28cca1125e713cd9277ed6f2eda64987b6",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/03/038e7a39dd4b7d2156f2f2e75cab2e28cca1125e713cd9277ed6f2eda64987b6"
+    },
+    "assets/kuyang-flying-canopy.jpg": {
+      "hash": "b0f069a191563d90421e5fd9efd0969cb5fe8299eb9bfae613569faa4ff91922",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/b0/b0f069a191563d90421e5fd9efd0969cb5fe8299eb9bfae613569faa4ff91922"
+    },
+    "assets/kuyang-headless-body-bed.jpg": {
+      "hash": "e84b5bbb3377eae0a671490be915f1ced10d7452576f133499ec447408ee2a23",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/e8/e84b5bbb3377eae0a671490be915f1ced10d7452576f133499ec447408ee2a23"
+    },
+    "assets/kuyang-magic-oil-bottle.jpg": {
+      "hash": "ff61213009f942fbbe64c219d9ed5b6f965206724a922a57a357a53cc33654e1",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/ff/ff61213009f942fbbe64c219d9ed5b6f965206724a922a57a357a53cc33654e1"
+    },
+    "assets/kuyang-mirror-ritual.jpg": {
+      "hash": "6a365c21f4cdc7efd5fd96f1bf48dd703096207907da7937c132be04c832b020",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/6a/6a365c21f4cdc7efd5fd96f1bf48dd703096207907da7937c132be04c832b020"
+    },
+    "assets/kuyang-neck-stitch-scar.jpg": {
+      "hash": "19d68e1f548144872e4a932974419c770b2c11f8fa1ece467c67761534f925ec",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/19/19d68e1f548144872e4a932974419c770b2c11f8fa1ece467c67761534f925ec"
+    },
+    "assets/kuyang-stilt-house-crawl.jpg": {
+      "hash": "bd87d007017601070599de7ab5fe5b068bd4345fe48dc32d3dc0c94827d3a2cc",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/bd/bd87d007017601070599de7ab5fe5b068bd4345fe48dc32d3dc0c94827d3a2cc"
+    },
+    "assets/kuyang-window-night.jpg": {
+      "hash": "7b463610894107eb442814d284bf23bcda36c72435270c2dc2e259b2f3183fc5",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/7b/7b463610894107eb442814d284bf23bcda36c72435270c2dc2e259b2f3183fc5"
+    },
+    "assets/kuyang-woman-scarf.jpg": {
+      "hash": "f67893134ee4174691046d1f58468b4c4c989cfe6022190459e6a06d1a3667d5",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/f6/f67893134ee4174691046d1f58468b4c4c989cfe6022190459e6a06d1a3667d5"
+    },
+    "assets/shot-01.jpg": {
+      "hash": "f67893134ee4174691046d1f58468b4c4c989cfe6022190459e6a06d1a3667d5",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/f6/f67893134ee4174691046d1f58468b4c4c989cfe6022190459e6a06d1a3667d5"
+    },
+    "assets/shot-02.jpg": {
+      "hash": "19d68e1f548144872e4a932974419c770b2c11f8fa1ece467c67761534f925ec",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/19/19d68e1f548144872e4a932974419c770b2c11f8fa1ece467c67761534f925ec"
+    },
+    "assets/shot-03.jpg": {
+      "hash": "b0f069a191563d90421e5fd9efd0969cb5fe8299eb9bfae613569faa4ff91922",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/b0/b0f069a191563d90421e5fd9efd0969cb5fe8299eb9bfae613569faa4ff91922"
+    },
+    "assets/shot-04.jpg": {
+      "hash": "bd87d007017601070599de7ab5fe5b068bd4345fe48dc32d3dc0c94827d3a2cc",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/bd/bd87d007017601070599de7ab5fe5b068bd4345fe48dc32d3dc0c94827d3a2cc"
+    },
+    "assets/shot-05.jpg": {
+      "hash": "ff61213009f942fbbe64c219d9ed5b6f965206724a922a57a357a53cc33654e1",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/ff/ff61213009f942fbbe64c219d9ed5b6f965206724a922a57a357a53cc33654e1"
+    },
+    "assets/shot-06.jpg": {
+      "hash": "6a365c21f4cdc7efd5fd96f1bf48dd703096207907da7937c132be04c832b020",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/6a/6a365c21f4cdc7efd5fd96f1bf48dd703096207907da7937c132be04c832b020"
+    },
+    "assets/shot-07.jpg": {
+      "hash": "4f0baae1f95f1227a240965238e4b0732b3cb6c30cd1b33bf61e36af42182d5d",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/4f/4f0baae1f95f1227a240965238e4b0732b3cb6c30cd1b33bf61e36af42182d5d"
+    },
+    "assets/shot-08.jpg": {
+      "hash": "b0f069a191563d90421e5fd9efd0969cb5fe8299eb9bfae613569faa4ff91922",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/b0/b0f069a191563d90421e5fd9efd0969cb5fe8299eb9bfae613569faa4ff91922"
+    },
+    "assets/shot-09.jpg": {
+      "hash": "038e7a39dd4b7d2156f2f2e75cab2e28cca1125e713cd9277ed6f2eda64987b6",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/03/038e7a39dd4b7d2156f2f2e75cab2e28cca1125e713cd9277ed6f2eda64987b6"
+    },
+    "assets/shot-10.jpg": {
+      "hash": "19d68e1f548144872e4a932974419c770b2c11f8fa1ece467c67761534f925ec",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/19/19d68e1f548144872e4a932974419c770b2c11f8fa1ece467c67761534f925ec"
+    },
+    "assets/shot-11.jpg": {
+      "hash": "e84b5bbb3377eae0a671490be915f1ced10d7452576f133499ec447408ee2a23",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/e8/e84b5bbb3377eae0a671490be915f1ced10d7452576f133499ec447408ee2a23"
+    },
+    "assets/shot-13.jpg": {
+      "hash": "7b463610894107eb442814d284bf23bcda36c72435270c2dc2e259b2f3183fc5",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/7b/7b463610894107eb442814d284bf23bcda36c72435270c2dc2e259b2f3183fc5"
+    },
+    "assets/shot-14.jpg": {
+      "hash": "b0f069a191563d90421e5fd9efd0969cb5fe8299eb9bfae613569faa4ff91922",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/b0/b0f069a191563d90421e5fd9efd0969cb5fe8299eb9bfae613569faa4ff91922"
+    },
+    "hyperframes.json": {
+      "hash": "12bb941b1e4060ce7418673e6ecf96e5aec4b3032a6640b3842a7f519534b7a2",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/12/12bb941b1e4060ce7418673e6ecf96e5aec4b3032a6640b3842a7f519534b7a2"
+    },
+    "index.html": {
+      "hash": "db83bdee784795a174fdebba811962a2678f27b318c8338e57bbc347e53d608c",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/db/db83bdee784795a174fdebba811962a2678f27b318c8338e57bbc347e53d608c"
+    },
+    "assets/beat-12.jpg": {
+      "hash": "a076f954551987ffb39cb5d2ecea44dc18f8beb0cea542bcf68e353364a31c9d",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/a0/a076f954551987ffb39cb5d2ecea44dc18f8beb0cea542bcf68e353364a31c9d"
+    },
+    "assets/kuyang-glass-shards-trap.jpg": {
+      "hash": "a076f954551987ffb39cb5d2ecea44dc18f8beb0cea542bcf68e353364a31c9d",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/a0/a076f954551987ffb39cb5d2ecea44dc18f8beb0cea542bcf68e353364a31c9d"
+    },
+    "assets/shot-12.jpg": {
+      "hash": "a076f954551987ffb39cb5d2ecea44dc18f8beb0cea542bcf68e353364a31c9d",
+      "content": "/Users/beny/.cache/hyperframes/history/b2622d71-dac8-475a-b993-1e55a69a3ae9/blobs/a0/a076f954551987ffb39cb5d2ecea44dc18f8beb0cea542bcf68e353364a31c9d"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "21cf7dbf-beac-48b3-aff4-bfb34b96cceb",
+      "completedAt": 1795140788526,
+      "output": "/Users/beny/Documents/Project-self/Content-automation/public/renders/kuyang-mitologi-kalimantan/temp-visual-timeline.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

@@ -183,6 +183,24 @@ export const HISTORICAL_BENCHMARKS: HistoricalBenchmarkCase[] = [
     caseDescription:
       'UGC E-Commerce Fashion Hook untuk Obermain Messenger Bag dengan suara Female Creator (Aoede) dan representasi visual real produk Shopee.',
   },
+  {
+    caseId: 'misteri-alas-roban',
+    segment: 'video_reels',
+    title: 'Misteri Alas Roban: Kuburan Massal Daendels & Pembuangan Petrus',
+    location: 'Kabupaten Batang, Jawa Tengah',
+    victim: 'Ribuan Pekerja Rodi De Grote Postweg & Ratusan Korban Petrus 1980-an',
+    suspect: 'Pemerintahan Kolonial Daendels & Operasi Rahasia Penembakan Misterius',
+    keyEvidence: 'Cangkul Patah di Aspal, Burlap Sack Berisi Jenazah di Dasar Jurang, Tikungan Maut',
+    coreConflict: 'Mitos sopir membunyikan klakson dan warung gaib menutupi fakta sejarah kelam kuburan massal ribuan nyawa tak berdosa di bawah aspal jalur Pantura',
+    benchmarkHSI: 97,
+    benchmark3sRetention: 92,
+    winningHookText:
+      'Tengah malam di hutan sunyi ini, ribuan sopir truk kompak membunyikan klakson panjang... Bukan untuk menyapa sesama kendaraan, tapi permisi melewati kuburan massal tak bertanda.',
+    winningKeyword: 'BUNYI KLAKSON MALAM',
+    archetype: 'The Cognitive Dissonance Paradox',
+    caseDescription:
+      'Investigasi Graphic Novel Neo-Noir Forensic mengungkap misteri jalur maut Alas Roban dari mitos klakson hingga tragedi genosida kerja paksa Daendels dan pembuangan Petrus.',
+  },
 ];
 
 export function getBenchmarkById(caseId: string): HistoricalBenchmarkCase | undefined {

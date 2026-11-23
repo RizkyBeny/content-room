@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "historyId": "7ebff9c9-ea81-4c41-a197-84e26938b662",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/beat-01.jpg": {
+      "hash": "417996480620449a19387f1d494ac8368f28f1ef0f8f64c2300c888ccd7c595a",
+      "content": "/Users/beny/.cache/hyperframes/history/7ebff9c9-ea81-4c41-a197-84e26938b662/blobs/41/417996480620449a19387f1d494ac8368f28f1ef0f8f64c2300c888ccd7c595a"
+    },
+    "assets/beat-02.jpg": {
+      "hash": "f2046b0a78ff1b7447478e2121ed446ff492cf0fa1408887609b7cc84f9f72cf",
+      "content": "/Users/beny/.cache/hyperframes/history/7ebff9c9-ea81-4c41-a197-84e26938b662/blobs/f2/f2046b0a78ff1b7447478e2121ed446ff492cf0fa1408887609b7cc84f9f72cf"
+    },
+    "assets/beat-03.jpg": {
+      "hash": "efcca2832ebdfd80a53a16b73e5a6130cbb265297b620beb6f2da7a8659ae155",
+      "content": "/Users/beny/.cache/hyperframes/history/7ebff9c9-ea81-4c41-a197-84e26938b662/blobs/ef/efcca2832ebdfd80a53a16b73e5a6130cbb265297b620beb6f2da7a8659ae155"
+    },
+    "assets/beat-04.jpg": {
+      "hash": "159234fdb76c315ea7592337905db19c6eb3fdaf16d067b440ab2f9c6171b083",
+      "content": "/Users/beny/.cache/hyperframes/history/7ebff9c9-ea81-4c41-a197-84e26938b662/blobs/15/159234fdb76c315ea7592337905db19c6eb3fdaf16d067b440ab2f9c6171b083"
+    },
+    "assets/beat-05.jpg": {
+      "hash": "0c487951eebacac48dcc825b36711da16bd2154c20a57e4b541c9c8258c46520",
+      "content": "/Users/beny/.cache/hyperframes/history/7ebff9c9-ea81-4c41-a197-84e26938b662/blobs/0c/0c487951eebacac48dcc825b36711da16bd2154c20a57e4b541c9c8258c46520"
+    },
+    "assets/beat-06.jpg": {
+      "hash": "5af4a22992def6ee73fc74d4f72877dde69a30ace59418781fadece4c35be04d",
+      "content": "/Users/beny/.cache/hyperframes/history/7ebff9c9-ea81-4c41-a197-84e26938b662/blobs/5a/5af4a22992def6ee73fc74d4f72877dde69a30ace59418781fadece4c35be04d"
+    },
+    "assets/beat-07.jpg": {
+      "hash": "417996480620449a19387f1d494ac8368f28f1ef0f8f64c2300c888ccd7c595a",
+      "content": "/Users/beny/.cache/hyperframes/history/7ebff9c9-ea81-4c41-a197-84e26938b662/blobs/41/417996480620449a19387f1d494ac8368f28f1ef0f8f64c2300c888ccd7c595a"
+    },
+    "assets/cover-shot-00.jpg": {
+      "hash": "417996480620449a19387f1d494ac8368f28f1ef0f8f64c2300c888ccd7c595a",
+      "content": "/Users/beny/.cache/hyperframes/history/7ebff9c9-ea81-4c41-a197-84e26938b662/blobs/41/417996480620449a19387f1d494ac8368f28f1ef0f8f64c2300c888ccd7c595a"
+    },
+    "assets/shot-01.jpg": {
+      "hash": "417996480620449a19387f1d494ac8368f28f1ef0f8f64c2300c888ccd7c595a",
+      "content": "/Users/beny/.cache/hyperframes/history/7ebff9c9-ea81-4c41-a197-84e26938b662/blobs/41/417996480620449a19387f1d494ac8368f28f1ef0f8f64c2300c888ccd7c595a"
+    },
+    "assets/shot-02.jpg": {
+      "hash": "f2046b0a78ff1b7447478e2121ed446ff492cf0fa1408887609b7cc84f9f72cf",
+      "content": "/Users/beny/.cache/hyperframes/history/7ebff9c9-ea81-4c41-a197-84e26938b662/blobs/f2/f2046b0a78ff1b7447478e2121ed446ff492cf0fa1408887609b7cc84f9f72cf"
+    },
+    "assets/shot-03.jpg": {
+      "hash": "efcca2832ebdfd80a53a16b73e5a6130cbb265297b620beb6f2da7a8659ae155",
+      "content": "/Users/beny/.cache/hyperframes/history/7ebff9c9-ea81-4c41-a197-84e26938b662/blobs/ef/efcca2832ebdfd80a53a16b73e5a6130cbb265297b620beb6f2da7a8659ae155"
+    },
+    "assets/shot-04.jpg": {
+      "hash": "159234fdb76c315ea7592337905db19c6eb3fdaf16d067b440ab2f9c6171b083",
+      "content": "/Users/beny/.cache/hyperframes/history/7ebff9c9-ea81-4c41-a197-84e26938b662/blobs/15/159234fdb76c315ea7592337905db19c6eb3fdaf16d067b440ab2f9c6171b083"
+    },
+    "assets/shot-05.jpg": {
+      "hash": "0c487951eebacac48dcc825b36711da16bd2154c20a57e4b541c9c8258c46520",
+      "content": "/Users/beny/.cache/hyperframes/history/7ebff9c9-ea81-4c41-a197-84e26938b662/blobs/0c/0c487951eebacac48dcc825b36711da16bd2154c20a57e4b541c9c8258c46520"
+    },
+    "assets/shot-06.jpg": {
+      "hash": "5af4a22992def6ee73fc74d4f72877dde69a30ace59418781fadece4c35be04d",
+      "content": "/Users/beny/.cache/hyperframes/history/7ebff9c9-ea81-4c41-a197-84e26938b662/blobs/5a/5af4a22992def6ee73fc74d4f72877dde69a30ace59418781fadece4c35be04d"
+    },
+    "assets/shot-07.jpg": {
+      "hash": "417996480620449a19387f1d494ac8368f28f1ef0f8f64c2300c888ccd7c595a",
+      "content": "/Users/beny/.cache/hyperframes/history/7ebff9c9-ea81-4c41-a197-84e26938b662/blobs/41/417996480620449a19387f1d494ac8368f28f1ef0f8f64c2300c888ccd7c595a"
+    },
+    "assets/stoic-peak-abyss-clouds.jpg": {
+      "hash": "159234fdb76c315ea7592337905db19c6eb3fdaf16d067b440ab2f9c6171b083",
+      "content": "/Users/beny/.cache/hyperframes/history/7ebff9c9-ea81-4c41-a197-84e26938b662/blobs/15/159234fdb76c315ea7592337905db19c6eb3fdaf16d067b440ab2f9c6171b083"
+    },
+    "assets/stoic-peak-climb-rain.jpg": {
+      "hash": "f2046b0a78ff1b7447478e2121ed446ff492cf0fa1408887609b7cc84f9f72cf",
+      "content": "/Users/beny/.cache/hyperframes/history/7ebff9c9-ea81-4c41-a197-84e26938b662/blobs/f2/f2046b0a78ff1b7447478e2121ed446ff492cf0fa1408887609b7cc84f9f72cf"
+    },
+    "assets/stoic-peak-golden-dawn.jpg": {
+      "hash": "0c487951eebacac48dcc825b36711da16bd2154c20a57e4b541c9c8258c46520",
+      "content": "/Users/beny/.cache/hyperframes/history/7ebff9c9-ea81-4c41-a197-84e26938b662/blobs/0c/0c487951eebacac48dcc825b36711da16bd2154c20a57e4b541c9c8258c46520"
+    },
+    "assets/stoic-peak-master-chisel.jpg": {
+      "hash": "efcca2832ebdfd80a53a16b73e5a6130cbb265297b620beb6f2da7a8659ae155",
+      "content": "/Users/beny/.cache/hyperframes/history/7ebff9c9-ea81-4c41-a197-84e26938b662/blobs/ef/efcca2832ebdfd80a53a16b73e5a6130cbb265297b620beb6f2da7a8659ae155"
+    },
+    "assets/stoic-peak-triumph-horizon.jpg": {
+      "hash": "5af4a22992def6ee73fc74d4f72877dde69a30ace59418781fadece4c35be04d",
+      "content": "/Users/beny/.cache/hyperframes/history/7ebff9c9-ea81-4c41-a197-84e26938b662/blobs/5a/5af4a22992def6ee73fc74d4f72877dde69a30ace59418781fadece4c35be04d"
+    },
+    "hyperframes.json": {
+      "hash": "12bb941b1e4060ce7418673e6ecf96e5aec4b3032a6640b3842a7f519534b7a2",
+      "content": "/Users/beny/.cache/hyperframes/history/7ebff9c9-ea81-4c41-a197-84e26938b662/blobs/12/12bb941b1e4060ce7418673e6ecf96e5aec4b3032a6640b3842a7f519534b7a2"
+    },
+    "index.html": {
+      "hash": "e4e9cefb63a6193b665327b663956bf78858eeddae369cc2c47596d90c9d0ccb",
+      "content": "/Users/beny/.cache/hyperframes/history/7ebff9c9-ea81-4c41-a197-84e26938b662/blobs/e4/e4e9cefb63a6193b665327b663956bf78858eeddae369cc2c47596d90c9d0ccb"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "f60f6156-7a0d-4748-8cc3-45a5ddc5f8d3",
+      "completedAt": 1795325382568,
+      "output": "/Users/beny/Documents/Project-self/Content-automation/public/renders/failure-is-fuel-motivation/temp-visual-timeline.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

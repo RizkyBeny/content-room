@@ -1,0 +1,262 @@
+{
+  "version": 1,
+  "historyId": "225068db-56f4-4574-931b-6a289ca98aaf",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/beat-01.jpg": {
+      "hash": "5ba87282756217f2cdacbf3847a5e107bdbb30dfe979f6691994f1e4fa7aa86f",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/5b/5ba87282756217f2cdacbf3847a5e107bdbb30dfe979f6691994f1e4fa7aa86f"
+    },
+    "assets/beat-13.jpg": {
+      "hash": "bcaaccd374e3d99df4f6cdb06dab7843ae146c2758480ac8c743aa01e0135ed9",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/bc/bcaaccd374e3d99df4f6cdb06dab7843ae146c2758480ac8c743aa01e0135ed9"
+    },
+    "assets/beat-15.jpg": {
+      "hash": "bcaaccd374e3d99df4f6cdb06dab7843ae146c2758480ac8c743aa01e0135ed9",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/bc/bcaaccd374e3d99df4f6cdb06dab7843ae146c2758480ac8c743aa01e0135ed9"
+    },
+    "assets/beat-16.jpg": {
+      "hash": "ffdccc431ae618be38053bcc3f5fb21b6f9003eefc1c1b24a04aa4b3f3fe99c1",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/ff/ffdccc431ae618be38053bcc3f5fb21b6f9003eefc1c1b24a04aa4b3f3fe99c1"
+    },
+    "assets/beat-17.jpg": {
+      "hash": "bcaaccd374e3d99df4f6cdb06dab7843ae146c2758480ac8c743aa01e0135ed9",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/bc/bcaaccd374e3d99df4f6cdb06dab7843ae146c2758480ac8c743aa01e0135ed9"
+    },
+    "assets/juragan-01-coldopen-envelope.jpg": {
+      "hash": "5ba87282756217f2cdacbf3847a5e107bdbb30dfe979f6691994f1e4fa7aa86f",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/5b/5ba87282756217f2cdacbf3847a5e107bdbb30dfe979f6691994f1e4fa7aa86f"
+    },
+    "assets/juragan-11-exhausted-evening-counter.jpg": {
+      "hash": "bcaaccd374e3d99df4f6cdb06dab7843ae146c2758480ac8c743aa01e0135ed9",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/bc/bcaaccd374e3d99df4f6cdb06dab7843ae146c2758480ac8c743aa01e0135ed9"
+    },
+    "assets/juragan-13-night-shift-warm-light.jpg": {
+      "hash": "bcaaccd374e3d99df4f6cdb06dab7843ae146c2758480ac8c743aa01e0135ed9",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/bc/bcaaccd374e3d99df4f6cdb06dab7843ae146c2758480ac8c743aa01e0135ed9"
+    },
+    "assets/juragan-14-indomaret-closed-contrast.jpg": {
+      "hash": "ffdccc431ae618be38053bcc3f5fb21b6f9003eefc1c1b24a04aa4b3f3fe99c1",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/ff/ffdccc431ae618be38053bcc3f5fb21b6f9003eefc1c1b24a04aa4b3f3fe99c1"
+    },
+    "assets/shot-01.jpg": {
+      "hash": "5ba87282756217f2cdacbf3847a5e107bdbb30dfe979f6691994f1e4fa7aa86f",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/5b/5ba87282756217f2cdacbf3847a5e107bdbb30dfe979f6691994f1e4fa7aa86f"
+    },
+    "assets/shot-13.jpg": {
+      "hash": "bcaaccd374e3d99df4f6cdb06dab7843ae146c2758480ac8c743aa01e0135ed9",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/bc/bcaaccd374e3d99df4f6cdb06dab7843ae146c2758480ac8c743aa01e0135ed9"
+    },
+    "assets/shot-15.jpg": {
+      "hash": "bcaaccd374e3d99df4f6cdb06dab7843ae146c2758480ac8c743aa01e0135ed9",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/bc/bcaaccd374e3d99df4f6cdb06dab7843ae146c2758480ac8c743aa01e0135ed9"
+    },
+    "assets/shot-16.jpg": {
+      "hash": "ffdccc431ae618be38053bcc3f5fb21b6f9003eefc1c1b24a04aa4b3f3fe99c1",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/ff/ffdccc431ae618be38053bcc3f5fb21b6f9003eefc1c1b24a04aa4b3f3fe99c1"
+    },
+    "assets/shot-17.jpg": {
+      "hash": "bcaaccd374e3d99df4f6cdb06dab7843ae146c2758480ac8c743aa01e0135ed9",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/bc/bcaaccd374e3d99df4f6cdb06dab7843ae146c2758480ac8c743aa01e0135ed9"
+    },
+    "index.html": {
+      "hash": "8a31d4a616a22bda70b08aba4a4907c47576cae88bbaaa601d5136887dddcb5d",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/8a/8a31d4a616a22bda70b08aba4a4907c47576cae88bbaaa601d5136887dddcb5d"
+    },
+    "assets/beat-02.jpg": {
+      "hash": "eb445c1edac34209e9fa340ec341e9dbfd627ba56496d79b8022e2af28ddb501",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/eb/eb445c1edac34209e9fa340ec341e9dbfd627ba56496d79b8022e2af28ddb501"
+    },
+    "assets/beat-03.jpg": {
+      "hash": "27395f9e2ba52f69cc290ebb660c97801a969d57bb4cf9c54f040a7282dc3582",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/27/27395f9e2ba52f69cc290ebb660c97801a969d57bb4cf9c54f040a7282dc3582"
+    },
+    "assets/beat-04.jpg": {
+      "hash": "7b835d7a9b1ad165b04b50ddff1459d3c28542b7268174726e3afbeb5a0b4965",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/7b/7b835d7a9b1ad165b04b50ddff1459d3c28542b7268174726e3afbeb5a0b4965"
+    },
+    "assets/beat-05.jpg": {
+      "hash": "27395f9e2ba52f69cc290ebb660c97801a969d57bb4cf9c54f040a7282dc3582",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/27/27395f9e2ba52f69cc290ebb660c97801a969d57bb4cf9c54f040a7282dc3582"
+    },
+    "assets/beat-06.jpg": {
+      "hash": "7b835d7a9b1ad165b04b50ddff1459d3c28542b7268174726e3afbeb5a0b4965",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/7b/7b835d7a9b1ad165b04b50ddff1459d3c28542b7268174726e3afbeb5a0b4965"
+    },
+    "assets/beat-07.jpg": {
+      "hash": "1a8ac45f913001c9b2d52fc854e5b94d3c1efc90b38fc12de6c0a7a3e165b741",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/1a/1a8ac45f913001c9b2d52fc854e5b94d3c1efc90b38fc12de6c0a7a3e165b741"
+    },
+    "assets/beat-08.jpg": {
+      "hash": "7e5378a0eea68bdda1da449fcf9970943811bcda1d1dd9536207fe9750492387",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/7e/7e5378a0eea68bdda1da449fcf9970943811bcda1d1dd9536207fe9750492387"
+    },
+    "assets/beat-09.jpg": {
+      "hash": "515439845175dc10d6522b4873a4d46173543ec7b41cb50d5c10cf88c25fe549",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/51/515439845175dc10d6522b4873a4d46173543ec7b41cb50d5c10cf88c25fe549"
+    },
+    "assets/beat-10.jpg": {
+      "hash": "515439845175dc10d6522b4873a4d46173543ec7b41cb50d5c10cf88c25fe549",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/51/515439845175dc10d6522b4873a4d46173543ec7b41cb50d5c10cf88c25fe549"
+    },
+    "assets/beat-11.jpg": {
+      "hash": "db910ac9c2c10f97502cf682dfe45f8fa72cbdf0503f225f89cd96e19c964e1e",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/db/db910ac9c2c10f97502cf682dfe45f8fa72cbdf0503f225f89cd96e19c964e1e"
+    },
+    "assets/beat-12.jpg": {
+      "hash": "db910ac9c2c10f97502cf682dfe45f8fa72cbdf0503f225f89cd96e19c964e1e",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/db/db910ac9c2c10f97502cf682dfe45f8fa72cbdf0503f225f89cd96e19c964e1e"
+    },
+    "assets/beat-14.jpg": {
+      "hash": "bc60b341cfafb4173b3389d4e6bf5fe0858b16bf5f6f3c0be7b7366163df6e2d",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/bc/bc60b341cfafb4173b3389d4e6bf5fe0858b16bf5f6f3c0be7b7366163df6e2d"
+    },
+    "assets/beat-18.jpg": {
+      "hash": "1c5169c1c2030eec7fbf3efd0d7bb5b1ac5d221b656d2c589e72506e7d06bc85",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/1c/1c5169c1c2030eec7fbf3efd0d7bb5b1ac5d221b656d2c589e72506e7d06bc85"
+    },
+    "assets/beat-19.jpg": {
+      "hash": "1c5169c1c2030eec7fbf3efd0d7bb5b1ac5d221b656d2c589e72506e7d06bc85",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/1c/1c5169c1c2030eec7fbf3efd0d7bb5b1ac5d221b656d2c589e72506e7d06bc85"
+    },
+    "assets/beat-20.jpg": {
+      "hash": "879d13e876a750b3df5f444ee274c5fd50c78f12aacf2778650fa1ed3c018760",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/87/879d13e876a750b3df5f444ee274c5fd50c78f12aacf2778650fa1ed3c018760"
+    },
+    "assets/cover-shot-00.jpg": {
+      "hash": "84d155e85ce332a79d4ad600132e1c99958ffdafc6e5d0a8a75e7fbbc438623b",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/84/84d155e85ce332a79d4ad600132e1c99958ffdafc6e5d0a8a75e7fbbc438623b"
+    },
+    "assets/juragan-02-office-friends-laughter.jpg": {
+      "hash": "eb445c1edac34209e9fa340ec341e9dbfd627ba56496d79b8022e2af28ddb501",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/eb/eb445c1edac34209e9fa340ec341e9dbfd627ba56496d79b8022e2af28ddb501"
+    },
+    "assets/juragan-03-street-survey-kiosk.jpg": {
+      "hash": "27395f9e2ba52f69cc290ebb660c97801a969d57bb4cf9c54f040a7282dc3582",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/27/27395f9e2ba52f69cc290ebb660c97801a969d57bb4cf9c54f040a7282dc3582"
+    },
+    "assets/juragan-04-kiosk-renovation-wood.jpg": {
+      "hash": "7b835d7a9b1ad165b04b50ddff1459d3c28542b7268174726e3afbeb5a0b4965",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/7b/7b835d7a9b1ad165b04b50ddff1459d3c28542b7268174726e3afbeb5a0b4965"
+    },
+    "assets/juragan-05-pertamini-filling-daylight.jpg": {
+      "hash": "1a8ac45f913001c9b2d52fc854e5b94d3c1efc90b38fc12de6c0a7a3e165b741",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/1a/1a8ac45f913001c9b2d52fc854e5b94d3c1efc90b38fc12de6c0a7a3e165b741"
+    },
+    "assets/juragan-06-refrigerator-drinks-bright.jpg": {
+      "hash": "7e5378a0eea68bdda1da449fcf9970943811bcda1d1dd9536207fe9750492387",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/7e/7e5378a0eea68bdda1da449fcf9970943811bcda1d1dd9536207fe9750492387"
+    },
+    "assets/juragan-07-pasar-induk-dawn-glow.jpg": {
+      "hash": "515439845175dc10d6522b4873a4d46173543ec7b41cb50d5c10cf88c25fe549",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/51/515439845175dc10d6522b4873a4d46173543ec7b41cb50d5c10cf88c25fe549"
+    },
+    "assets/juragan-08-cak-rasyid-negotiation.jpg": {
+      "hash": "515439845175dc10d6522b4873a4d46173543ec7b41cb50d5c10cf88c25fe549",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/51/515439845175dc10d6522b4873a4d46173543ec7b41cb50d5c10cf88c25fe549"
+    },
+    "assets/juragan-09-loose-cigarette-lighter.jpg": {
+      "hash": "db910ac9c2c10f97502cf682dfe45f8fa72cbdf0503f225f89cd96e19c964e1e",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/db/db910ac9c2c10f97502cf682dfe45f8fa72cbdf0503f225f89cd96e19c964e1e"
+    },
+    "assets/juragan-10-small-groceries-plastic.jpg": {
+      "hash": "db910ac9c2c10f97502cf682dfe45f8fa72cbdf0503f225f89cd96e19c964e1e",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/db/db910ac9c2c10f97502cf682dfe45f8fa72cbdf0503f225f89cd96e19c964e1e"
+    },
+    "assets/juragan-12-cousin-hasan-arrival.jpg": {
+      "hash": "bc60b341cfafb4173b3389d4e6bf5fe0858b16bf5f6f3c0be7b7366163df6e2d",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/bc/bc60b341cfafb4173b3389d4e6bf5fe0858b16bf5f6f3c0be7b7366163df6e2d"
+    },
+    "assets/juragan-15-counting-cash-morning.jpg": {
+      "hash": "1c5169c1c2030eec7fbf3efd0d7bb5b1ac5d221b656d2c589e72506e7d06bc85",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/1c/1c5169c1c2030eec7fbf3efd0d7bb5b1ac5d221b656d2c589e72506e7d06bc85"
+    },
+    "assets/juragan-16-success-smile-doorframe.jpg": {
+      "hash": "879d13e876a750b3df5f444ee274c5fd50c78f12aacf2778650fa1ed3c018760",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/87/879d13e876a750b3df5f444ee274c5fd50c78f12aacf2778650fa1ed3c018760"
+    },
+    "assets/shot-02.jpg": {
+      "hash": "eb445c1edac34209e9fa340ec341e9dbfd627ba56496d79b8022e2af28ddb501",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/eb/eb445c1edac34209e9fa340ec341e9dbfd627ba56496d79b8022e2af28ddb501"
+    },
+    "assets/shot-03.jpg": {
+      "hash": "27395f9e2ba52f69cc290ebb660c97801a969d57bb4cf9c54f040a7282dc3582",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/27/27395f9e2ba52f69cc290ebb660c97801a969d57bb4cf9c54f040a7282dc3582"
+    },
+    "assets/shot-04.jpg": {
+      "hash": "7b835d7a9b1ad165b04b50ddff1459d3c28542b7268174726e3afbeb5a0b4965",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/7b/7b835d7a9b1ad165b04b50ddff1459d3c28542b7268174726e3afbeb5a0b4965"
+    },
+    "assets/shot-05.jpg": {
+      "hash": "27395f9e2ba52f69cc290ebb660c97801a969d57bb4cf9c54f040a7282dc3582",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/27/27395f9e2ba52f69cc290ebb660c97801a969d57bb4cf9c54f040a7282dc3582"
+    },
+    "assets/shot-06.jpg": {
+      "hash": "7b835d7a9b1ad165b04b50ddff1459d3c28542b7268174726e3afbeb5a0b4965",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/7b/7b835d7a9b1ad165b04b50ddff1459d3c28542b7268174726e3afbeb5a0b4965"
+    },
+    "assets/shot-07.jpg": {
+      "hash": "1a8ac45f913001c9b2d52fc854e5b94d3c1efc90b38fc12de6c0a7a3e165b741",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/1a/1a8ac45f913001c9b2d52fc854e5b94d3c1efc90b38fc12de6c0a7a3e165b741"
+    },
+    "assets/shot-08.jpg": {
+      "hash": "7e5378a0eea68bdda1da449fcf9970943811bcda1d1dd9536207fe9750492387",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/7e/7e5378a0eea68bdda1da449fcf9970943811bcda1d1dd9536207fe9750492387"
+    },
+    "assets/shot-09.jpg": {
+      "hash": "515439845175dc10d6522b4873a4d46173543ec7b41cb50d5c10cf88c25fe549",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/51/515439845175dc10d6522b4873a4d46173543ec7b41cb50d5c10cf88c25fe549"
+    },
+    "assets/shot-10.jpg": {
+      "hash": "515439845175dc10d6522b4873a4d46173543ec7b41cb50d5c10cf88c25fe549",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/51/515439845175dc10d6522b4873a4d46173543ec7b41cb50d5c10cf88c25fe549"
+    },
+    "assets/shot-11.jpg": {
+      "hash": "db910ac9c2c10f97502cf682dfe45f8fa72cbdf0503f225f89cd96e19c964e1e",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/db/db910ac9c2c10f97502cf682dfe45f8fa72cbdf0503f225f89cd96e19c964e1e"
+    },
+    "assets/shot-12.jpg": {
+      "hash": "db910ac9c2c10f97502cf682dfe45f8fa72cbdf0503f225f89cd96e19c964e1e",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/db/db910ac9c2c10f97502cf682dfe45f8fa72cbdf0503f225f89cd96e19c964e1e"
+    },
+    "assets/shot-14.jpg": {
+      "hash": "bc60b341cfafb4173b3389d4e6bf5fe0858b16bf5f6f3c0be7b7366163df6e2d",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/bc/bc60b341cfafb4173b3389d4e6bf5fe0858b16bf5f6f3c0be7b7366163df6e2d"
+    },
+    "assets/shot-18.jpg": {
+      "hash": "1c5169c1c2030eec7fbf3efd0d7bb5b1ac5d221b656d2c589e72506e7d06bc85",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/1c/1c5169c1c2030eec7fbf3efd0d7bb5b1ac5d221b656d2c589e72506e7d06bc85"
+    },
+    "assets/shot-19.jpg": {
+      "hash": "1c5169c1c2030eec7fbf3efd0d7bb5b1ac5d221b656d2c589e72506e7d06bc85",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/1c/1c5169c1c2030eec7fbf3efd0d7bb5b1ac5d221b656d2c589e72506e7d06bc85"
+    },
+    "assets/shot-20.jpg": {
+      "hash": "879d13e876a750b3df5f444ee274c5fd50c78f12aacf2778650fa1ed3c018760",
+      "content": "/Users/beny/.cache/hyperframes/history/225068db-56f4-4574-931b-6a289ca98aaf/blobs/87/879d13e876a750b3df5f444ee274c5fd50c78f12aacf2778650fa1ed3c018760"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "dea51b2a-3987-4be0-8a92-4219f00cc30d",
+      "completedAt": 1795442466198,
+      "output": "/Users/beny/Documents/Project-self/Content-automation/public/renders/juragan-pov-sweetspot-7min/temp-visual-timeline.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Preview Desain Autocaption Minimalis — JURAGAN POV</title>
+  <style>
+    :root {
+      --bg: #090C12;
+      --card: #131722;
+      --gold: #FFB800;
+      --green: #10B981;
+      --border: #222938;
+      --text: #F8FAFC;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Plus Jakarta Sans', sans-serif;
+      padding: 30px 20px;
+    }
+    .container { max-width: 1000px; margin: 0 auto; text-align: center; }
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      background: rgba(255, 184, 0, 0.15);
+      color: var(--gold);
+      border: 1px solid var(--gold);
+      border-radius: 20px;
+      font-weight: 700;
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    h1 { margin: 0 0 10px; font-size: 28px; font-weight: 900; }
+    p { color: #94A3B8; margin: 0 0 30px; font-size: 15px; }
+
+    .comparison-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      margin-top: 20px;
+    }
+    .preview-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      text-align: left;
+    }
+    .preview-card.recommended {
+      border: 2px solid var(--gold);
+      box-shadow: 0 0 20px rgba(255,184,0,0.15);
+    }
+    .preview-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+    .preview-title { font-size: 16px; font-weight: 800; color: #FFF; }
+    .tag-rec {
+      background: var(--gold);
+      color: #000;
+      font-weight: 800;
+      font-size: 10px;
+      padding: 2px 8px;
+      border-radius: 4px;
+      text-transform: uppercase;
+    }
+
+    /* Simulation Screen */
+    .screen-mockup {
+      position: relative;
+      width: 100%;
+      height: 380px;
+      border-radius: 12px;
+      overflow: hidden;
+      background: url('../juragan-pov-sweetspot-7min/keyframes/juragan-05-pertamini-filling-daylight.jpg') center/cover no-repeat;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      padding-bottom: 40px;
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+
+    /* STYLE 0: SEKARANG (Heavy Dark Box) */
+    .style-current .caption-box {
+      display: inline-block;
+      max-width: 90%;
+      background: rgba(10, 13, 18, 0.88);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 12px;
+      padding: 14px 22px;
+      backdrop-filter: blur(14px);
+      box-shadow: 0 12px 32px rgba(0,0,0,0.85);
+      text-align: center;
+    }
+    .style-current .caption-text {
+      font-size: 19px;
+      font-weight: 700;
+      color: #F1F5F9;
+      line-height: 1.35;
+    }
+    .style-current .highlight {
+      color: #E5A93C;
+      font-weight: 800;
+      text-shadow: 0 0 14px rgba(229,169,60,0.5);
+    }
+
+    /* STYLE A: FLOATING MINIMALIST (Vox Style) */
+    .style-floating .caption-box {
+      display: inline-block;
+      max-width: 92%;
+      background: transparent;
+      border: none;
+      box-shadow: none;
+      backdrop-filter: none;
+      padding: 0;
+      text-align: center;
+    }
+    .style-floating .caption-text {
+      font-size: 21px;
+      font-weight: 800;
+      color: #FFFFFF;
+      line-height: 1.3;
+      letter-spacing: -0.2px;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.95), 0 4px 14px rgba(0,0,0,0.85);
+    }
+    .style-floating .highlight {
+      color: #FFB800;
+      font-weight: 900;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.95), 0 0 16px rgba(255,184,0,0.6);
+    }
+
+    /* STYLE B: MICRO-PILL TRANSLUCENT (Apple Style) */
+    .style-micropill .caption-box {
+      display: inline-block;
+      max-width: 90%;
+      background: rgba(0, 0, 0, 0.45);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 8px;
+      padding: 8px 18px;
+      backdrop-filter: blur(8px);
+      box-shadow: 0 4px 16px rgba(0,0,0,0.4);
+      text-align: center;
+    }
+    .style-micropill .caption-text {
+      font-size: 19px;
+      font-weight: 700;
+      color: #F8FAFC;
+      line-height: 1.3;
+      text-shadow: 0 1px 3px rgba(0,0,0,0.8);
+    }
+    .style-micropill .highlight {
+      color: #FFB800;
+      font-weight: 800;
+    }
+
+    .desc {
+      font-size: 13px;
+      line-height: 1.5;
+      color: #94A3B8;
+      margin-top: 14px;
+    }
+    .feature-list {
+      margin: 10px 0 0;
+      padding-left: 18px;
+      font-size: 12px;
+      color: #CBD5E1;
+    }
+    .feature-list li { margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <span class="badge">EKSPLORASI GAYA SUBTITLE</span>
+    <h1>Pilihan Desain Autocaption Minimalis</h1>
+    <p>Bandingkan tampilan subtitle langsung di atas visual ilustrasi Warung Madura</p>
+
+    <div class="comparison-grid">
+      <!-- BEFORE -->
+      <div class="preview-card">
+        <div class="preview-header">
+          <span class="preview-title">Saat Ini (Box Gelap Tebal)</span>
+        </div>
+        <div class="screen-mockup style-current">
+          <div class="caption-box">
+            <div class="caption-text">
+              dispenser bensin ini adalah <span class="highlight">umpan magnet</span> nomor satu
+            </div>
+          </div>
+        </div>
+        <div class="desc">
+          <strong>Karakteristik:</strong>
+          <ul class="feature-list">
+            <li>Memiliki kotak background hitam tebal (opacity 88%)</li>
+            <li>Border putih & bayangan pekat yang menutupi visual</li>
+            <li>Terasa seperti balok subtitle kaku</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- OPSI A: FLOATING (RECOMMENDED) -->
+      <div class="preview-card recommended">
+        <div class="preview-header">
+          <span class="preview-title">Opsi A: Floating Clean (Vox Style)</span>
+          <span class="tag-rec">Rekomendasi ⭐</span>
+        </div>
+        <div class="screen-mockup style-floating">
+          <div class="caption-box">
+            <div class="caption-text">
+              dispenser bensin ini adalah <span class="highlight">umpan magnet</span> nomor satu
+            </div>
+          </div>
+        </div>
+        <div class="desc">
+          <strong>Karakteristik:</strong>
+          <ul class="feature-list">
+            <li><strong>0 Box, 0 Border:</strong> Layar visual 100% lega tanpa ada balok hitam</li>
+            <li><strong>Deep Dual Drop-Shadow:</strong> Teks putih tebal tetap super tajam di latar terang maupun gelap</li>
+            <li><strong>Modern Golden Highlight:</strong> Kata aktif menyala emas amber (#FFB800) secara elegan</li>
+            <li>Standar industri video kreator papan atas (Vox, Johnny Harris, Ali Abdaal)</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- OPSI B: MICRO-PILL -->
+      <div class="preview-card">
+        <div class="preview-header">
+          <span class="preview-title">Opsi B: Micro-Pill Translucent (Apple Style)</span>
+        </div>
+        <div class="screen-mockup style-micropill">
+          <div class="caption-box">
+            <div class="caption-text">
+              dispenser bensin ini adalah <span class="highlight">umpan magnet</span> nomor satu
+            </div>
+          </div>
+        </div>
+        <div class="desc">
+          <strong>Karakteristik:</strong>
+          <ul class="feature-list">
+            <li>Background kapsul transparan tipis (opacity 45%)</li>
+            <li>Padding ramping dan border halus menyatu dengan video</li>
+            <li>Gaya modern minimalis ala Netflix / Apple TV</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

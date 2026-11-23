@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAILURE IS FUEL (Review Portal)</title>
+  <style>
+    :root {
+      --bg: #0D1117;
+      --card: #161B22;
+      --border: #30363D;
+      --accent: #E5A93C;
+      --gold: #FFD700;
+      --text: #C9D1D9;
+      --text-muted: #8B949E;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      padding: 40px 20px;
+    }
+    .container { max-width: 1100px; margin: 0 auto; }
+    header { margin-bottom: 32px; border-bottom: 1px solid var(--border); padding-bottom: 20px; }
+    .badge {
+      display: inline-block;
+      background: var(--gold);
+      color: #000;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      padding: 4px 10px;
+      border-radius: 4px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    h1 { font-size: 28px; color: #FFF; margin-bottom: 6px; }
+    .subtitle { font-size: 14px; color: var(--text-muted); }
+    .video-section {
+      display: grid;
+      grid-template-columns: 420px 1fr;
+      gap: 32px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 40px;
+    }
+    @media (max-width: 900px) {
+      .video-section { grid-template-columns: 1fr; }
+    }
+    .video-wrapper {
+      position: relative;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 12px 32px rgba(0,0,0,0.6);
+      background: #000;
+      aspect-ratio: 9/16;
+    }
+    video { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .meta-panel h2 { font-size: 18px; color: #FFF; margin-bottom: 16px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    .stat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 24px; }
+    .stat-box { background: #0D1117; padding: 12px; border-radius: 6px; border: 1px solid var(--border); }
+    .stat-label { font-size: 11px; color: var(--text-muted); text-transform: uppercase; }
+    .stat-value { font-size: 18px; font-weight: 800; color: var(--gold); margin-top: 4px; }
+    .copy-block { margin-bottom: 20px; }
+    .copy-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+    .copy-title { font-size: 13px; font-weight: 700; color: #FFF; }
+    .btn-copy {
+      background: #21262D;
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 11px;
+      padding: 4px 10px;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .btn-copy:hover { background: var(--gold); color: #000; }
+    textarea {
+      width: 100%;
+      height: 120px;
+      background: #0D1117;
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-family: monospace;
+      font-size: 12px;
+      padding: 10px;
+      border-radius: 6px;
+      resize: vertical;
+    }
+    .gallery { margin-top: 40px; }
+    .gallery h2 { font-size: 20px; color: #FFF; margin-bottom: 20px; }
+    .grid-snapshots { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 14px; }
+    .snap-card { background: var(--card); border: 1px solid var(--border); border-radius: 6px; overflow: hidden; }
+    .snap-card img { width: 100%; aspect-ratio: 9/16; object-fit: cover; display: block; }
+    .snap-label { font-size: 11px; text-align: center; padding: 6px; color: var(--text-muted); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">PROVEN SHORT-FORM ARCHITECTURE • THE STOIC PEAK</span>
+      <h1>FAILURE IS FUEL: The Stoic Mindset</h1>
+      <p class="subtitle">English Charon VO • Kinetic Typography • Google Flow MCP • HyperFrames 1080x1920 @ 30fps</p>
+    </header>
+
+    <div class="video-section">
+      <div class="video-wrapper">
+        <video controls playsinline preload="metadata">
+          <source src="failure-is-fuel-motivation-final.mp4" type="video/mp4">
+          Your browser does not support HTML5 video.
+        </video>
+      </div>
+
+      <div class="meta-panel">
+        <h2>Specifications & Social Media Kit</h2>
+        <div class="stat-grid">
+          <div class="stat-box">
+            <div class="stat-label">Video Duration</div>
+            <div class="stat-value">29.8s (Ideal <40s)</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">Voiceover</div>
+            <div class="stat-value">Gemini Charon (Trailer EQ)</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">Visual Artboards</div>
+            <div class="stat-value">7 Beats (Flow MCP)</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">Mastering Loudness</div>
+            <div class="stat-value">-16 LUFS Broadcast</div>
+          </div>
+        </div>
+
+        <div class="copy-block">
+          <div class="copy-header">
+            <span class="copy-title">Instagram Reels & TikTok Kit</span>
+            <button class="btn-copy" onclick="copyText('ig-caption')">Copy Caption</button>
+          </div>
+          <textarea id="ig-caption" readonly>Most people run from failure. Winners use it as fuel. 🔥
+
+When you stumble, remember this:
+1. "Success is stumbling from failure to failure with zero loss of enthusiasm."
+2. "The master has failed more times than the beginner has even tried."
+3. "Don't fear the fall; fear spending your whole life never leaving the ground."
+
+Your current setback is not the end of your story—it is just the preparation for your biggest comeback.
+
+💾 Save this video to rewatch the next time you feel like quitting.
+↗️ Send this to someone who needs a reminder of what they’re capable of today.
+
+#Motivation #Mindset #SuccessMindset #Discipline #FailureIsFuel #ComebackStronger #DailyMotivation #Stoicism #PersonalGrowth #ReelsViral #Shorts #FYP</textarea>
+        </div>
+
+        <div class="copy-block">
+          <div class="copy-header">
+            <span class="copy-title">YouTube Shorts Kit</span>
+            <button class="btn-copy" onclick="copyText('tt-caption')">Copy Caption</button>
+          </div>
+          <textarea id="tt-caption" readonly>Most People Run From Failure. Winners Use It As Fuel. ⚡
+
+Failure isn't the opposite of success—it's the foundation of it. Dismantle your fear of falling and turn every setback into fuel for your biggest comeback.
+
+Subscribe for daily mindset resets and high-performance perspectives.
+
+#Shorts #Motivation #Success #MindsetShift #OvercomingFailure #QuotesToLiveBy</textarea>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery">
+      <h2>Kinetic Typography & Frame Snapshots</h2>
+      <div class="grid-snapshots">
+        
+        <div class="snap-card">
+          <img src="preview-01s-hook.jpg" alt="preview-01s-hook.jpg">
+          <div class="snap-label">0.8s</div>
+        </div>
+        <div class="snap-card">
+          <img src="preview-06s-enthusiasm.jpg" alt="preview-06s-enthusiasm.jpg">
+          <div class="snap-label">6.5s</div>
+        </div>
+        <div class="snap-card">
+          <img src="preview-14s-master-failed.jpg" alt="preview-14s-master-failed.jpg">
+          <div class="snap-label">14.0s</div>
+        </div>
+        <div class="snap-card">
+          <img src="preview-21s-leave-ground.jpg" alt="preview-21s-leave-ground.jpg">
+          <div class="snap-label">21.0s</div>
+        </div>
+        <div class="snap-card">
+          <img src="preview-28s-comeback-cta.jpg" alt="preview-28s-comeback-cta.jpg">
+          <div class="snap-label">28.0s</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function copyText(id) {
+      const el = document.getElementById(id);
+      el.select();
+      navigator.clipboard.writeText(el.value);
+      alert('Caption copied to clipboard!');
+    }
+  </script>
+</body>
+</html>

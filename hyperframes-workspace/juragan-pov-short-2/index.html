@@ -1,0 +1,1440 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rahasia Cuan Rokok Ketengan Warung Madura (Margin 40%)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    html, body {
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: #12151C;
+      font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+      color: #F8FAFC;
+    }
+    #root {
+      position: relative;
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: #141822;
+    }
+
+    /* Clean Subtle Edge Vignette (Non-intrusive) */
+    .vignette {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 10;
+      background: radial-gradient(circle at 50% 50%, transparent 65%, rgba(10,13,18,0.45) 100%);
+    }
+
+    /* Visual Background Layers (Vibrant full-bleed) */
+    .bg-layer {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      will-change: transform, opacity;
+    }
+
+    /* Top Brand Watermark */
+    .channel-tag {
+      position: absolute;
+      top: 65px;
+      left: 50px;
+      z-index: 25;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: rgba(14, 17, 22, 0.78);
+      border: 1px solid rgba(229, 169, 60, 0.4);
+      padding: 8px 18px;
+      border-radius: 999px;
+      backdrop-filter: blur(12px);
+    }
+    .channel-tag .dot {
+      width: 10px;
+      height: 10px;
+      background: #E5A93C;
+      border-radius: 50%;
+      box-shadow: 0 0 10px #E5A93C;
+    }
+    .channel-tag .name {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      color: #F8FAFC;
+      text-transform: uppercase;
+    }
+
+    /* Top Keyword Banner Flash */
+    .keyword-container {
+      position: absolute;
+      top: 135px;
+      left: 0; width: 100%; display: flex; justify-content: center;
+      z-index: 26;
+      pointer-events: none;
+    }
+    .keyword-pill {
+      display: inline-block;
+      opacity: 0;
+      transform: translateY(-8px) scale(0.95);
+      background: linear-gradient(135deg, #1C2331 0%, #0F141D 100%);
+      border: 2px solid #E5A93C;
+      color: #E5A93C;
+      padding: 12px 28px;
+      border-radius: 8px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.65), 0 0 16px rgba(229,169,60,0.25);
+    }
+
+    /* Simulation Receipt Widget (Card Modal) */
+    .widget-container {
+      position: absolute;
+      bottom: 720px; left: 60px; width: 680px;
+      z-index: 27;
+      pointer-events: none;
+    }
+    .receipt-card {
+      background: rgba(14, 18, 24, 0.94);
+      border: 2px solid rgba(229, 169, 60, 0.65);
+      border-radius: 20px;
+      padding: 28px 32px;
+      backdrop-filter: blur(16px);
+      box-shadow: 0 16px 40px rgba(0,0,0,0.85), 0 0 20px rgba(229,169,60,0.15);
+      opacity: 0;
+      transform: translateY(20px) scale(0.95);
+      color: #F8FAFC;
+    }
+    .receipt-card .header-title {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 18px;
+      font-weight: 700;
+      color: #E5A93C;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 18px;
+      border-bottom: 1px dashed rgba(255,255,255,0.2);
+      padding-bottom: 12px;
+      display: flex;
+      justify-content: space-between;
+    }
+    .receipt-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 20px;
+      color: #CBD5E1;
+    }
+    .receipt-row.bold {
+      font-weight: 700;
+      color: #F8FAFC;
+      border-top: 1px solid rgba(255,255,255,0.12);
+      padding-top: 12px;
+      margin-top: 14px;
+    }
+    .receipt-row .val {
+      color: #2ECC71;
+      font-weight: 700;
+    }
+
+    /* Subtitles / Autocaption Karaoke - Opsi 2 Micro-Pill Translucent */
+    .captions-wrapper {
+      position: absolute;
+      bottom: 420px; width: 100%; padding: 0 40px;
+      z-index: 30;
+      text-align: center;
+      pointer-events: none;
+    }
+    .caption-box {
+      display: inline-block;
+      max-width: 920px;
+      background: rgba(0, 0, 0, 0.45);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 16px;
+      padding: 14px 28px;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    }
+    .caption-phrase {
+      opacity: 0;
+      display: none;
+      font-size: 36px;
+      font-weight: 700;
+      line-height: 1.35;
+      letter-spacing: 0.2px;
+      color: #F8FAFC;
+    }
+    .word-span {
+      display: inline-block;
+      margin: 0 4px;
+      color: rgba(248, 250, 252, 0.88);
+      transition: color 0.12s ease, transform 0.12s ease;
+    }
+    .word-span.active {
+      color: #FFB800;
+      font-weight: 800;
+      transform: scale(1.06);
+      text-shadow: 0 0 14px rgba(255, 184, 0, 0.55);
+    }
+  </style>
+</head>
+<body data-duration="43.368">
+  <div id="root" data-composition-id="main" data-start="0" data-duration="43.368" data-width="1080" data-height="1920">
+    <div class="vignette"></div>
+
+    
+
+    <!-- Image Timeline Layers -->
+    <img id="bg-cover" class="bg-layer" src="assets/cover-shot-00.jpg" style="opacity:1;">
+    <img id="bg-shot-1" class="bg-layer" src="assets/shot-01.jpg">
+    <img id="bg-shot-2" class="bg-layer" src="assets/shot-02.jpg">
+    <img id="bg-shot-3" class="bg-layer" src="assets/shot-03.jpg">
+    <img id="bg-shot-4" class="bg-layer" src="assets/shot-04.jpg">
+
+    
+
+    <!-- Captions Bar (Opsi 2 Micro-Pill Translucent) -->
+    <div class="captions-wrapper">
+      <div class="caption-box">
+        
+          <div class="caption-phrase" id="cp-phrase-0">
+            <span class="word-span" id="w-phrase-0-0">Kenapa</span><span class="word-span" id="w-phrase-0-1">Warung</span><span class="word-span" id="w-phrase-0-2">Madura</span><span class="word-span" id="w-phrase-0-3">berani</span>
+          </div>
+        
+          <div class="caption-phrase" id="cp-phrase-1">
+            <span class="word-span" id="w-phrase-1-0">buka</span><span class="word-span" id="w-phrase-1-1">tepat</span><span class="word-span" id="w-phrase-1-2">di</span><span class="word-span" id="w-phrase-1-3">depan</span>
+          </div>
+        
+          <div class="caption-phrase" id="cp-phrase-2">
+            <span class="word-span" id="w-phrase-2-0">minimarket</span><span class="word-span" id="w-phrase-2-1">modern</span><span class="word-span" id="w-phrase-2-2">yang</span><span class="word-span" id="w-phrase-2-3">punya</span>
+          </div>
+        
+          <div class="caption-phrase" id="cp-phrase-3">
+            <span class="word-span" id="w-phrase-3-0">modal</span><span class="word-span" id="w-phrase-3-1">triliunan?</span>
+          </div>
+        
+          <div class="caption-phrase" id="cp-phrase-4">
+            <span class="word-span" id="w-phrase-4-0">Jawabannya</span><span class="word-span" id="w-phrase-4-1">ada</span><span class="word-span" id="w-phrase-4-2">di</span><span class="word-span" id="w-phrase-4-3">pasar</span>
+          </div>
+        
+          <div class="caption-phrase" id="cp-phrase-5">
+            <span class="word-span" id="w-phrase-5-0">induk</span><span class="word-span" id="w-phrase-5-1">jam</span><span class="word-span" id="w-phrase-5-2">empat</span><span class="word-span" id="w-phrase-5-3">subuh.</span>
+          </div>
+        
+          <div class="caption-phrase" id="cp-phrase-6">
+            <span class="word-span" id="w-phrase-6-0">Cak</span><span class="word-span" id="w-phrase-6-1">Rasyid,</span>
+          </div>
+        
+          <div class="caption-phrase" id="cp-phrase-7">
+            <span class="word-span" id="w-phrase-7-0">agen</span><span class="word-span" id="w-phrase-7-1">distributor</span><span class="word-span" id="w-phrase-7-2">sembako</span><span class="word-span" id="w-phrase-7-3">membongkar</span>
+          </div>
+        
+          <div class="caption-phrase" id="cp-phrase-8">
+            <span class="word-span" id="w-phrase-8-0">hukum</span><span class="word-span" id="w-phrase-8-1">jalanan:</span>
+          </div>
+        
+          <div class="caption-phrase" id="cp-phrase-9">
+            <span class="word-span" id="w-phrase-9-0">rokok</span><span class="word-span" id="w-phrase-9-1">satu</span><span class="word-span" id="w-phrase-9-2">bungkus</span><span class="word-span" id="w-phrase-9-3">itu</span>
+          </div>
+        
+          <div class="caption-phrase" id="cp-phrase-10">
+            <span class="word-span" id="w-phrase-10-0">untungnya</span><span class="word-span" id="w-phrase-10-1">tipis</span><span class="word-span" id="w-phrase-10-2">sekali,</span>
+          </div>
+        
+          <div class="caption-phrase" id="cp-phrase-11">
+            <span class="word-span" id="w-phrase-11-0">cuma</span><span class="word-span" id="w-phrase-11-1">seribu</span><span class="word-span" id="w-phrase-11-2">sampai</span><span class="word-span" id="w-phrase-11-3">dua</span>
+          </div>
+        
+          <div class="caption-phrase" id="cp-phrase-12">
+            <span class="word-span" id="w-phrase-12-0">ribu</span><span class="word-span" id="w-phrase-12-1">per</span><span class="word-span" id="w-phrase-12-2">bungkus.</span>
+          </div>
+        
+          <div class="caption-phrase" id="cp-phrase-13">
+            <span class="word-span" id="w-phrase-13-0">Tapi</span><span class="word-span" id="w-phrase-13-1">kalau</span><span class="word-span" id="w-phrase-13-2">lu</span><span class="word-span" id="w-phrase-13-3">buka</span>
+          </div>
+        
+          <div class="caption-phrase" id="cp-phrase-14">
+            <span class="word-span" id="w-phrase-14-0">bungkusnya,</span>
+          </div>
+        
+          <div class="caption-phrase" id="cp-phrase-15">
+            <span class="word-span" id="w-phrase-15-0">lalu</span><span class="word-span" id="w-phrase-15-1">lu</span><span class="word-span" id="w-phrase-15-2">jual</span><span class="word-span" id="w-phrase-15-3">secara</span>
+          </div>
+        
+          <div class="caption-phrase" id="cp-phrase-16">
+            <span class="word-span" id="w-phrase-16-0">ketengan</span><span class="word-span" id="w-phrase-16-1">dua</span><span class="word-span" id="w-phrase-16-2">batang</span><span class="word-span" id="w-phrase-16-3">plus</span>
+          </div>
+        
+          <div class="caption-phrase" id="cp-phrase-17">
+            <span class="word-span" id="w-phrase-17-0">sediakan</span><span class="word-span" id="w-phrase-17-1">korek</span><span class="word-span" id="w-phrase-17-2">api</span><span class="word-span" id="w-phrase-17-3">gas</span>
+          </div>
+        
+          <div class="caption-phrase" id="cp-phrase-18">
+            <span class="word-span" id="w-phrase-18-0">di</span><span class="word-span" id="w-phrase-18-1">tali</span><span class="word-span" id="w-phrase-18-2">rafia...</span>
+          </div>
+        
+          <div class="caption-phrase" id="cp-phrase-19">
+            <span class="word-span" id="w-phrase-19-0">margin</span><span class="word-span" id="w-phrase-19-1">keuntungan</span><span class="word-span" id="w-phrase-19-2">lu</span><span class="word-span" id="w-phrase-19-3">melonjak</span>
+          </div>
+        
+          <div class="caption-phrase" id="cp-phrase-20">
+            <span class="word-span" id="w-phrase-20-0">sampai</span><span class="word-span" id="w-phrase-20-1">empat</span><span class="word-span" id="w-phrase-20-2">puluh</span><span class="word-span" id="w-phrase-20-3">persen!</span>
+          </div>
+        
+          <div class="caption-phrase" id="cp-phrase-21">
+            <span class="word-span" id="w-phrase-21-0">Minimarket</span><span class="word-span" id="w-phrase-21-1">modern</span><span class="word-span" id="w-phrase-21-2">gak</span><span class="word-span" id="w-phrase-21-3">akan</span>
+          </div>
+        
+          <div class="caption-phrase" id="cp-phrase-22">
+            <span class="word-span" id="w-phrase-22-0">pernah</span><span class="word-span" id="w-phrase-22-1">sudi</span><span class="word-span" id="w-phrase-22-2">jual</span><span class="word-span" id="w-phrase-22-3">rokok</span>
+          </div>
+        
+          <div class="caption-phrase" id="cp-phrase-23">
+            <span class="word-span" id="w-phrase-23-0">ketengan</span><span class="word-span" id="w-phrase-23-1">atau</span><span class="word-span" id="w-phrase-23-2">minyak</span><span class="word-span" id="w-phrase-23-3">goreng</span>
+          </div>
+        
+          <div class="caption-phrase" id="cp-phrase-24">
+            <span class="word-span" id="w-phrase-24-0">seperempat</span><span class="word-span" id="w-phrase-24-1">kilo.</span>
+          </div>
+        
+          <div class="caption-phrase" id="cp-phrase-25">
+            <span class="word-span" id="w-phrase-25-0">Di</span><span class="word-span" id="w-phrase-25-1">situlah</span><span class="word-span" id="w-phrase-25-2">warung</span><span class="word-span" id="w-phrase-25-3">lu</span>
+          </div>
+        
+          <div class="caption-phrase" id="cp-phrase-26">
+            <span class="word-span" id="w-phrase-26-0">hadir</span><span class="word-span" id="w-phrase-26-1">memonopoli</span><span class="word-span" id="w-phrase-26-2">recehan</span><span class="word-span" id="w-phrase-26-3">rakyat</span>
+          </div>
+        
+          <div class="caption-phrase" id="cp-phrase-27">
+            <span class="word-span" id="w-phrase-27-0">kecil</span><span class="word-span" id="w-phrase-27-1">yang</span><span class="word-span" id="w-phrase-27-2">gak</span><span class="word-span" id="w-phrase-27-3">dilirik</span>
+          </div>
+        
+          <div class="caption-phrase" id="cp-phrase-28">
+            <span class="word-span" id="w-phrase-28-0">konglomerat!</span>
+          </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const masterTl = gsap.timeline({ paused: true });
+    window.__timeline = masterTl;
+    window.__timelines = window.__timelines || {};
+    window.__timelines["main"] = masterTl;
+
+    // 1. Cover Layer Fadeout
+    masterTl.to("#bg-cover", {
+      opacity: 0,
+      duration: 0.6,
+      ease: "power2.inOut"
+    }, 1.2);
+
+    // 2. Shot Transitions & Ken Burns
+    
+    // Shot 1
+    masterTl.set("#bg-shot-1", {
+      opacity: 0,
+      scale: 1,
+      x: 0,
+      y: 0
+    }, 0);
+
+    masterTl.to("#bg-shot-1", {
+      opacity: 1,
+      duration: 0.55,
+      ease: "power2.out"
+    }, 1);
+
+    masterTl.to("#bg-shot-1", {
+      scale: 1.08,
+      x: 0,
+      y: -25,
+      duration: 7.79,
+      ease: "none"
+    }, 1);
+    
+
+    // Shot 2
+    masterTl.set("#bg-shot-2", {
+      opacity: 0,
+      scale: 1.08,
+      x: 0,
+      y: 0
+    }, 0);
+
+    masterTl.to("#bg-shot-2", {
+      opacity: 1,
+      duration: 0.55,
+      ease: "power2.out"
+    }, 8.79);
+
+    masterTl.to("#bg-shot-2", {
+      scale: 1.01,
+      x: 0,
+      y: 0,
+      duration: 10.47,
+      ease: "none"
+    }, 8.79);
+    
+
+    // Shot 3
+    masterTl.set("#bg-shot-3", {
+      opacity: 0,
+      scale: 1,
+      x: -20,
+      y: 0
+    }, 0);
+
+    masterTl.to("#bg-shot-3", {
+      opacity: 1,
+      duration: 0.55,
+      ease: "power2.out"
+    }, 19.26);
+
+    masterTl.to("#bg-shot-3", {
+      scale: 1.08,
+      x: 20,
+      y: -15,
+      duration: 11.11,
+      ease: "none"
+    }, 19.26);
+    
+
+    // Shot 4
+    masterTl.set("#bg-shot-4", {
+      opacity: 0,
+      scale: 1.06,
+      x: 0,
+      y: -30
+    }, 0);
+
+    masterTl.to("#bg-shot-4", {
+      opacity: 1,
+      duration: 0.55,
+      ease: "power2.out"
+    }, 30.37);
+
+    masterTl.to("#bg-shot-4", {
+      scale: 1.02,
+      x: 0,
+      y: 30,
+      duration: 13,
+      ease: "none"
+    }, 30.37);
+    
+
+    // 3. Top Keywords Animations (Omitted in cleanMode)
+    
+
+    // 4. Widgets / Receipt Card Animations (Omitted in cleanMode)
+    
+
+    // 5. Captions & Karaoke Word Highlights
+    
+    masterTl.set("#cp-phrase-0", { display: "block", opacity: 1 }, 0.08);
+    masterTl.set("#cp-phrase-0", { display: "none", opacity: 0 }, 1.72);
+
+    masterTl.to("#w-phrase-0-0", {
+      className: "word-span active",
+      duration: 0.1
+    }, 0.08);
+    masterTl.to("#w-phrase-0-0", {
+      className: "word-span",
+      duration: 0.1
+    }, 0.49);
+
+    masterTl.to("#w-phrase-0-1", {
+      className: "word-span active",
+      duration: 0.1
+    }, 0.49);
+    masterTl.to("#w-phrase-0-1", {
+      className: "word-span",
+      duration: 0.1
+    }, 0.9);
+
+    masterTl.to("#w-phrase-0-2", {
+      className: "word-span active",
+      duration: 0.1
+    }, 0.9);
+    masterTl.to("#w-phrase-0-2", {
+      className: "word-span",
+      duration: 0.1
+    }, 1.31);
+
+    masterTl.to("#w-phrase-0-3", {
+      className: "word-span active",
+      duration: 0.1
+    }, 1.31);
+    masterTl.to("#w-phrase-0-3", {
+      className: "word-span",
+      duration: 0.1
+    }, 1.72);
+
+    masterTl.set("#cp-phrase-1", { display: "block", opacity: 1 }, 1.72);
+    masterTl.set("#cp-phrase-1", { display: "none", opacity: 0 }, 2.82);
+
+    masterTl.to("#w-phrase-1-0", {
+      className: "word-span active",
+      duration: 0.1
+    }, 1.72);
+    masterTl.to("#w-phrase-1-0", {
+      className: "word-span",
+      duration: 0.1
+    }, 2);
+
+    masterTl.to("#w-phrase-1-1", {
+      className: "word-span active",
+      duration: 0.1
+    }, 2);
+    masterTl.to("#w-phrase-1-1", {
+      className: "word-span",
+      duration: 0.1
+    }, 2.34);
+
+    masterTl.to("#w-phrase-1-2", {
+      className: "word-span active",
+      duration: 0.1
+    }, 2.34);
+    masterTl.to("#w-phrase-1-2", {
+      className: "word-span",
+      duration: 0.1
+    }, 2.48);
+
+    masterTl.to("#w-phrase-1-3", {
+      className: "word-span active",
+      duration: 0.1
+    }, 2.48);
+    masterTl.to("#w-phrase-1-3", {
+      className: "word-span",
+      duration: 0.1
+    }, 2.82);
+
+    masterTl.set("#cp-phrase-2", { display: "block", opacity: 1 }, 2.82);
+    masterTl.set("#cp-phrase-2", { display: "none", opacity: 0 }, 4.53);
+
+    masterTl.to("#w-phrase-2-0", {
+      className: "word-span active",
+      duration: 0.1
+    }, 2.82);
+    masterTl.to("#w-phrase-2-0", {
+      className: "word-span",
+      duration: 0.1
+    }, 3.51);
+
+    masterTl.to("#w-phrase-2-1", {
+      className: "word-span active",
+      duration: 0.1
+    }, 3.51);
+    masterTl.to("#w-phrase-2-1", {
+      className: "word-span",
+      duration: 0.1
+    }, 3.92);
+
+    masterTl.to("#w-phrase-2-2", {
+      className: "word-span active",
+      duration: 0.1
+    }, 3.92);
+    masterTl.to("#w-phrase-2-2", {
+      className: "word-span",
+      duration: 0.1
+    }, 4.19);
+
+    masterTl.to("#w-phrase-2-3", {
+      className: "word-span active",
+      duration: 0.1
+    }, 4.19);
+    masterTl.to("#w-phrase-2-3", {
+      className: "word-span",
+      duration: 0.1
+    }, 4.53);
+
+    masterTl.set("#cp-phrase-3", { display: "block", opacity: 1 }, 4.53);
+    masterTl.set("#cp-phrase-3", { display: "none", opacity: 0 }, 5.56);
+
+    masterTl.to("#w-phrase-3-0", {
+      className: "word-span active",
+      duration: 0.1
+    }, 4.53);
+    masterTl.to("#w-phrase-3-0", {
+      className: "word-span",
+      duration: 0.1
+    }, 4.88);
+
+    masterTl.to("#w-phrase-3-1", {
+      className: "word-span active",
+      duration: 0.1
+    }, 4.88);
+    masterTl.to("#w-phrase-3-1", {
+      className: "word-span",
+      duration: 0.1
+    }, 5.56);
+
+    masterTl.set("#cp-phrase-4", { display: "block", opacity: 1 }, 5.56);
+    masterTl.set("#cp-phrase-4", { display: "none", opacity: 0 }, 6.93);
+
+    masterTl.to("#w-phrase-4-0", {
+      className: "word-span active",
+      duration: 0.1
+    }, 5.56);
+    masterTl.to("#w-phrase-4-0", {
+      className: "word-span",
+      duration: 0.1
+    }, 6.25);
+
+    masterTl.to("#w-phrase-4-1", {
+      className: "word-span active",
+      duration: 0.1
+    }, 6.25);
+    masterTl.to("#w-phrase-4-1", {
+      className: "word-span",
+      duration: 0.1
+    }, 6.45);
+
+    masterTl.to("#w-phrase-4-2", {
+      className: "word-span active",
+      duration: 0.1
+    }, 6.45);
+    masterTl.to("#w-phrase-4-2", {
+      className: "word-span",
+      duration: 0.1
+    }, 6.59);
+
+    masterTl.to("#w-phrase-4-3", {
+      className: "word-span active",
+      duration: 0.1
+    }, 6.59);
+    masterTl.to("#w-phrase-4-3", {
+      className: "word-span",
+      duration: 0.1
+    }, 6.93);
+
+    masterTl.set("#cp-phrase-5", { display: "block", opacity: 1 }, 6.93);
+    masterTl.set("#cp-phrase-5", { display: "none", opacity: 0 }, 8.44);
+
+    masterTl.to("#w-phrase-5-0", {
+      className: "word-span active",
+      duration: 0.1
+    }, 6.93);
+    masterTl.to("#w-phrase-5-0", {
+      className: "word-span",
+      duration: 0.1
+    }, 7.28);
+
+    masterTl.to("#w-phrase-5-1", {
+      className: "word-span active",
+      duration: 0.1
+    }, 7.28);
+    masterTl.to("#w-phrase-5-1", {
+      className: "word-span",
+      duration: 0.1
+    }, 7.48);
+
+    masterTl.to("#w-phrase-5-2", {
+      className: "word-span active",
+      duration: 0.1
+    }, 7.48);
+    masterTl.to("#w-phrase-5-2", {
+      className: "word-span",
+      duration: 0.1
+    }, 7.82);
+
+    masterTl.to("#w-phrase-5-3", {
+      className: "word-span active",
+      duration: 0.1
+    }, 7.82);
+    masterTl.to("#w-phrase-5-3", {
+      className: "word-span",
+      duration: 0.1
+    }, 8.44);
+
+    masterTl.set("#cp-phrase-6", { display: "block", opacity: 1 }, 8.79);
+    masterTl.set("#cp-phrase-6", { display: "none", opacity: 0 }, 9.74);
+
+    masterTl.to("#w-phrase-6-0", {
+      className: "word-span active",
+      duration: 0.1
+    }, 8.79);
+    masterTl.to("#w-phrase-6-0", {
+      className: "word-span",
+      duration: 0.1
+    }, 9.01);
+
+    masterTl.to("#w-phrase-6-1", {
+      className: "word-span active",
+      duration: 0.1
+    }, 9.01);
+    masterTl.to("#w-phrase-6-1", {
+      className: "word-span",
+      duration: 0.1
+    }, 9.74);
+
+    masterTl.set("#cp-phrase-7", { display: "block", opacity: 1 }, 9.74);
+    masterTl.set("#cp-phrase-7", { display: "none", opacity: 0 }, 12.09);
+
+    masterTl.to("#w-phrase-7-0", {
+      className: "word-span active",
+      duration: 0.1
+    }, 9.74);
+    masterTl.to("#w-phrase-7-0", {
+      className: "word-span",
+      duration: 0.1
+    }, 10.04);
+
+    masterTl.to("#w-phrase-7-1", {
+      className: "word-span active",
+      duration: 0.1
+    }, 10.04);
+    masterTl.to("#w-phrase-7-1", {
+      className: "word-span",
+      duration: 0.1
+    }, 10.84);
+
+    masterTl.to("#w-phrase-7-2", {
+      className: "word-span active",
+      duration: 0.1
+    }, 10.84);
+    masterTl.to("#w-phrase-7-2", {
+      className: "word-span",
+      duration: 0.1
+    }, 11.36);
+
+    masterTl.to("#w-phrase-7-3", {
+      className: "word-span active",
+      duration: 0.1
+    }, 11.36);
+    masterTl.to("#w-phrase-7-3", {
+      className: "word-span",
+      duration: 0.1
+    }, 12.09);
+
+    masterTl.set("#cp-phrase-8", { display: "block", opacity: 1 }, 12.09);
+    masterTl.set("#cp-phrase-8", { display: "none", opacity: 0 }, 13.04);
+
+    masterTl.to("#w-phrase-8-0", {
+      className: "word-span active",
+      duration: 0.1
+    }, 12.09);
+    masterTl.to("#w-phrase-8-0", {
+      className: "word-span",
+      duration: 0.1
+    }, 12.46);
+
+    masterTl.to("#w-phrase-8-1", {
+      className: "word-span active",
+      duration: 0.1
+    }, 12.46);
+    masterTl.to("#w-phrase-8-1", {
+      className: "word-span",
+      duration: 0.1
+    }, 13.04);
+
+    masterTl.set("#cp-phrase-9", { display: "block", opacity: 1 }, 13.04);
+    masterTl.set("#cp-phrase-9", { display: "none", opacity: 0 }, 14.44);
+
+    masterTl.to("#w-phrase-9-0", {
+      className: "word-span active",
+      duration: 0.1
+    }, 13.04);
+    masterTl.to("#w-phrase-9-0", {
+      className: "word-span",
+      duration: 0.1
+    }, 13.41);
+
+    masterTl.to("#w-phrase-9-1", {
+      className: "word-span active",
+      duration: 0.1
+    }, 13.41);
+    masterTl.to("#w-phrase-9-1", {
+      className: "word-span",
+      duration: 0.1
+    }, 13.7);
+
+    masterTl.to("#w-phrase-9-2", {
+      className: "word-span active",
+      duration: 0.1
+    }, 13.7);
+    masterTl.to("#w-phrase-9-2", {
+      className: "word-span",
+      duration: 0.1
+    }, 14.22);
+
+    masterTl.to("#w-phrase-9-3", {
+      className: "word-span active",
+      duration: 0.1
+    }, 14.22);
+    masterTl.to("#w-phrase-9-3", {
+      className: "word-span",
+      duration: 0.1
+    }, 14.44);
+
+    masterTl.set("#cp-phrase-10", { display: "block", opacity: 1 }, 14.44);
+    masterTl.set("#cp-phrase-10", { display: "none", opacity: 0 }, 16.2);
+
+    masterTl.to("#w-phrase-10-0", {
+      className: "word-span active",
+      duration: 0.1
+    }, 14.44);
+    masterTl.to("#w-phrase-10-0", {
+      className: "word-span",
+      duration: 0.1
+    }, 15.1);
+
+    masterTl.to("#w-phrase-10-1", {
+      className: "word-span active",
+      duration: 0.1
+    }, 15.1);
+    masterTl.to("#w-phrase-10-1", {
+      className: "word-span",
+      duration: 0.1
+    }, 15.46);
+
+    masterTl.to("#w-phrase-10-2", {
+      className: "word-span active",
+      duration: 0.1
+    }, 15.46);
+    masterTl.to("#w-phrase-10-2", {
+      className: "word-span",
+      duration: 0.1
+    }, 16.2);
+
+    masterTl.set("#cp-phrase-11", { display: "block", opacity: 1 }, 16.2);
+    masterTl.set("#cp-phrase-11", { display: "none", opacity: 0 }, 17.59);
+
+    masterTl.to("#w-phrase-11-0", {
+      className: "word-span active",
+      duration: 0.1
+    }, 16.2);
+    masterTl.to("#w-phrase-11-0", {
+      className: "word-span",
+      duration: 0.1
+    }, 16.49);
+
+    masterTl.to("#w-phrase-11-1", {
+      className: "word-span active",
+      duration: 0.1
+    }, 16.49);
+    masterTl.to("#w-phrase-11-1", {
+      className: "word-span",
+      duration: 0.1
+    }, 16.93);
+
+    masterTl.to("#w-phrase-11-2", {
+      className: "word-span active",
+      duration: 0.1
+    }, 16.93);
+    masterTl.to("#w-phrase-11-2", {
+      className: "word-span",
+      duration: 0.1
+    }, 17.37);
+
+    masterTl.to("#w-phrase-11-3", {
+      className: "word-span active",
+      duration: 0.1
+    }, 17.37);
+    masterTl.to("#w-phrase-11-3", {
+      className: "word-span",
+      duration: 0.1
+    }, 17.59);
+
+    masterTl.set("#cp-phrase-12", { display: "block", opacity: 1 }, 17.59);
+    masterTl.set("#cp-phrase-12", { display: "none", opacity: 0 }, 18.91);
+
+    masterTl.to("#w-phrase-12-0", {
+      className: "word-span active",
+      duration: 0.1
+    }, 17.59);
+    masterTl.to("#w-phrase-12-0", {
+      className: "word-span",
+      duration: 0.1
+    }, 17.88);
+
+    masterTl.to("#w-phrase-12-1", {
+      className: "word-span active",
+      duration: 0.1
+    }, 17.88);
+    masterTl.to("#w-phrase-12-1", {
+      className: "word-span",
+      duration: 0.1
+    }, 18.1);
+
+    masterTl.to("#w-phrase-12-2", {
+      className: "word-span active",
+      duration: 0.1
+    }, 18.1);
+    masterTl.to("#w-phrase-12-2", {
+      className: "word-span",
+      duration: 0.1
+    }, 18.91);
+
+    masterTl.set("#cp-phrase-13", { display: "block", opacity: 1 }, 19.26);
+    masterTl.set("#cp-phrase-13", { display: "none", opacity: 0 }, 20.33);
+
+    masterTl.to("#w-phrase-13-0", {
+      className: "word-span active",
+      duration: 0.1
+    }, 19.26);
+    masterTl.to("#w-phrase-13-0", {
+      className: "word-span",
+      duration: 0.1
+    }, 19.55);
+
+    masterTl.to("#w-phrase-13-1", {
+      className: "word-span active",
+      duration: 0.1
+    }, 19.55);
+    masterTl.to("#w-phrase-13-1", {
+      className: "word-span",
+      duration: 0.1
+    }, 19.9);
+
+    masterTl.to("#w-phrase-13-2", {
+      className: "word-span active",
+      duration: 0.1
+    }, 19.9);
+    masterTl.to("#w-phrase-13-2", {
+      className: "word-span",
+      duration: 0.1
+    }, 20.04);
+
+    masterTl.to("#w-phrase-13-3", {
+      className: "word-span active",
+      duration: 0.1
+    }, 20.04);
+    masterTl.to("#w-phrase-13-3", {
+      className: "word-span",
+      duration: 0.1
+    }, 20.33);
+
+    masterTl.set("#cp-phrase-14", { display: "block", opacity: 1 }, 20.33);
+    masterTl.set("#cp-phrase-14", { display: "none", opacity: 0 }, 21.33);
+
+    masterTl.to("#w-phrase-14-0", {
+      className: "word-span active",
+      duration: 0.1
+    }, 20.33);
+    masterTl.to("#w-phrase-14-0", {
+      className: "word-span",
+      duration: 0.1
+    }, 21.33);
+
+    masterTl.set("#cp-phrase-15", { display: "block", opacity: 1 }, 21.33);
+    masterTl.set("#cp-phrase-15", { display: "none", opacity: 0 }, 22.47);
+
+    masterTl.to("#w-phrase-15-0", {
+      className: "word-span active",
+      duration: 0.1
+    }, 21.33);
+    masterTl.to("#w-phrase-15-0", {
+      className: "word-span",
+      duration: 0.1
+    }, 21.61);
+
+    masterTl.to("#w-phrase-15-1", {
+      className: "word-span active",
+      duration: 0.1
+    }, 21.61);
+    masterTl.to("#w-phrase-15-1", {
+      className: "word-span",
+      duration: 0.1
+    }, 21.75);
+
+    masterTl.to("#w-phrase-15-2", {
+      className: "word-span active",
+      duration: 0.1
+    }, 21.75);
+    masterTl.to("#w-phrase-15-2", {
+      className: "word-span",
+      duration: 0.1
+    }, 22.04);
+
+    masterTl.to("#w-phrase-15-3", {
+      className: "word-span active",
+      duration: 0.1
+    }, 22.04);
+    masterTl.to("#w-phrase-15-3", {
+      className: "word-span",
+      duration: 0.1
+    }, 22.47);
+
+    masterTl.set("#cp-phrase-16", { display: "block", opacity: 1 }, 22.47);
+    masterTl.set("#cp-phrase-16", { display: "none", opacity: 0 }, 23.96);
+
+    masterTl.to("#w-phrase-16-0", {
+      className: "word-span active",
+      duration: 0.1
+    }, 22.47);
+    masterTl.to("#w-phrase-16-0", {
+      className: "word-span",
+      duration: 0.1
+    }, 23.04);
+
+    masterTl.to("#w-phrase-16-1", {
+      className: "word-span active",
+      duration: 0.1
+    }, 23.04);
+    masterTl.to("#w-phrase-16-1", {
+      className: "word-span",
+      duration: 0.1
+    }, 23.25);
+
+    masterTl.to("#w-phrase-16-2", {
+      className: "word-span active",
+      duration: 0.1
+    }, 23.25);
+    masterTl.to("#w-phrase-16-2", {
+      className: "word-span",
+      duration: 0.1
+    }, 23.68);
+
+    masterTl.to("#w-phrase-16-3", {
+      className: "word-span active",
+      duration: 0.1
+    }, 23.68);
+    masterTl.to("#w-phrase-16-3", {
+      className: "word-span",
+      duration: 0.1
+    }, 23.96);
+
+    masterTl.set("#cp-phrase-17", { display: "block", opacity: 1 }, 23.96);
+    masterTl.set("#cp-phrase-17", { display: "none", opacity: 0 }, 25.32);
+
+    masterTl.to("#w-phrase-17-0", {
+      className: "word-span active",
+      duration: 0.1
+    }, 23.96);
+    masterTl.to("#w-phrase-17-0", {
+      className: "word-span",
+      duration: 0.1
+    }, 24.53);
+
+    masterTl.to("#w-phrase-17-1", {
+      className: "word-span active",
+      duration: 0.1
+    }, 24.53);
+    masterTl.to("#w-phrase-17-1", {
+      className: "word-span",
+      duration: 0.1
+    }, 24.89);
+
+    masterTl.to("#w-phrase-17-2", {
+      className: "word-span active",
+      duration: 0.1
+    }, 24.89);
+    masterTl.to("#w-phrase-17-2", {
+      className: "word-span",
+      duration: 0.1
+    }, 25.1);
+
+    masterTl.to("#w-phrase-17-3", {
+      className: "word-span active",
+      duration: 0.1
+    }, 25.1);
+    masterTl.to("#w-phrase-17-3", {
+      className: "word-span",
+      duration: 0.1
+    }, 25.32);
+
+    masterTl.set("#cp-phrase-18", { display: "block", opacity: 1 }, 25.32);
+    masterTl.set("#cp-phrase-18", { display: "none", opacity: 0 }, 26.53);
+
+    masterTl.to("#w-phrase-18-0", {
+      className: "word-span active",
+      duration: 0.1
+    }, 25.32);
+    masterTl.to("#w-phrase-18-0", {
+      className: "word-span",
+      duration: 0.1
+    }, 25.46);
+
+    masterTl.to("#w-phrase-18-1", {
+      className: "word-span active",
+      duration: 0.1
+    }, 25.46);
+    masterTl.to("#w-phrase-18-1", {
+      className: "word-span",
+      duration: 0.1
+    }, 25.74);
+
+    masterTl.to("#w-phrase-18-2", {
+      className: "word-span active",
+      duration: 0.1
+    }, 25.74);
+    masterTl.to("#w-phrase-18-2", {
+      className: "word-span",
+      duration: 0.1
+    }, 26.53);
+
+    masterTl.set("#cp-phrase-19", { display: "block", opacity: 1 }, 26.53);
+    masterTl.set("#cp-phrase-19", { display: "none", opacity: 0 }, 28.38);
+
+    masterTl.to("#w-phrase-19-0", {
+      className: "word-span active",
+      duration: 0.1
+    }, 26.53);
+    masterTl.to("#w-phrase-19-0", {
+      className: "word-span",
+      duration: 0.1
+    }, 26.96);
+
+    masterTl.to("#w-phrase-19-1", {
+      className: "word-span active",
+      duration: 0.1
+    }, 26.96);
+    masterTl.to("#w-phrase-19-1", {
+      className: "word-span",
+      duration: 0.1
+    }, 27.67);
+
+    masterTl.to("#w-phrase-19-2", {
+      className: "word-span active",
+      duration: 0.1
+    }, 27.67);
+    masterTl.to("#w-phrase-19-2", {
+      className: "word-span",
+      duration: 0.1
+    }, 27.81);
+
+    masterTl.to("#w-phrase-19-3", {
+      className: "word-span active",
+      duration: 0.1
+    }, 27.81);
+    masterTl.to("#w-phrase-19-3", {
+      className: "word-span",
+      duration: 0.1
+    }, 28.38);
+
+    masterTl.set("#cp-phrase-20", { display: "block", opacity: 1 }, 28.38);
+    masterTl.set("#cp-phrase-20", { display: "none", opacity: 0 }, 30.02);
+
+    masterTl.to("#w-phrase-20-0", {
+      className: "word-span active",
+      duration: 0.1
+    }, 28.38);
+    masterTl.to("#w-phrase-20-0", {
+      className: "word-span",
+      duration: 0.1
+    }, 28.81);
+
+    masterTl.to("#w-phrase-20-1", {
+      className: "word-span active",
+      duration: 0.1
+    }, 28.81);
+    masterTl.to("#w-phrase-20-1", {
+      className: "word-span",
+      duration: 0.1
+    }, 29.16);
+
+    masterTl.to("#w-phrase-20-2", {
+      className: "word-span active",
+      duration: 0.1
+    }, 29.16);
+    masterTl.to("#w-phrase-20-2", {
+      className: "word-span",
+      duration: 0.1
+    }, 29.52);
+
+    masterTl.to("#w-phrase-20-3", {
+      className: "word-span active",
+      duration: 0.1
+    }, 29.52);
+    masterTl.to("#w-phrase-20-3", {
+      className: "word-span",
+      duration: 0.1
+    }, 30.02);
+
+    masterTl.set("#cp-phrase-21", { display: "block", opacity: 1 }, 30.37);
+    masterTl.set("#cp-phrase-21", { display: "none", opacity: 0 }, 32.23);
+
+    masterTl.to("#w-phrase-21-0", {
+      className: "word-span active",
+      duration: 0.1
+    }, 30.37);
+    masterTl.to("#w-phrase-21-0", {
+      className: "word-span",
+      duration: 0.1
+    }, 31.18);
+
+    masterTl.to("#w-phrase-21-1", {
+      className: "word-span active",
+      duration: 0.1
+    }, 31.18);
+    masterTl.to("#w-phrase-21-1", {
+      className: "word-span",
+      duration: 0.1
+    }, 31.67);
+
+    masterTl.to("#w-phrase-21-2", {
+      className: "word-span active",
+      duration: 0.1
+    }, 31.67);
+    masterTl.to("#w-phrase-21-2", {
+      className: "word-span",
+      duration: 0.1
+    }, 31.91);
+
+    masterTl.to("#w-phrase-21-3", {
+      className: "word-span active",
+      duration: 0.1
+    }, 31.91);
+    masterTl.to("#w-phrase-21-3", {
+      className: "word-span",
+      duration: 0.1
+    }, 32.23);
+
+    masterTl.set("#cp-phrase-22", { display: "block", opacity: 1 }, 32.23);
+    masterTl.set("#cp-phrase-22", { display: "none", opacity: 0 }, 33.77);
+
+    masterTl.to("#w-phrase-22-0", {
+      className: "word-span active",
+      duration: 0.1
+    }, 32.23);
+    masterTl.to("#w-phrase-22-0", {
+      className: "word-span",
+      duration: 0.1
+    }, 32.72);
+
+    masterTl.to("#w-phrase-22-1", {
+      className: "word-span active",
+      duration: 0.1
+    }, 32.72);
+    masterTl.to("#w-phrase-22-1", {
+      className: "word-span",
+      duration: 0.1
+    }, 33.04);
+
+    masterTl.to("#w-phrase-22-2", {
+      className: "word-span active",
+      duration: 0.1
+    }, 33.04);
+    masterTl.to("#w-phrase-22-2", {
+      className: "word-span",
+      duration: 0.1
+    }, 33.37);
+
+    masterTl.to("#w-phrase-22-3", {
+      className: "word-span active",
+      duration: 0.1
+    }, 33.37);
+    masterTl.to("#w-phrase-22-3", {
+      className: "word-span",
+      duration: 0.1
+    }, 33.77);
+
+    masterTl.set("#cp-phrase-23", { display: "block", opacity: 1 }, 33.77);
+    masterTl.set("#cp-phrase-23", { display: "none", opacity: 0 }, 35.72);
+
+    masterTl.to("#w-phrase-23-0", {
+      className: "word-span active",
+      duration: 0.1
+    }, 33.77);
+    masterTl.to("#w-phrase-23-0", {
+      className: "word-span",
+      duration: 0.1
+    }, 34.42);
+
+    masterTl.to("#w-phrase-23-1", {
+      className: "word-span active",
+      duration: 0.1
+    }, 34.42);
+    masterTl.to("#w-phrase-23-1", {
+      className: "word-span",
+      duration: 0.1
+    }, 34.74);
+
+    masterTl.to("#w-phrase-23-2", {
+      className: "word-span active",
+      duration: 0.1
+    }, 34.74);
+    masterTl.to("#w-phrase-23-2", {
+      className: "word-span",
+      duration: 0.1
+    }, 35.23);
+
+    masterTl.to("#w-phrase-23-3", {
+      className: "word-span active",
+      duration: 0.1
+    }, 35.23);
+    masterTl.to("#w-phrase-23-3", {
+      className: "word-span",
+      duration: 0.1
+    }, 35.72);
+
+    masterTl.set("#cp-phrase-24", { display: "block", opacity: 1 }, 35.72);
+    masterTl.set("#cp-phrase-24", { display: "none", opacity: 0 }, 37.17);
+
+    masterTl.to("#w-phrase-24-0", {
+      className: "word-span active",
+      duration: 0.1
+    }, 35.72);
+    masterTl.to("#w-phrase-24-0", {
+      className: "word-span",
+      duration: 0.1
+    }, 36.53);
+
+    masterTl.to("#w-phrase-24-1", {
+      className: "word-span active",
+      duration: 0.1
+    }, 36.53);
+    masterTl.to("#w-phrase-24-1", {
+      className: "word-span",
+      duration: 0.1
+    }, 37.17);
+
+    masterTl.set("#cp-phrase-25", { display: "block", opacity: 1 }, 37.17);
+    masterTl.set("#cp-phrase-25", { display: "none", opacity: 0 }, 38.55);
+
+    masterTl.to("#w-phrase-25-0", {
+      className: "word-span active",
+      duration: 0.1
+    }, 37.17);
+    masterTl.to("#w-phrase-25-0", {
+      className: "word-span",
+      duration: 0.1
+    }, 37.34);
+
+    masterTl.to("#w-phrase-25-1", {
+      className: "word-span active",
+      duration: 0.1
+    }, 37.34);
+    masterTl.to("#w-phrase-25-1", {
+      className: "word-span",
+      duration: 0.1
+    }, 37.9);
+
+    masterTl.to("#w-phrase-25-2", {
+      className: "word-span active",
+      duration: 0.1
+    }, 37.9);
+    masterTl.to("#w-phrase-25-2", {
+      className: "word-span",
+      duration: 0.1
+    }, 38.39);
+
+    masterTl.to("#w-phrase-25-3", {
+      className: "word-span active",
+      duration: 0.1
+    }, 38.39);
+    masterTl.to("#w-phrase-25-3", {
+      className: "word-span",
+      duration: 0.1
+    }, 38.55);
+
+    masterTl.set("#cp-phrase-26", { display: "block", opacity: 1 }, 38.55);
+    masterTl.set("#cp-phrase-26", { display: "none", opacity: 0 }, 40.82);
+
+    masterTl.to("#w-phrase-26-0", {
+      className: "word-span active",
+      duration: 0.1
+    }, 38.55);
+    masterTl.to("#w-phrase-26-0", {
+      className: "word-span",
+      duration: 0.1
+    }, 38.96);
+
+    masterTl.to("#w-phrase-26-1", {
+      className: "word-span active",
+      duration: 0.1
+    }, 38.96);
+    masterTl.to("#w-phrase-26-1", {
+      className: "word-span",
+      duration: 0.1
+    }, 39.77);
+
+    masterTl.to("#w-phrase-26-2", {
+      className: "word-span active",
+      duration: 0.1
+    }, 39.77);
+    masterTl.to("#w-phrase-26-2", {
+      className: "word-span",
+      duration: 0.1
+    }, 40.33);
+
+    masterTl.to("#w-phrase-26-3", {
+      className: "word-span active",
+      duration: 0.1
+    }, 40.33);
+    masterTl.to("#w-phrase-26-3", {
+      className: "word-span",
+      duration: 0.1
+    }, 40.82);
+
+    masterTl.set("#cp-phrase-27", { display: "block", opacity: 1 }, 40.82);
+    masterTl.set("#cp-phrase-27", { display: "none", opacity: 0 }, 42.36);
+
+    masterTl.to("#w-phrase-27-0", {
+      className: "word-span active",
+      duration: 0.1
+    }, 40.82);
+    masterTl.to("#w-phrase-27-0", {
+      className: "word-span",
+      duration: 0.1
+    }, 41.22);
+
+    masterTl.to("#w-phrase-27-1", {
+      className: "word-span active",
+      duration: 0.1
+    }, 41.22);
+    masterTl.to("#w-phrase-27-1", {
+      className: "word-span",
+      duration: 0.1
+    }, 41.55);
+
+    masterTl.to("#w-phrase-27-2", {
+      className: "word-span active",
+      duration: 0.1
+    }, 41.55);
+    masterTl.to("#w-phrase-27-2", {
+      className: "word-span",
+      duration: 0.1
+    }, 41.79);
+
+    masterTl.to("#w-phrase-27-3", {
+      className: "word-span active",
+      duration: 0.1
+    }, 41.79);
+    masterTl.to("#w-phrase-27-3", {
+      className: "word-span",
+      duration: 0.1
+    }, 42.36);
+
+    masterTl.set("#cp-phrase-28", { display: "block", opacity: 1 }, 42.36);
+    masterTl.set("#cp-phrase-28", { display: "none", opacity: 0 }, 43.33);
+
+    masterTl.to("#w-phrase-28-0", {
+      className: "word-span active",
+      duration: 0.1
+    }, 42.36);
+    masterTl.to("#w-phrase-28-0", {
+      className: "word-span",
+      duration: 0.1
+    }, 43.33);
+
+    // Global timeline seeker for HyperFrames puppeteer render engine
+    window.__seekTimeline = function(timeSec) {
+      masterTl.seek(timeSec);
+    };
+    window.__totalDuration = 43.368;
+  </script>
+</body>
+</html>

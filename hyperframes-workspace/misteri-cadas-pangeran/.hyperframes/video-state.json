@@ -1,0 +1,206 @@
+{
+  "version": 1,
+  "historyId": "d74c350a-a801-4b08-92ed-3f080633a1af",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/beat-01.jpg": {
+      "hash": "2d1e76d72982bc586239cfdacc9c8b2451ffcc2551c4dee30f629766c8af68d7",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/2d/2d1e76d72982bc586239cfdacc9c8b2451ffcc2551c4dee30f629766c8af68d7"
+    },
+    "assets/beat-02.jpg": {
+      "hash": "f913e6a3b56098746ddf27b3e005b51a279262faca6da1c98eeea6ac13e7b8c7",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/f9/f913e6a3b56098746ddf27b3e005b51a279262faca6da1c98eeea6ac13e7b8c7"
+    },
+    "assets/beat-03.jpg": {
+      "hash": "38d676912431d2d79b2bdc42e03759d75ceaf9b4948f6b65b4ec61912c2141ed",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/38/38d676912431d2d79b2bdc42e03759d75ceaf9b4948f6b65b4ec61912c2141ed"
+    },
+    "assets/beat-06.jpg": {
+      "hash": "2d1e76d72982bc586239cfdacc9c8b2451ffcc2551c4dee30f629766c8af68d7",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/2d/2d1e76d72982bc586239cfdacc9c8b2451ffcc2551c4dee30f629766c8af68d7"
+    },
+    "assets/beat-07.jpg": {
+      "hash": "68634699ea69499e4f6bebb8892fa9b8e66e7fce1f3c34dfd6523de9155ff22a",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/68/68634699ea69499e4f6bebb8892fa9b8e66e7fce1f3c34dfd6523de9155ff22a"
+    },
+    "assets/beat-09.jpg": {
+      "hash": "6e5f9fbf97c003442f0934a78f5730c2bdac73518aa92ee8df8bc42c39670db0",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/6e/6e5f9fbf97c003442f0934a78f5730c2bdac73518aa92ee8df8bc42c39670db0"
+    },
+    "assets/beat-10.jpg": {
+      "hash": "85153672bf8e28d12018d6d069cb2281fb85a5ed7af0f9c174ed777945610ef4",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/85/85153672bf8e28d12018d6d069cb2281fb85a5ed7af0f9c174ed777945610ef4"
+    },
+    "assets/beat-11.jpg": {
+      "hash": "fba8635c16e71205dbc2db7f587436f00bc75075718938b547b5f1fafef16bbc",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/fb/fba8635c16e71205dbc2db7f587436f00bc75075718938b547b5f1fafef16bbc"
+    },
+    "assets/beat-12.jpg": {
+      "hash": "74bbcb46afb988d5409f3f761ddfd160407f355868b8d80f4b0c15dae7bc20bc",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/74/74bbcb46afb988d5409f3f761ddfd160407f355868b8d80f4b0c15dae7bc20bc"
+    },
+    "assets/beat-13.jpg": {
+      "hash": "cb632f3d54b2a56e4834421d5fae3b02fa7365319491835cbe7e9e42d12af93e",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/cb/cb632f3d54b2a56e4834421d5fae3b02fa7365319491835cbe7e9e42d12af93e"
+    },
+    "assets/beat-14.jpg": {
+      "hash": "2656a185ae312c1ecbc63e3e893ac2d22294ae8d723b6758eefc7742cf27fd11",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/26/2656a185ae312c1ecbc63e3e893ac2d22294ae8d723b6758eefc7742cf27fd11"
+    },
+    "assets/cadas-cantilever-lower-road.jpg": {
+      "hash": "cb632f3d54b2a56e4834421d5fae3b02fa7365319491835cbe7e9e42d12af93e",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/cb/cb632f3d54b2a56e4834421d5fae3b02fa7365319491835cbe7e9e42d12af93e"
+    },
+    "assets/cadas-car-honking-fog.jpg": {
+      "hash": "74bbcb46afb988d5409f3f761ddfd160407f355868b8d80f4b0c15dae7bc20bc",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/74/74bbcb46afb988d5409f3f761ddfd160407f355868b8d80f4b0c15dae7bc20bc"
+    },
+    "assets/cadas-daendels-officer.jpg": {
+      "hash": "38d676912431d2d79b2bdc42e03759d75ceaf9b4948f6b65b4ec61912c2141ed",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/38/38d676912431d2d79b2bdc42e03759d75ceaf9b4948f6b65b4ec61912c2141ed"
+    },
+    "assets/cadas-ghostly-worker-crowbar.jpg": {
+      "hash": "f913e6a3b56098746ddf27b3e005b51a279262faca6da1c98eeea6ac13e7b8c7",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/f9/f913e6a3b56098746ddf27b3e005b51a279262faca6da1c98eeea6ac13e7b8c7"
+    },
+    "assets/cadas-mass-graves-memorial.jpg": {
+      "hash": "6e5f9fbf97c003442f0934a78f5730c2bdac73518aa92ee8df8bc42c39670db0",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/6e/6e5f9fbf97c003442f0934a78f5730c2bdac73518aa92ee8df8bc42c39670db0"
+    },
+    "assets/cadas-monument-twilight.jpg": {
+      "hash": "2656a185ae312c1ecbc63e3e893ac2d22294ae8d723b6758eefc7742cf27fd11",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/26/2656a185ae312c1ecbc63e3e893ac2d22294ae8d723b6758eefc7742cf27fd11"
+    },
+    "assets/cadas-pangeran-kornel-defiance.jpg": {
+      "hash": "68634699ea69499e4f6bebb8892fa9b8e66e7fce1f3c34dfd6523de9155ff22a",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/68/68634699ea69499e4f6bebb8892fa9b8e66e7fce1f3c34dfd6523de9155ff22a"
+    },
+    "assets/cadas-ravine-mass-corpses.jpg": {
+      "hash": "2d1e76d72982bc586239cfdacc9c8b2451ffcc2551c4dee30f629766c8af68d7",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/2d/2d1e76d72982bc586239cfdacc9c8b2451ffcc2551c4dee30f629766c8af68d7"
+    },
+    "assets/cadas-three-beasts-auras.jpg": {
+      "hash": "85153672bf8e28d12018d6d069cb2281fb85a5ed7af0f9c174ed777945610ef4",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/85/85153672bf8e28d12018d6d069cb2281fb85a5ed7af0f9c174ed777945610ef4"
+    },
+    "assets/cadas-upper-road-fog.jpg": {
+      "hash": "fba8635c16e71205dbc2db7f587436f00bc75075718938b547b5f1fafef16bbc",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/fb/fba8635c16e71205dbc2db7f587436f00bc75075718938b547b5f1fafef16bbc"
+    },
+    "assets/cover-shot-00.jpg": {
+      "hash": "2fdc7bcde67dc54da9403f583626eb060662097026cde9d633dbc4ef2acf577c",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/2f/2fdc7bcde67dc54da9403f583626eb060662097026cde9d633dbc4ef2acf577c"
+    },
+    "assets/shot-01.jpg": {
+      "hash": "2d1e76d72982bc586239cfdacc9c8b2451ffcc2551c4dee30f629766c8af68d7",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/2d/2d1e76d72982bc586239cfdacc9c8b2451ffcc2551c4dee30f629766c8af68d7"
+    },
+    "assets/shot-02.jpg": {
+      "hash": "f913e6a3b56098746ddf27b3e005b51a279262faca6da1c98eeea6ac13e7b8c7",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/f9/f913e6a3b56098746ddf27b3e005b51a279262faca6da1c98eeea6ac13e7b8c7"
+    },
+    "assets/shot-03.jpg": {
+      "hash": "38d676912431d2d79b2bdc42e03759d75ceaf9b4948f6b65b4ec61912c2141ed",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/38/38d676912431d2d79b2bdc42e03759d75ceaf9b4948f6b65b4ec61912c2141ed"
+    },
+    "assets/shot-06.jpg": {
+      "hash": "2d1e76d72982bc586239cfdacc9c8b2451ffcc2551c4dee30f629766c8af68d7",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/2d/2d1e76d72982bc586239cfdacc9c8b2451ffcc2551c4dee30f629766c8af68d7"
+    },
+    "assets/shot-07.jpg": {
+      "hash": "68634699ea69499e4f6bebb8892fa9b8e66e7fce1f3c34dfd6523de9155ff22a",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/68/68634699ea69499e4f6bebb8892fa9b8e66e7fce1f3c34dfd6523de9155ff22a"
+    },
+    "assets/shot-09.jpg": {
+      "hash": "6e5f9fbf97c003442f0934a78f5730c2bdac73518aa92ee8df8bc42c39670db0",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/6e/6e5f9fbf97c003442f0934a78f5730c2bdac73518aa92ee8df8bc42c39670db0"
+    },
+    "assets/shot-10.jpg": {
+      "hash": "85153672bf8e28d12018d6d069cb2281fb85a5ed7af0f9c174ed777945610ef4",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/85/85153672bf8e28d12018d6d069cb2281fb85a5ed7af0f9c174ed777945610ef4"
+    },
+    "assets/shot-11.jpg": {
+      "hash": "fba8635c16e71205dbc2db7f587436f00bc75075718938b547b5f1fafef16bbc",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/fb/fba8635c16e71205dbc2db7f587436f00bc75075718938b547b5f1fafef16bbc"
+    },
+    "assets/shot-12.jpg": {
+      "hash": "74bbcb46afb988d5409f3f761ddfd160407f355868b8d80f4b0c15dae7bc20bc",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/74/74bbcb46afb988d5409f3f761ddfd160407f355868b8d80f4b0c15dae7bc20bc"
+    },
+    "assets/shot-13.jpg": {
+      "hash": "cb632f3d54b2a56e4834421d5fae3b02fa7365319491835cbe7e9e42d12af93e",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/cb/cb632f3d54b2a56e4834421d5fae3b02fa7365319491835cbe7e9e42d12af93e"
+    },
+    "assets/shot-14.jpg": {
+      "hash": "2656a185ae312c1ecbc63e3e893ac2d22294ae8d723b6758eefc7742cf27fd11",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/26/2656a185ae312c1ecbc63e3e893ac2d22294ae8d723b6758eefc7742cf27fd11"
+    },
+    "hyperframes.json": {
+      "hash": "12bb941b1e4060ce7418673e6ecf96e5aec4b3032a6640b3842a7f519534b7a2",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/12/12bb941b1e4060ce7418673e6ecf96e5aec4b3032a6640b3842a7f519534b7a2"
+    },
+    "index.html": {
+      "hash": "0f23cfb3099be9f82964c418fb275570ca28a4980b84250bd71b96491d3ca1b2",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/0f/0f23cfb3099be9f82964c418fb275570ca28a4980b84250bd71b96491d3ca1b2"
+    },
+    "assets/beat-04.jpg": {
+      "hash": "a12f658354f84b906052df9c832cf1c218c3ca97ae7a03d9f449dc44437907bd",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/a1/a12f658354f84b906052df9c832cf1c218c3ca97ae7a03d9f449dc44437907bd"
+    },
+    "assets/beat-05.jpg": {
+      "hash": "a59e6d481caf38c2738403fb4a4119e15d15286b22a27889850aac427aeb37d6",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/a5/a59e6d481caf38c2738403fb4a4119e15d15286b22a27889850aac427aeb37d6"
+    },
+    "assets/beat-08.jpg": {
+      "hash": "c59c5bf394b347242d11bb882903cd24391aacd60d3ed449293de4d1c40a1a24",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/c5/c59c5bf394b347242d11bb882903cd24391aacd60d3ed449293de4d1c40a1a24"
+    },
+    "assets/cadas-cannon-blast-rock.jpg": {
+      "hash": "a59e6d481caf38c2738403fb4a4119e15d15286b22a27889850aac427aeb37d6",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/a5/a59e6d481caf38c2738403fb4a4119e15d15286b22a27889850aac427aeb37d6"
+    },
+    "assets/cadas-handshake-standoff.jpg": {
+      "hash": "c59c5bf394b347242d11bb882903cd24391aacd60d3ed449293de4d1c40a1a24",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/c5/c59c5bf394b347242d11bb882903cd24391aacd60d3ed449293de4d1c40a1a24"
+    },
+    "assets/cadas-laborers-climbing-cliff.jpg": {
+      "hash": "a12f658354f84b906052df9c832cf1c218c3ca97ae7a03d9f449dc44437907bd",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/a1/a12f658354f84b906052df9c832cf1c218c3ca97ae7a03d9f449dc44437907bd"
+    },
+    "assets/shot-04.jpg": {
+      "hash": "a12f658354f84b906052df9c832cf1c218c3ca97ae7a03d9f449dc44437907bd",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/a1/a12f658354f84b906052df9c832cf1c218c3ca97ae7a03d9f449dc44437907bd"
+    },
+    "assets/shot-05.jpg": {
+      "hash": "a59e6d481caf38c2738403fb4a4119e15d15286b22a27889850aac427aeb37d6",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/a5/a59e6d481caf38c2738403fb4a4119e15d15286b22a27889850aac427aeb37d6"
+    },
+    "assets/shot-08.jpg": {
+      "hash": "c59c5bf394b347242d11bb882903cd24391aacd60d3ed449293de4d1c40a1a24",
+      "content": "/Users/beny/.cache/hyperframes/history/d74c350a-a801-4b08-92ed-3f080633a1af/blobs/c5/c59c5bf394b347242d11bb882903cd24391aacd60d3ed449293de4d1c40a1a24"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "02d724c8-8ec3-472f-b4a1-fb02c564b657",
+      "completedAt": 1795346405619,
+      "output": "/Users/beny/Documents/Project-self/Content-automation/public/renders/misteri-cadas-pangeran/temp-visual-timeline.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

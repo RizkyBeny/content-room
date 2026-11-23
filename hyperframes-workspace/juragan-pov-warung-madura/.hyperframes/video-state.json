@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "historyId": "9a9ce621-1c94-4af8-8dc7-5bdf61390290",
+  "currentRevision": "63d16e24-e6bb-4f18-b640-2c25fea6c15c",
+  "pendingChanges": false,
+  "files": {
+    "assets/beat-01.jpg": {
+      "hash": "5ba87282756217f2cdacbf3847a5e107bdbb30dfe979f6691994f1e4fa7aa86f",
+      "content": "/Users/beny/.cache/hyperframes/history/9a9ce621-1c94-4af8-8dc7-5bdf61390290/blobs/5b/5ba87282756217f2cdacbf3847a5e107bdbb30dfe979f6691994f1e4fa7aa86f"
+    },
+    "assets/beat-06.jpg": {
+      "hash": "bcaaccd374e3d99df4f6cdb06dab7843ae146c2758480ac8c743aa01e0135ed9",
+      "content": "/Users/beny/.cache/hyperframes/history/9a9ce621-1c94-4af8-8dc7-5bdf61390290/blobs/bc/bcaaccd374e3d99df4f6cdb06dab7843ae146c2758480ac8c743aa01e0135ed9"
+    },
+    "assets/beat-07.jpg": {
+      "hash": "ffdccc431ae618be38053bcc3f5fb21b6f9003eefc1c1b24a04aa4b3f3fe99c1",
+      "content": "/Users/beny/.cache/hyperframes/history/9a9ce621-1c94-4af8-8dc7-5bdf61390290/blobs/ff/ffdccc431ae618be38053bcc3f5fb21b6f9003eefc1c1b24a04aa4b3f3fe99c1"
+    },
+    "assets/madura-convenience-closed-neon.jpg": {
+      "hash": "ffdccc431ae618be38053bcc3f5fb21b6f9003eefc1c1b24a04aa4b3f3fe99c1",
+      "content": "/Users/beny/.cache/hyperframes/history/9a9ce621-1c94-4af8-8dc7-5bdf61390290/blobs/ff/ffdccc431ae618be38053bcc3f5fb21b6f9003eefc1c1b24a04aa4b3f3fe99c1"
+    },
+    "assets/madura-man-envelope-night.jpg": {
+      "hash": "5ba87282756217f2cdacbf3847a5e107bdbb30dfe979f6691994f1e4fa7aa86f",
+      "content": "/Users/beny/.cache/hyperframes/history/9a9ce621-1c94-4af8-8dc7-5bdf61390290/blobs/5b/5ba87282756217f2cdacbf3847a5e107bdbb30dfe979f6691994f1e4fa7aa86f"
+    },
+    "assets/madura-midnight-shift-sleeping.jpg": {
+      "hash": "bcaaccd374e3d99df4f6cdb06dab7843ae146c2758480ac8c743aa01e0135ed9",
+      "content": "/Users/beny/.cache/hyperframes/history/9a9ce621-1c94-4af8-8dc7-5bdf61390290/blobs/bc/bcaaccd374e3d99df4f6cdb06dab7843ae146c2758480ac8c743aa01e0135ed9"
+    },
+    "assets/shot-01.jpg": {
+      "hash": "5ba87282756217f2cdacbf3847a5e107bdbb30dfe979f6691994f1e4fa7aa86f",
+      "content": "/Users/beny/.cache/hyperframes/history/9a9ce621-1c94-4af8-8dc7-5bdf61390290/blobs/5b/5ba87282756217f2cdacbf3847a5e107bdbb30dfe979f6691994f1e4fa7aa86f"
+    },
+    "assets/shot-06.jpg": {
+      "hash": "bcaaccd374e3d99df4f6cdb06dab7843ae146c2758480ac8c743aa01e0135ed9",
+      "content": "/Users/beny/.cache/hyperframes/history/9a9ce621-1c94-4af8-8dc7-5bdf61390290/blobs/bc/bcaaccd374e3d99df4f6cdb06dab7843ae146c2758480ac8c743aa01e0135ed9"
+    },
+    "assets/shot-07.jpg": {
+      "hash": "ffdccc431ae618be38053bcc3f5fb21b6f9003eefc1c1b24a04aa4b3f3fe99c1",
+      "content": "/Users/beny/.cache/hyperframes/history/9a9ce621-1c94-4af8-8dc7-5bdf61390290/blobs/ff/ffdccc431ae618be38053bcc3f5fb21b6f9003eefc1c1b24a04aa4b3f3fe99c1"
+    },
+    "index.html": {
+      "hash": "4dbb5f5ecbdc99a0c660fa290a93496379f524b34b3ef5db8aafb6d6d44bdca1",
+      "content": "/Users/beny/.cache/hyperframes/history/9a9ce621-1c94-4af8-8dc7-5bdf61390290/blobs/4d/4dbb5f5ecbdc99a0c660fa290a93496379f524b34b3ef5db8aafb6d6d44bdca1"
+    },
+    "assets/beat-02.jpg": {
+      "hash": "27395f9e2ba52f69cc290ebb660c97801a969d57bb4cf9c54f040a7282dc3582",
+      "content": "/Users/beny/.cache/hyperframes/history/9a9ce621-1c94-4af8-8dc7-5bdf61390290/blobs/27/27395f9e2ba52f69cc290ebb660c97801a969d57bb4cf9c54f040a7282dc3582"
+    },
+    "assets/beat-03.jpg": {
+      "hash": "1a8ac45f913001c9b2d52fc854e5b94d3c1efc90b38fc12de6c0a7a3e165b741",
+      "content": "/Users/beny/.cache/hyperframes/history/9a9ce621-1c94-4af8-8dc7-5bdf61390290/blobs/1a/1a8ac45f913001c9b2d52fc854e5b94d3c1efc90b38fc12de6c0a7a3e165b741"
+    },
+    "assets/beat-04.jpg": {
+      "hash": "515439845175dc10d6522b4873a4d46173543ec7b41cb50d5c10cf88c25fe549",
+      "content": "/Users/beny/.cache/hyperframes/history/9a9ce621-1c94-4af8-8dc7-5bdf61390290/blobs/51/515439845175dc10d6522b4873a4d46173543ec7b41cb50d5c10cf88c25fe549"
+    },
+    "assets/beat-05.jpg": {
+      "hash": "db910ac9c2c10f97502cf682dfe45f8fa72cbdf0503f225f89cd96e19c964e1e",
+      "content": "/Users/beny/.cache/hyperframes/history/9a9ce621-1c94-4af8-8dc7-5bdf61390290/blobs/db/db910ac9c2c10f97502cf682dfe45f8fa72cbdf0503f225f89cd96e19c964e1e"
+    },
+    "assets/beat-08.jpg": {
+      "hash": "1c5169c1c2030eec7fbf3efd0d7bb5b1ac5d221b656d2c589e72506e7d06bc85",
+      "content": "/Users/beny/.cache/hyperframes/history/9a9ce621-1c94-4af8-8dc7-5bdf61390290/blobs/1c/1c5169c1c2030eec7fbf3efd0d7bb5b1ac5d221b656d2c589e72506e7d06bc85"
+    },
+    "assets/beat-09.jpg": {
+      "hash": "879d13e876a750b3df5f444ee274c5fd50c78f12aacf2778650fa1ed3c018760",
+      "content": "/Users/beny/.cache/hyperframes/history/9a9ce621-1c94-4af8-8dc7-5bdf61390290/blobs/87/879d13e876a750b3df5f444ee274c5fd50c78f12aacf2778650fa1ed3c018760"
+    },
+    "assets/cover-shot-00.jpg": {
+      "hash": "84d155e85ce332a79d4ad600132e1c99958ffdafc6e5d0a8a75e7fbbc438623b",
+      "content": "/Users/beny/.cache/hyperframes/history/9a9ce621-1c94-4af8-8dc7-5bdf61390290/blobs/84/84d155e85ce332a79d4ad600132e1c99958ffdafc6e5d0a8a75e7fbbc438623b"
+    },
+    "assets/madura-cash-counting-ledger.jpg": {
+      "hash": "1c5169c1c2030eec7fbf3efd0d7bb5b1ac5d221b656d2c589e72506e7d06bc85",
+      "content": "/Users/beny/.cache/hyperframes/history/9a9ce621-1c94-4af8-8dc7-5bdf61390290/blobs/1c/1c5169c1c2030eec7fbf3efd0d7bb5b1ac5d221b656d2c589e72506e7d06bc85"
+    },
+    "assets/madura-cigarette-loose-lighter.jpg": {
+      "hash": "db910ac9c2c10f97502cf682dfe45f8fa72cbdf0503f225f89cd96e19c964e1e",
+      "content": "/Users/beny/.cache/hyperframes/history/9a9ce621-1c94-4af8-8dc7-5bdf61390290/blobs/db/db910ac9c2c10f97502cf682dfe45f8fa72cbdf0503f225f89cd96e19c964e1e"
+    },
+    "assets/madura-market-dawn-supplier.jpg": {
+      "hash": "515439845175dc10d6522b4873a4d46173543ec7b41cb50d5c10cf88c25fe549",
+      "content": "/Users/beny/.cache/hyperframes/history/9a9ce621-1c94-4af8-8dc7-5bdf61390290/blobs/51/515439845175dc10d6522b4873a4d46173543ec7b41cb50d5c10cf88c25fe549"
+    },
+    "assets/madura-pertamini-nozzle-pump.jpg": {
+      "hash": "1a8ac45f913001c9b2d52fc854e5b94d3c1efc90b38fc12de6c0a7a3e165b741",
+      "content": "/Users/beny/.cache/hyperframes/history/9a9ce621-1c94-4af8-8dc7-5bdf61390290/blobs/1a/1a8ac45f913001c9b2d52fc854e5b94d3c1efc90b38fc12de6c0a7a3e165b741"
+    },
+    "assets/madura-proud-owner-twilight.jpg": {
+      "hash": "879d13e876a750b3df5f444ee274c5fd50c78f12aacf2778650fa1ed3c018760",
+      "content": "/Users/beny/.cache/hyperframes/history/9a9ce621-1c94-4af8-8dc7-5bdf61390290/blobs/87/879d13e876a750b3df5f444ee274c5fd50c78f12aacf2778650fa1ed3c018760"
+    },
+    "assets/madura-versus-indomaret-street.jpg": {
+      "hash": "27395f9e2ba52f69cc290ebb660c97801a969d57bb4cf9c54f040a7282dc3582",
+      "content": "/Users/beny/.cache/hyperframes/history/9a9ce621-1c94-4af8-8dc7-5bdf61390290/blobs/27/27395f9e2ba52f69cc290ebb660c97801a969d57bb4cf9c54f040a7282dc3582"
+    },
+    "assets/shot-02.jpg": {
+      "hash": "27395f9e2ba52f69cc290ebb660c97801a969d57bb4cf9c54f040a7282dc3582",
+      "content": "/Users/beny/.cache/hyperframes/history/9a9ce621-1c94-4af8-8dc7-5bdf61390290/blobs/27/27395f9e2ba52f69cc290ebb660c97801a969d57bb4cf9c54f040a7282dc3582"
+    },
+    "assets/shot-03.jpg": {
+      "hash": "1a8ac45f913001c9b2d52fc854e5b94d3c1efc90b38fc12de6c0a7a3e165b741",
+      "content": "/Users/beny/.cache/hyperframes/history/9a9ce621-1c94-4af8-8dc7-5bdf61390290/blobs/1a/1a8ac45f913001c9b2d52fc854e5b94d3c1efc90b38fc12de6c0a7a3e165b741"
+    },
+    "assets/shot-04.jpg": {
+      "hash": "515439845175dc10d6522b4873a4d46173543ec7b41cb50d5c10cf88c25fe549",
+      "content": "/Users/beny/.cache/hyperframes/history/9a9ce621-1c94-4af8-8dc7-5bdf61390290/blobs/51/515439845175dc10d6522b4873a4d46173543ec7b41cb50d5c10cf88c25fe549"
+    },
+    "assets/shot-05.jpg": {
+      "hash": "db910ac9c2c10f97502cf682dfe45f8fa72cbdf0503f225f89cd96e19c964e1e",
+      "content": "/Users/beny/.cache/hyperframes/history/9a9ce621-1c94-4af8-8dc7-5bdf61390290/blobs/db/db910ac9c2c10f97502cf682dfe45f8fa72cbdf0503f225f89cd96e19c964e1e"
+    },
+    "assets/shot-08.jpg": {
+      "hash": "1c5169c1c2030eec7fbf3efd0d7bb5b1ac5d221b656d2c589e72506e7d06bc85",
+      "content": "/Users/beny/.cache/hyperframes/history/9a9ce621-1c94-4af8-8dc7-5bdf61390290/blobs/1c/1c5169c1c2030eec7fbf3efd0d7bb5b1ac5d221b656d2c589e72506e7d06bc85"
+    },
+    "assets/shot-09.jpg": {
+      "hash": "879d13e876a750b3df5f444ee274c5fd50c78f12aacf2778650fa1ed3c018760",
+      "content": "/Users/beny/.cache/hyperframes/history/9a9ce621-1c94-4af8-8dc7-5bdf61390290/blobs/87/879d13e876a750b3df5f444ee274c5fd50c78f12aacf2778650fa1ed3c018760"
+    }
+  },
+  "revisions": {
+    "63d16e24-e6bb-4f18-b640-2c25fea6c15c": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795438394070,
+      "endedAt": 1795438394072,
+      "files": {
+        "index.html": {
+          "before": "/Users/beny/.cache/hyperframes/history/9a9ce621-1c94-4af8-8dc7-5bdf61390290/blobs/c6/c6c2a7568e707bcc781cf711e2a22c942005bf4a2dc7e2c647c3404af9fbdd1b",
+          "after": "/Users/beny/.cache/hyperframes/history/9a9ce621-1c94-4af8-8dc7-5bdf61390290/blobs/4d/4dbb5f5ecbdc99a0c660fa290a93496379f524b34b3ef5db8aafb6d6d44bdca1"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "d31bb14e-4d7e-4370-a6a3-328a7ae2d4a0",
+      "completedAt": 1795438982281,
+      "output": "/Users/beny/Documents/Project-self/Content-automation/public/renders/juragan-pov-warung-madura/temp-visual-timeline.mp4",
+      "status": "completed",
+      "revision": "63d16e24-e6bb-4f18-b640-2c25fea6c15c"
+    },
+    "retainedRevisions": [
+      "63d16e24-e6bb-4f18-b640-2c25fea6c15c"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

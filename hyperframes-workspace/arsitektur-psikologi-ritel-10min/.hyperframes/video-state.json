@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "historyId": "6ca7e4be-4962-48fe-9777-f566082a0e15",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/scene-02-insider-supervisor-blueprint.jpg": {
+      "hash": "ddcf43a6b2194ac1f7ae15d18089410c8285f414a7db1e128a451f718f37ab48",
+      "content": "/Users/beny/.cache/hyperframes/history/6ca7e4be-4962-48fe-9777-f566082a0e15/blobs/dd/ddcf43a6b2194ac1f7ae15d18089410c8285f414a7db1e128a451f718f37ab48"
+    },
+    "assets/scene-03-decompression-zone.jpg": {
+      "hash": "3bbc103099672dc094ec53103c3a0f981c4374b7cb209c9e22df62ef838bad84",
+      "content": "/Users/beny/.cache/hyperframes/history/6ca7e4be-4962-48fe-9777-f566082a0e15/blobs/3b/3bbc103099672dc094ec53103c3a0f981c4374b7cb209c9e22df62ef838bad84"
+    },
+    "assets/scene-09-three-golden-rules.jpg": {
+      "hash": "a8a4a51b53f5e9b4d0a51d22603a818b004c9b1064cf61914db0e8c0c84ffeb5",
+      "content": "/Users/beny/.cache/hyperframes/history/6ca7e4be-4962-48fe-9777-f566082a0e15/blobs/a8/a8a4a51b53f5e9b4d0a51d22603a818b004c9b1064cf61914db0e8c0c84ffeb5"
+    },
+    "index.html": {
+      "hash": "302a6f5be2ad46a4bdd7eb2a90843c47d0d2e8dd16d59e041c3672970c27b3c2",
+      "content": "/Users/beny/.cache/hyperframes/history/6ca7e4be-4962-48fe-9777-f566082a0e15/blobs/30/302a6f5be2ad46a4bdd7eb2a90843c47d0d2e8dd16d59e041c3672970c27b3c2"
+    },
+    "assets/scene-01-coldopen-receipt.jpg": {
+      "hash": "6976e644f2cd6328ab7f2899bdaa38c446abb4f6b56a974bc034d5ab7241300c",
+      "content": "/Users/beny/.cache/hyperframes/history/6ca7e4be-4962-48fe-9777-f566082a0e15/blobs/69/6976e644f2cd6328ab7f2899bdaa38c446abb4f6b56a974bc034d5ab7241300c"
+    },
+    "assets/scene-04-anchor-products-refrigerator.jpg": {
+      "hash": "d2d1efa71dd0af111875931ac060e4714fc50c146cbeb845d0e97b76ae3f87b2",
+      "content": "/Users/beny/.cache/hyperframes/history/6ca7e4be-4962-48fe-9777-f566082a0e15/blobs/d2/d2d1efa71dd0af111875931ac060e4714fc50c146cbeb845d0e97b76ae3f87b2"
+    },
+    "assets/scene-05-eye-level-shelf-war.jpg": {
+      "hash": "9dc6dc1194460ae4bd9bf968ca2c790c5a4450956d8bb4b8979c78b58647ca97",
+      "content": "/Users/beny/.cache/hyperframes/history/6ca7e4be-4962-48fe-9777-f566082a0e15/blobs/9d/9dc6dc1194460ae4bd9bf968ca2c790c5a4450956d8bb4b8979c78b58647ca97"
+    },
+    "assets/scene-06-kids-shelf-low-angle.jpg": {
+      "hash": "201ce82e9645ad14f04bb1881ee1ae174a5f4109a667b0e8f7b3bd87d675f9b2",
+      "content": "/Users/beny/.cache/hyperframes/history/6ca7e4be-4962-48fe-9777-f566082a0e15/blobs/20/201ce82e9645ad14f04bb1881ee1ae174a5f4109a667b0e8f7b3bd87d675f9b2"
+    },
+    "assets/scene-07-fluorescent-lighting-hallway.jpg": {
+      "hash": "5ecaa325240bb54f6fcb040963e0365fbf282a2c5051bee07f9220614d09f02a",
+      "content": "/Users/beny/.cache/hyperframes/history/6ca7e4be-4962-48fe-9777-f566082a0e15/blobs/5e/5ecaa325240bb54f6fcb040963e0365fbf282a2c5051bee07f9220614d09f02a"
+    },
+    "assets/scene-08-cashier-queue-trap.jpg": {
+      "hash": "3b8a3d2d68040b51bfe355dab0adb32a2db7c5789f2dfeda394acc0a202bd89a",
+      "content": "/Users/beny/.cache/hyperframes/history/6ca7e4be-4962-48fe-9777-f566082a0e15/blobs/3b/3b8a3d2d68040b51bfe355dab0adb32a2db7c5789f2dfeda394acc0a202bd89a"
+    },
+    "assets/scene-10-confident-exit-outro.jpg": {
+      "hash": "ccc182970a31ee95cc3f8ba8cb1d2c7a98facfa36aa500bc09da2b6eec8bf7f2",
+      "content": "/Users/beny/.cache/hyperframes/history/6ca7e4be-4962-48fe-9777-f566082a0e15/blobs/cc/ccc182970a31ee95cc3f8ba8cb1d2c7a98facfa36aa500bc09da2b6eec8bf7f2"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  }
+}

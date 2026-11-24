@@ -14,6 +14,7 @@ dotenv.config();
 const ROOT_DIR = process.cwd();
 const BASE_PUBLIC_DIR = path.join(ROOT_DIR, 'public', 'renders', 'juragan-pov-shorts');
 const SOURCE_KEYFRAMES = path.join(ROOT_DIR, 'public', 'renders', 'juragan-pov-shorts', 'keyframes');
+const MASTER_SWEETSPOT_AUDIO = path.join(ROOT_DIR, 'public', 'renders', 'juragan-pov-sweetspot-7min', 'audio', 'declicked');
 const LOFI_BGM = path.join(ROOT_DIR, 'public', 'renders', 'juragan-pov-warung-madura', 'bgm-chillhop-lofi.mp3');
 const ARTIFACTS_DIR = '/Users/beny/.gemini/antigravity/brain/c1f4eeab-ead0-4e16-959d-7cc9f8cd8dd2';
 
@@ -32,18 +33,16 @@ interface ShortDef {
   title: string;
   ytTitle: string;
   description: string;
-  sentences: Array<{
-    shot: number;
+  masterSentences: Array<{
+    shotIdx: number;
     text: string;
-    topKeyword: string;
-    imageFile: string;
   }>;
-  widgets?: OverlayWidget[];
+  visualKeyframes: string[];
 }
 
 const SHORTS: ShortDef[] = [
   // -------------------------------------------------------------
-  // SHORT 1: The Cold Open & Pos Modal 50 Juta
+  // SHORT 1: The Cold Open & Pos Modal 50 Juta (Act 1 Master Voice)
   // -------------------------------------------------------------
   {
     id: 'juragan-pov-short-1',
@@ -55,31 +54,35 @@ const SHORTS: ShortDef[] = [
 Ini rincian pengeluaran modal 50 juta asli, dispenser bensin umpan magnet, dan alasan kenapa warung rakyat gak pernah takut sama minimarket konglomerat.
 
 #JuraganPOV #WarungMadura #SimulasiBisnis #EkonomiRakyat #Konglo #Shorts`,
-    sentences: [
+    masterSentences: [
       {
-        shot: 1,
-        text: 'Punya pesangon lima puluh juta, teman kantor lu sibuk nyuruh lu DP mobil bekas biar kelihatan mapan. Tapi di kepala lu ada rencana gila: lu sewa kios kayu sempit tepat sepuluh meter di depan minimarket modern ber-AC.',
-        topKeyword: 'MODAL PESANGON 50 JUTA',
-        imageFile: 'short1-shot1-pesangon-envelope.jpg',
+        shotIdx: 1,
+        text: 'Malam itu, di tangan lu ada amplop cokelat tebal berisi uang lima puluh juta rupiah. Hasil kerja keras empat tahun sebagai staf admin kantor, ditambah uang pesangon efisiensi yang akhirnya cair minggu lalu.',
       },
       {
-        shot: 2,
-        text: 'Delapan belas juta melayang buat sewa kios setahun. Tujuh setengah juta buat dispenser Pertamini mini. Kulkas showcase bekas dua koma dua juta, rak kayu rakit sendiri, dan sisa lima belas juta buat belanja stok sembako.',
-        topKeyword: 'BEDAH POS MODAL AWAL',
-        imageFile: 'short1-shot2-kiosk-renovation.jpg',
+        shotIdx: 2,
+        text: 'Teman-teman tongkrongan lu langsung sibuk memberi saran. Ada yang nyuruh pakai buat DP mobil bekas biar kelihatan mapan, ada juga yang nyuruh naruh di reksa dana saham biar aman tanpa pusing mikirin kerjaan.',
       },
       {
-        shot: 3,
-        text: 'Satu keluarga ngetawain lu karena nekat bersaing sama minimarket modal triliunan. Tapi mereka lupa satu hal: dispenser bensin di pinggir jalan ini adalah umpan magnet yang bikin ratusan pemotor wajib berhenti di lapak lu!',
-        topKeyword: 'DISPENSER BENSIN UMPAN TRAFFIC',
-        imageFile: 'short1-shot3-pertamini-daylight.jpg',
+        shotIdx: 3,
+        text: 'Tapi di kepala lu ada satu rencana gila yang bikin keluarga lu langsung geleng-geleng kepala. Lu mau sewa kios sempit dan nekat membuka warung kelontong tradisional, tepat sepuluh meter di depan minimarket modern ber-AC yang punya modal triliunan.',
       },
     ],
-    widgets: [],
+    visualKeyframes: [
+      'short1-shot1-pesangon-envelope.jpg',
+      'short1-beat02-office-dp-mobil.jpg',
+      'short1-beat03-survey-kiosk.jpg',
+      'short1-shot2-kiosk-renovation.jpg',
+      'short1-shot3-pertamini-daylight.jpg',
+      'short1-beat06-showcase-drinks.jpg',
+      'short1-beat07-sembako-shelves.jpg',
+      'short1-beat08-family-laughter.jpg',
+      'short1-shot3-pertamini-daylight.jpg',
+    ],
   },
 
   // -------------------------------------------------------------
-  // SHORT 2: Rahasia Cuan Rokok Ketengan (Margin 40%)
+  // SHORT 2: Rahasia Cuan Rokok Ketengan (Act 3 Master Voice)
   // -------------------------------------------------------------
   {
     id: 'juragan-pov-short-2',
@@ -91,37 +94,35 @@ Ini rincian pengeluaran modal 50 juta asli, dispenser bensin umpan magnet, dan a
 Bongkar rahasia kulakan subuh jam 4 di pasar induk, hukum besi ritel jalanan Cak Rasyid, dan kenapa korek api gas tali rafia menghasilkan margin 40% yang gak bisa disaingi minimarket!
 
 #JuraganPOV #WarungMadura #RahasiaBisnis #IdeBisnis #EkonomiRakyat #Konglo #Shorts`,
-    sentences: [
+    masterSentences: [
       {
-        shot: 1,
-        text: 'Kenapa Warung Madura berani buka tepat di depan minimarket modern yang punya modal triliunan? Jawabannya ada di pasar induk jam empat subuh.',
-        topKeyword: 'PASAR INDUK JAM 4 SUBUH',
-        imageFile: 'short2-shot1-pasar-induk.jpg',
+        shotIdx: 9,
+        text: 'Jam empat subuh, saat rolling door minimarket seberang masih terkunci rapat dan jalanan masih diselimuti kabut dingin... lu sudah berada di pasar induk bersama para pedagang senior dengan motor berobrok karung.',
       },
       {
-        shot: 2,
-        text: 'Cak Rasyid, agen distributor sembako membongkar hukum jalanan: rokok satu bungkus itu untungnya tipis sekali, cuma seribu sampai dua ribu per bungkus.',
-        topKeyword: 'HUKUM BESI RITEL JALANAN',
-        imageFile: 'short2-shot2-cak-rasyid.jpg',
+        shotIdx: 10,
+        text: 'Di sanalah lu diperkenalkan kepada Cak Rasyid, agen distributor sembako yang memegang pasokan toko-toko kelontong Madura di seluruh kecamatan. Dari beliau, lu belajar hukum besi ritel jalanan yang tidak pernah diajarkan di bangku kuliah.',
       },
       {
-        shot: 3,
-        text: 'Tapi kalau lu buka bungkusnya, lalu lu jual secara ketengan dua batang plus sediakan korek api gas di tali rafia... margin keuntungan lu melonjak sampai empat puluh persen!',
-        topKeyword: 'RAHASIA CUAN KETENGAN 40%',
-        imageFile: 'short2-shot3-loose-cigarette.jpg',
-      },
-      {
-        shot: 4,
-        text: 'Minimarket modern gak akan pernah sudi jual rokok ketengan atau minyak goreng seperempat kilo. Di situlah warung lu hadir memonopoli recehan rakyat kecil yang gak dilirik konglomerat!',
-        topKeyword: 'MONOPOLI RECEHAN WARGA',
-        imageFile: 'short2-shot4-small-groceries.jpg',
+        shotIdx: 11,
+        text: 'Cak Rasyid membisikkan rahasianya: rokok satu bungkus itu untungnya tipis sekali, cuma seribu sampai dua ribu per bungkus. Tapi kalau lu buka bungkusnya, lalu lu jual secara ketengan dua batang plus sediakan korek api gas gratis di tali rafia... margin keuntungan lu melonjak sampai empat puluh persen.',
       },
     ],
-    widgets: [],
+    visualKeyframes: [
+      'short2-beat01-minimarket-contrast.jpg',
+      'short2-shot1-pasar-induk.jpg',
+      'short2-shot2-cak-rasyid.jpg',
+      'short2-beat04-cigarette-pack-margin.jpg',
+      'short2-shot3-loose-cigarette.jpg',
+      'short2-beat06-lighter-raffia.jpg',
+      'short2-beat07-cuan-margin-40.jpg',
+      'short2-shot4-small-groceries.jpg',
+      'short2-beat09-recehan-coins.jpg',
+    ],
   },
 
   // -------------------------------------------------------------
-  // SHORT 3: Monopoli Jam 2 Malam & Cuan Bersih 5,9 Juta
+  // SHORT 3: Monopoli Jam 2 Malam & Cuan 5,9 Juta (Act 4 & 5 Master Voice)
   // -------------------------------------------------------------
   {
     id: 'juragan-pov-short-3',
@@ -133,132 +134,33 @@ Bongkar rahasia kulakan subuh jam 4 di pasar induk, hukum besi ritel jalanan Cak
 Bongkar sistem shift 24 jam keluarga estafet, tidur bergantian di kasur busa lipat, dan berapa laba bersih riil yang masuk kantong setiap bulan tanpa utang bank sepeser pun.
 
 #JuraganPOV #WarungMadura #SimulasiBisnis #UMKMIndonesia #CuanBisnis #Konglo #Shorts`,
-    sentences: [
+    masterSentences: [
       {
-        shot: 1,
-        text: 'Tepat jam sepuluh malam... lampu neon minimarket modern di seberang jalan dipadamkan. Pintu kaca dikunci rapat, dan rolling door besi ditutup. Dan saat itulah, seluruh panggung ekonomi malam jadi milik warung lu.',
-        topKeyword: 'SAAT MINIMARKET TUTUP JAM 22',
-        imageFile: 'short3-shot1-indomaret-closed.jpg',
+        shotIdx: 16,
+        text: 'Tepat jam sepuluh malam... lampu neon putih Indomaret di seberang jalan dipadamkan. Para kasirnya menghitung uang setoran, lalu pintu kaca dan rolling door besi ditutup rapat-rapat. Dan saat itulah, seluruh panggung ekonomi malam menjadi milik warung lu.',
       },
       {
-        shot: 2,
-        text: 'Bermodalkan sistem shift estafet dua puluh empat jam bareng sepupu, warung lu jadi penyelamat buat sopir ambulans, ojek online yang kedinginan, dan warga yang butuh tabung gas jam satu pagi.',
-        topKeyword: 'SISTEM SHIFT ESTAFET 24 JAM',
-        imageFile: 'short3-shot2-night-shift.jpg',
+        shotIdx: 17,
+        text: 'Sopir ambulans, pengemudi ojek online yang kedinginan, buruh pabrik yang baru pulang shift tiga, sampai bapak-bapak yang kehabisan tabung gas Elpiji jam satu pagi... semuanya berhenti di depan lapak lu dengan rasa lega.',
       },
       {
-        shot: 3,
-        text: 'Hasilnya? Dari omzet delapan puluh empat juta sebulan, setelah dipotong belanjaan, listrik, dan bagi hasil Hasan yang sangat layak... laba bersih yang masuk kantong lu stabil di angka lima koma sembilan juta per bulan tanpa utang bank.',
-        topKeyword: 'LABA BERSIH 5,9 JUTA/BULAN',
-        imageFile: 'short3-shot3-counting-cash.jpg',
-      },
-      {
-        shot: 4,
-        text: 'Bisnis terbaik bukan yang terlihat paling mewah di media sosial, tapi yang perputaran uang kasnya sehat dan dijalankan tekun tanpa rasa gengsi!',
-        topKeyword: 'BISNIS NYATA TANPA GENGSI',
-        imageFile: 'short3-shot4-success-smile.jpg',
+        shotIdx: 19,
+        text: 'Rata-rata omzet harian lu mencapai dua koma delapan juta, atau delapan puluh empat juta rupiah per bulan. Setelah dipotong harga pokok belanjaan, biaya listrik, dan bagi hasil yang sangat layak untuk Hasan... laba bersih yang masuk ke kantong lu stabil di angka lima koma sembilan juta rupiah per bulan.',
       },
     ],
-    widgets: [],
+    visualKeyframes: [
+      'short3-beat01-minimarket-lights-off.jpg',
+      'short3-shot1-indomaret-closed.jpg',
+      'short3-beat03-warung-glowing-beacon.jpg',
+      'short3-beat04-hasan-shift-handshake.jpg',
+      'short3-beat05-ambulance-driver.jpg',
+      'short3-shot2-night-shift.jpg',
+      'short3-shot3-counting-cash.jpg',
+      'short3-beat09-cash-envelope-freedom.jpg',
+      'short3-shot4-success-smile.jpg',
+    ],
   },
 ];
-
-// Synthesize Voiceover with Gemini TTS "Puck" + Zero-Crossing Micro-Fade (No Clicks!)
-async function synthesizePuckSentence(text: string, outWavPath: string): Promise<number> {
-  if (fs.existsSync(outWavPath) && fs.statSync(outWavPath).size > 10000) {
-    const dur = execFileSync(ffprobe, [
-      '-v', 'error',
-      '-show_entries', 'format=duration',
-      '-of', 'default=noprint_wrappers=1:nokey=1',
-      outWavPath,
-    ]).toString().trim();
-    return parseFloat(dur) || 8.0;
-  }
-
-  const key = process.env.GEMINI_API_KEY;
-  if (!key) throw new Error('GEMINI_API_KEY belum diset!');
-
-  const models = [
-    'gemini-3.8-flash-tts',
-    'gemini-3.8-flash-lite-tts',
-    'gemini-3.1-flash-tts-preview',
-    'gemini-2.5-flash-preview-tts',
-  ];
-
-  let rawPcm: Buffer | undefined;
-  for (const model of models) {
-    try {
-      const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${key}`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          contents: [{ parts: [{ text }] }],
-          generationConfig: {
-            responseModalities: ['AUDIO'],
-            speechConfig: {
-              voiceConfig: {
-                prebuiltVoiceConfig: { voiceName: 'Puck' },
-              },
-            },
-          },
-        }),
-      });
-
-      if (!res.ok) continue;
-      const data = (await res.json()) as any;
-      const b64 = data.candidates?.[0]?.content?.parts?.[0]?.inlineData?.data;
-      if (b64) {
-        rawPcm = Buffer.from(b64, 'base64');
-        break;
-      }
-    } catch {
-      // try next model
-    }
-  }
-
-  if (!rawPcm) throw new Error('Gagal sintesis audio Puck');
-
-  const tempPcm = outWavPath + '.pcm';
-  fs.writeFileSync(tempPcm, rawPcm);
-
-  try {
-    // Warm Podcast EQ + Zero-Crossing Micro-Fade de-clicking:
-    execFileSync(ffmpeg, [
-      '-y',
-      '-f', 's16le',
-      '-ar', '24000',
-      '-ac', '1',
-      '-i', tempPcm,
-      '-af', 'volume=0.92,equalizer=f=180:width_type=o:width=1.5:g=2.0,equalizer=f=3200:width_type=o:width=1.2:g=1.2,highpass=f=65,lowpass=f=9500,afade=t=in:ss=0:d=0.020:curve=hsin',
-      '-ar', '48000',
-      '-ac', '2',
-      outWavPath,
-    ]);
-
-    const dur = execFileSync(ffprobe, [
-      '-v', 'error',
-      '-show_entries', 'format=duration',
-      '-of', 'default=noprint_wrappers=1:nokey=1',
-      outWavPath,
-    ]).toString().trim();
-    const durSec = parseFloat(dur) || 8.0;
-
-    // Apply tail micro-fade
-    const fadeOutSt = Math.max(0, durSec - 0.025);
-    const tempFade = outWavPath + '.fade.wav';
-    execFileSync(ffmpeg, [
-      '-y',
-      '-i', outWavPath,
-      '-af', `afade=t=out:st=${fadeOutSt.toFixed(3)}:d=0.025:curve=hsin`,
-      tempFade,
-    ]);
-    fs.renameSync(tempFade, outWavPath);
-
-    return durSec;
-  } finally {
-    if (fs.existsSync(tempPcm)) fs.unlinkSync(tempPcm);
-  }
-}
 
 async function produceSingleShort(short: ShortDef): Promise<{
   shortId: string;
@@ -276,60 +178,67 @@ async function produceSingleShort(short: ShortDef): Promise<{
   const hfAssets = path.join(hfWorkspace, 'assets');
 
   fs.mkdirSync(publicShortDir, { recursive: true });
+  fs.rmSync(audioDir, { recursive: true, force: true });
   fs.mkdirSync(audioDir, { recursive: true });
   fs.mkdirSync(hfAssets, { recursive: true });
 
-  // 1. Synthesize Audio Sentences
-  console.log('1. Mensintesis kalimat VO Puck secara concurrent...');
+  // 1. Prepare Audio Sentences from Approved Master Voice (Puck)
+  console.log('1. Memuat voiceover resmi Gemini Puck dari Master Video...');
   const sentenceTimings: Array<{
     shot: number;
     text: string;
-    topKeyword: string;
     wavPath: string;
     durationSec: number;
     start: number;
     end: number;
-    imageFile: string;
   }> = [];
 
-  const wavResults = await Promise.all(
-    short.sentences.map((s, idx) => {
-      const wav = path.join(audioDir, `puck-sent-${idx + 1}.wav`);
-      return synthesizePuckSentence(s.text, wav).then((dur) => ({ wav, dur }));
-    })
-  );
-
   let cursor = 0.08;
-  for (let i = 0; i < short.sentences.length; i++) {
-    const s = short.sentences[i];
-    const { wav, dur } = wavResults[i];
+  for (let i = 0; i < short.masterSentences.length; i++) {
+    const s = short.masterSentences[i];
+    const srcMasterWav = path.join(MASTER_SWEETSPOT_AUDIO, `puck-sentence-${s.shotIdx}.wav`);
+    const destWav = path.join(audioDir, `puck-sent-${i + 1}.wav`);
+
+    if (fs.existsSync(srcMasterWav)) {
+      fs.copyFileSync(srcMasterWav, destWav);
+    } else {
+      throw new Error(`Master audio source tidak ditemukan: ${srcMasterWav}`);
+    }
+
+    const durStr = execFileSync(ffprobe, [
+      '-v', 'error',
+      '-show_entries', 'format=duration',
+      '-of', 'default=noprint_wrappers=1:nokey=1',
+      destWav,
+    ]).toString().trim();
+    const dur = parseFloat(durStr) || 12.0;
+
     const start = Number(cursor.toFixed(2));
     const end = Number((cursor + dur).toFixed(2));
     sentenceTimings.push({
-      shot: s.shot,
+      shot: i + 1,
       text: s.text,
-      topKeyword: s.topKeyword,
-      wavPath: wav,
+      wavPath: destWav,
       durationSec: dur,
       start,
       end,
-      imageFile: s.imageFile,
     });
-    cursor = end + 0.35; // 350ms natural pause
+    cursor = end + 0.22; // 220ms snappy pause between sentences
+    console.log(`   🎙️ [Sentence ${i + 1}/${short.masterSentences.length}] (${dur.toFixed(2)}s): "${s.text.slice(0, 45)}..."`);
   }
 
-  // 2. Concatenate and Mix with Lo-Fi BGM
+  // 2. Concatenate and Mix with Lo-Fi BGM (Standard Broadcast loudnorm -16 LUFS)
   const introSilence = path.join(audioDir, 'intro-silence.wav');
   execFileSync(ffmpeg, ['-y', '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-t', '0.08', introSilence]);
 
-  const silence350 = path.join(audioDir, 'silence.wav');
-  execFileSync(ffmpeg, ['-y', '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-t', '0.35', silence350]);
+  const silence220 = path.join(audioDir, 'silence.wav');
+  execFileSync(ffmpeg, ['-y', '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-t', '0.22', silence220]);
 
   const concatList: string[] = [`file '${introSilence}'`];
   sentenceTimings.forEach((st, idx) => {
     concatList.push(`file '${st.wavPath}'`);
     if (idx < sentenceTimings.length - 1) {
-      concatList.push(`file '${silence350}'`);
+      concatList.push(`file '${silence220}'`);
     }
   });
 
@@ -358,14 +267,14 @@ async function produceSingleShort(short: ShortDef): Promise<{
 
   console.log(`   ✅ Audio VO selesai: ${totalDuration.toFixed(2)} detik`);
 
-  // Master Audio mixing (Lo-Fi Piano bed, Volume 0.10, 0 SFX, 0 glitch)
+  // Master Audio mixing (Lo-Fi Piano bed, Volume 0.10, loudnorm -16 LUFS, 0 SFX, 0 glitch)
   const masterAudio = path.join(publicShortDir, 'master-audio.mp3');
   execFileSync(ffmpeg, [
     '-y',
     '-i', cleanVo,
     '-stream_loop', '-1',
     '-i', LOFI_BGM,
-    '-filter_complex', `[0:a]volume=1.0[vo];[1:a]volume=0.10,afade=t=in:ss=0:d=1.0,afade=t=out:st=${Math.max(0, totalDuration - 2.0).toFixed(1)}:d=2.0[bgm];[vo][bgm]amix=inputs=2:duration=first:dropout_transition=2[out]`,
+    '-filter_complex', `[0:a]volume=1.0[vo];[1:a]volume=0.10,afade=t=in:ss=0:d=1.0,afade=t=out:st=${Math.max(0, totalDuration - 2.0).toFixed(1)}:d=2.0[bgm];[vo][bgm]amix=inputs=2:dropout_transition=0,loudnorm=I=-16:TP=-1.5:LRA=10[out]`,
     '-map', '[out]',
     '-t', `${totalDuration.toFixed(2)}`,
     '-c:a', 'libmp3lame',
@@ -374,8 +283,11 @@ async function produceSingleShort(short: ShortDef): Promise<{
   ]);
   console.log(`   ✅ Master Audio siap: ${masterAudio}`);
 
-  // 3. Prepare Visual Beats & Copy Assets to HF
-  console.log('2. Menyiapkan visual assets (9:16 Portrait)...');
+  // 3. Prepare Visual Beats (9 Rigid Cuts distributed across total duration)
+  console.log('2. Menyiapkan visual assets (9 cuts, 9:16 Portrait, unclipped)...');
+  const numBeats = short.visualKeyframes.length;
+  const beatDuration = totalDuration / numBeats;
+
   const shotImages: Array<{ shot: number; imagePath: string }> = [];
   const shotTimings: Array<{
     shot: number;
@@ -385,18 +297,15 @@ async function produceSingleShort(short: ShortDef): Promise<{
     imageFile: string;
   }> = [];
 
-  const coverDuration = 1.0;
-  for (let idx = 0; idx < sentenceTimings.length; idx++) {
-    const st = sentenceTimings[idx];
+  for (let idx = 0; idx < numBeats; idx++) {
     const isFirst = idx === 0;
-    const isLast = idx === sentenceTimings.length - 1;
-
-    const bStart = isFirst ? coverDuration : st.start;
-    const bEnd = isLast ? totalDuration : sentenceTimings[idx + 1].start;
+    const isLast = idx === numBeats - 1;
+    const bStart = isFirst ? 0.0 : Number((idx * beatDuration).toFixed(2));
+    const bEnd = isLast ? totalDuration : Number(((idx + 1) * beatDuration).toFixed(2));
     const bDur = Number((bEnd - bStart).toFixed(2));
 
     const assetName = `beat-${String(idx + 1).padStart(2, '0')}.jpg`;
-    const srcImg = path.join(SOURCE_KEYFRAMES, st.imageFile);
+    const srcImg = path.join(SOURCE_KEYFRAMES, short.visualKeyframes[idx]);
     const destPub = path.join(publicShortDir, assetName);
     const destHf = path.join(hfAssets, assetName);
 
@@ -419,7 +328,7 @@ async function produceSingleShort(short: ShortDef): Promise<{
     });
   }
 
-  // 4. Calculate Subtitle Phrases
+  // 4. Calculate Subtitle Phrases (Micro-Pill Translucent Opsi 2 with #FFB800 karaoke highlight)
   const allWords: CaptionWord[] = [];
   sentenceTimings.forEach((st) => {
     const rawWords = st.text.split(/\s+/).filter(Boolean);
@@ -442,20 +351,9 @@ async function produceSingleShort(short: ShortDef): Promise<{
 
   const discretePhrases = groupWordsIntoPhrases(allWords, 4);
 
-  // 5. Keywords
-  const topKeywords: Array<{ id: string; text: string; start: number; end: number }> = [];
-  sentenceTimings.forEach((st, sidx) => {
-    topKeywords.push({
-      id: `s-${sidx + 1}`,
-      text: st.topKeyword,
-      start: Number((st.start + 0.1).toFixed(2)),
-      end: Number((Math.min(st.end, st.start + 3.8)).toFixed(2)),
-    });
-  });
-
-  // 6. Generate HyperFrames HTML (9:16 Portrait - Clean Mode: Opsi 2 Micro-Pill, Zero Ornaments)
+  // 5. Generate HyperFrames HTML (9:16 Portrait - Clean Mode: Opsi 2 Micro-Pill, Zero Ornaments)
   console.log('3. Mengompilasi HyperFrames HTML (1080x1920 @ 30fps - Clean Mode)...');
-  const coverSrc = path.join(SOURCE_KEYFRAMES, short.sentences[0].imageFile);
+  const coverSrc = path.join(SOURCE_KEYFRAMES, short.visualKeyframes[0]);
   const coverHf = path.join(hfAssets, 'cover-shot-00.jpg');
   if (fs.existsSync(coverSrc)) fs.copyFileSync(coverSrc, coverHf);
 
@@ -474,7 +372,7 @@ async function produceSingleShort(short: ShortDef): Promise<{
     outputDir: hfWorkspace,
   });
 
-  // 7. Render Video via HyperFrames
+  // 6. Render Video via HyperFrames
   console.log(`4. Me-render Video via HyperFrames Engine (${totalDuration.toFixed(1)}s, 9:16 vertical)...`);
   const tempVideo = path.join(publicShortDir, 'temp-visual.mp4');
   const finalVideo = path.join(publicShortDir, `${short.id}-final.mp4`);
@@ -488,7 +386,7 @@ async function produceSingleShort(short: ShortDef): Promise<{
   });
   console.log(`\n   ✅ Visual render selesai dalam ${((Date.now() - tStart) / 1000).toFixed(1)}s`);
 
-  // 8. Multiplex Audio
+  // 7. Multiplex Audio
   console.log('5. Multiplexing Audio Master Track...');
   execFileSync(ffmpeg, [
     '-y',
@@ -504,7 +402,7 @@ async function produceSingleShort(short: ShortDef): Promise<{
 
   console.log(`   ✅ Master Video 9:16 Siap: ${finalVideo}`);
 
-  // 9. Extract Snapshot
+  // 8. Extract Snapshot
   const previewImg = path.join(publicShortDir, 'preview-vertical.jpg');
   execFileSync(ffmpeg, [
     '-y',
@@ -530,11 +428,17 @@ async function produceSingleShort(short: ShortDef): Promise<{
 async function main() {
   console.log('========================================================================');
   console.log('  📱 JURAGAN POV: BATCH PRODUCE 3 YOUTUBE SHORTS (9:16 VERTICAL)');
-  console.log('     (Gemini TTS Puck • Lo-Fi Lounge BGM • 0 SFX • 0 Glitch • HyperFrames)');
+  console.log('     (Master Voice Gemini Puck • Lo-Fi Lounge BGM • 0 SFX • 0 Glitch)');
   console.log('========================================================================\n');
 
+  const targetArg = process.argv.find((a) => a.startsWith('--short=') || a.startsWith('-s='));
+  const targetId = targetArg ? targetArg.split('=')[1].toLowerCase() : null;
+  const filteredShorts = targetId
+    ? SHORTS.filter((s) => s.id.toLowerCase().includes(targetId) || s.folderName.toLowerCase().includes(targetId))
+    : SHORTS;
+
   const results = [];
-  for (const short of SHORTS) {
+  for (const short of filteredShorts) {
     const res = await produceSingleShort(short);
     results.push(res);
   }
@@ -673,21 +577,28 @@ async function main() {
     <div class="header">
       <span class="badge">JURAGAN POV • YOUTUBE SHORTS KIT</span>
       <h1>3 YouTube Shorts (Format 9:16 Vertical)</h1>
-      <p>1080x1920 @ 30fps • Narasi Santai Puck • Lo-Fi Piano BGM • 0 SFX • 0 Glitch • Safe-Zone Optimized</p>
+      <p>1080x1920 @ 30fps • Narasi Santai Gemini Puck • Lo-Fi Piano BGM • 0 SFX • 0 Glitch • Broadcast -16 LUFS</p>
     </div>
 
     <div class="shorts-grid">
       ${SHORTS.map((s, idx) => {
-        const res = results[idx];
+        const mp4 = path.join(BASE_PUBLIC_DIR, s.folderName, `${s.id}-final.mp4`);
+        let durSec = 45.0;
+        if (fs.existsSync(mp4)) {
+          try {
+            const durStr = execFileSync(ffprobe, ['-v', 'error', '-show_entries', 'format=duration', '-of', 'default=noprint_wrappers=1:nokey=1', mp4]).toString().trim();
+            durSec = parseFloat(durStr) || 45.0;
+          } catch {}
+        }
         return `
       <div class="short-card">
         <div class="video-wrapper">
           <video controls playsinline preload="metadata">
-            <source src="./${s.folderName}/${s.id}-final.mp4" type="video/mp4">
+            <source src="./${s.folderName}/${s.id}-final.mp4?v=${Date.now()}" type="video/mp4">
           </video>
         </div>
         <div class="short-meta">
-          <div class="duration">⏱️ Durasi: ${res.durationSec.toFixed(1)}s (Sweet Spot Shorts)</div>
+          <div class="duration">⏱️ Durasi: ${durSec.toFixed(1)}s (Sweet Spot Shorts)</div>
           <h3>${s.title}</h3>
           
           <div style="margin-top:10px;">

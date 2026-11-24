@@ -409,7 +409,7 @@ export function generateJuraganPovHyperframesHtml(config: JuraganPovVideoConfig)
 
     masterTl.to("#bg-shot-${s.shot}", {
       opacity: 1,
-      duration: 0.55,
+      duration: ${isPortrait ? '0.22' : '0.55'},
       ease: "power2.out"
     }, ${start});
 

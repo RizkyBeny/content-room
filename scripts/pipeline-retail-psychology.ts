@@ -16,6 +16,12 @@ const HF_WORKSPACE = path.join(ROOT_DIR, 'hyperframes-workspace', PROJECT_ID);
 const KEYFRAMES_DIR = path.join(PUBLIC_DIR, 'keyframes');
 const AUDIO_DIR = path.join(PUBLIC_DIR, 'audio');
 
+fs.mkdirSync(PUBLIC_DIR, { recursive: true });
+fs.mkdirSync(HF_WORKSPACE, { recursive: true });
+fs.mkdirSync(path.join(HF_WORKSPACE, 'assets'), { recursive: true });
+fs.mkdirSync(KEYFRAMES_DIR, { recursive: true });
+fs.mkdirSync(AUDIO_DIR, { recursive: true });
+
 function resolveFfmpegBin(): { ffmpeg: string; ffprobe: string } {
   const localFfmpeg = path.resolve(process.cwd(), 'bin', 'ffmpeg');
   const localFfprobe = path.resolve(process.cwd(), 'bin', 'ffprobe');
@@ -26,16 +32,15 @@ function resolveFfmpegBin(): { ffmpeg: string; ffprobe: string } {
 
 const { ffmpeg, ffprobe } = resolveFfmpegBin();
 
-// 10 Expressive Narrative Chunks (Juragan POV Storytelling Style • Penuh Intonasi & Pacing Alami)
-export interface NarrativeChunk {
-  part: number;
-  act: number;
+// 20 Expressive Narrative Sentences (Juragan POV Street-Smart Voice • 30-50 Kata per Kalimat)
+export interface NarrativeSentence {
+  shot: number; // 1 to 10 (2 sentences per keyframe)
+  sentenceIdx: number; // 1 to 20
+  id: string;
   actTitle: string;
-  beats: string;
   topKeyword: string;
   radarZone: string;
   hudCard?: {
-    type: 'receipt' | 'shelf' | 'stat';
     title: string;
     items: Array<{ label: string; value: string; isBold?: boolean }>;
   };
@@ -43,239 +48,340 @@ export interface NarrativeChunk {
   imageFile: string;
 }
 
-export const NARRATIVE_CHUNKS: NarrativeChunk[] = [
-  // ACT 1: COLD OPEN & THE GRUEN EFFECT (Beats 1-5)
+export const SENTENCES: NarrativeSentence[] = [
+  // SHOT 1: STRUK KHILAF DIMAS (Sentences 1 & 2)
   {
-    part: 1,
-    act: 1,
+    shot: 1,
+    sentenceIdx: 1,
+    id: 's1',
     actTitle: 'BABAK 1: THE GRUEN EFFECT',
-    beats: 'Beat 1–3: Skenario Struk 70 Ribu vs Niat Beli Air 4 Ribu',
-    topKeyword: 'NIAT BELI AIR DINGIN 4K',
+    topKeyword: 'NIAT BELI AIR 4K JADI 70K',
     radarZone: 'PARKIRAN & PINTU MASUK',
     hudCard: {
-      type: 'receipt',
       title: 'STRUK KHILAF DIMAS',
       items: [
         { label: 'Air Mineral 600ml', value: 'Rp 4.000' },
-        { label: 'Kopi Kaleng Cold Brew', value: 'Rp 14.500' },
-        { label: 'Keripik Kentang Truffle', value: 'Rp 22.000' },
-        { label: 'Cokelat Promo Beli 2', value: 'Rp 19.500' },
-        { label: 'Tisu Basah Antiseptik', value: 'Rp 10.000' },
-        { label: 'TOTAL STRUK KASIR', value: 'Rp 70.000', isBold: true },
+        { label: 'Kripik Kentang BBQ', value: 'Rp 14.500' },
+        { label: 'Permen Karet Mint', value: 'Rp 8.500' },
+        { label: 'Cokelat Promo Tebus', value: 'Rp 16.000' },
+        { label: 'TOTAL DI KASIR', value: 'Rp 71.000', isBold: true },
       ],
     },
-    text: 'Sore itu cuaca Jakarta lagi panas-panasnya, bro! Dimas baru aja nembus macet panjang sepulang kerja, tenggorokannya kering kerontang. Dia cuma punya satu tujuan sederhana: melipir ke minimarket ber-AC terdekat, cuma mau beli satu botol air mineral dingin seharga empat ribu perak! Tapi... lima menit kemudian, pas melangkah keluar pintu kaca otomatis... di tangannya udah ada kantong kresek penuh belanjaan: kopi kaleng, keripik kentang impor, cokelat promo, tisu basah... dan struk kasir di tangannya totalnya tembus: tujuh puluh ribu rupiah! Dimas bengong di parkiran motor: Gimana ceritanya, niat beli air empat ribu perak bisa bengkak sampai tujuh puluh ribu?! Kalau lu pernah ngalamin hal yang sama, tenang... lu gak sendirian, dan lu bukan orang boros! Lu baru aja kena hipnotis formula rekayasa ruang yang diriset selama tujuh puluh tahun!',
+    text: 'Pernah nggak lu ngalamin kejadian konyol kayak gini? Niat awal masuk ke minimarket cuma mau beli sebotol air mineral dingin seharga empat ribu perak karena haus sehabis jalan kaki.',
     imageFile: 'scene-01-coldopen-receipt.jpg',
   },
   {
-    part: 2,
-    act: 1,
+    shot: 1,
+    sentenceIdx: 2,
+    id: 's2',
     actTitle: 'BABAK 1: THE GRUEN EFFECT',
-    beats: 'Beat 4–5: Pembongkaran Orang Dalam & Teori Victor Gruen',
-    topKeyword: 'MISTERI THE GRUEN EFFECT',
-    radarZone: 'DENAH BLUEPRINT TOKO',
+    topKeyword: 'JEBAKAN STRUK KASIR',
+    radarZone: 'KASIR UTAMA',
+    text: 'Tapi begitu keluar dari pintu kaca, di tangan lu ada kantong kresek penuh chiki, wafer cokelat, permen mint, dan pas ngecek struk kasir... total belanjaan lu tembus tujuh puluh ribu rupiah! Gimana ceritanya, bro?',
+    imageFile: 'scene-01-coldopen-receipt.jpg',
+  },
+
+  // SHOT 2: ARSITEKTUR PSIKOLOGI & THE GRUEN EFFECT (Sentences 3 & 4)
+  {
+    shot: 2,
+    sentenceIdx: 3,
+    id: 's3',
+    actTitle: 'BABAK 1: FENOMENA THE GRUEN EFFECT',
+    topKeyword: 'ARSITEKTUR PIKIRAN RITEL',
+    radarZone: 'BLUEPRINT AREA TOKO',
     hudCard: {
-      type: 'stat',
-      title: 'TEORI PSIKOLOGI RUANG',
+      title: 'ANATOMI MANIPULASI RITEL',
       items: [
-        { label: 'Pencetus Teori', value: 'Victor Gruen (1956)' },
-        { label: 'Efek Utama', value: 'Disorientasi Sensorik' },
-        { label: 'Target Utama', value: 'Lupa Rencana Awal' },
-        { label: 'Impulse Buy Rate', value: '+68% Pembelian Tak Terduga', isBold: true },
+        { label: 'Tahun Ditemukan', value: '1956' },
+        { label: 'Penemu Teori', value: 'Victor Gruen' },
+        { label: 'Tingkat Impulsive Buying', value: '+68%' },
+        { label: 'Target Manipulasi', value: 'Pikiran Bawah Sadar', isBold: true },
       ],
     },
-    text: 'Sebagai orang yang dulu bertahun-tahun kerja di industri ritel modern, hari ini gua bakal bongkar blak-blakan rahasia tata letak toko yang sengaja kami sembunyikan dari lu! Fenomena ini di dunia arsitektur dan psikologi konsumen punya nama resmi: The Gruen Effect! Dinamai dari arsitek legendaris Victor Gruen tahun 1956, Gruen Effect adalah kondisi psikologis di mana tata letak ruangan toko sengaja dibikin bikin otak lu mengalami disorientasi ringan, lupa waktu, dan perlahan-lahan... amnesia sama niat belanja awal lu! Nah, mari kita bedah labirin ini dari detik pertama kaki lu melangkah masuk toko.',
+    text: 'Lu jangan langsung ngerasa bersalah dan ngatain diri sendiri boros. Fenomena ini bukan karena lu nggak punya iman finansial, tapi karena otak lu baru aja kena jebakan bernama The Gruen Effect.',
+    imageFile: 'scene-02-insider-supervisor-blueprint.jpg',
+  },
+  {
+    shot: 2,
+    sentenceIdx: 4,
+    id: 's4',
+    actTitle: 'BABAK 1: ILMUWAN RITEL MODERN',
+    topKeyword: 'MANIPULASI RUANG RITEL',
+    radarZone: 'PANGGUNG BISNIS RITEL',
+    text: 'Konsep ini dirancang oleh arsitek Austria bernama Victor Gruen sejak tahun 1956. Intinya, setiap jengkal lantai, lampu, dan rak di dalam toko dirancang ilmiah untuk bikin otak lu sedikit terdistraksi dan lupa sama tujuan awal lu masuk.',
     imageFile: 'scene-02-insider-supervisor-blueprint.jpg',
   },
 
-  // ACT 2: ANATOMI TATA LETAK & ALUR JALAN (Beats 6-10)
+  // SHOT 3: DECOMPRESSION ZONE (Sentences 5 & 6)
   {
-    part: 3,
-    act: 2,
-    actTitle: 'BABAK 2: ALUR JALAN LABIRIN',
-    beats: 'Beat 6–8: Decompression Zone & Pola Jalan Belok Kanan',
-    topKeyword: 'ZONA DEKOMPRESI & BELOK KANAN',
-    radarZone: 'ZONA TRANSISI DEPAN PINTU',
+    shot: 3,
+    sentenceIdx: 5,
+    id: 's5',
+    actTitle: 'BABAK 2: DECOMPRESSION ZONE',
+    topKeyword: 'ZONA TRANSISI AWAL',
+    radarZone: 'AREA 1-2 METER PERTAMA',
     hudCard: {
-      type: 'stat',
-      title: 'DECOMPRESSION ZONE',
+      title: 'ZONA DEKOMPRESI MASUK',
       items: [
-        { label: 'Jarak Area', value: '1–2 Meter Pertama' },
-        { label: 'Barang Penting', value: '0% (Sengaja Dikosongkan)' },
-        { label: 'Adaptasi Pupil', value: 'Neon 5000K vs Panas Aspal' },
-        { label: 'Insting Belok Kanan', value: '82% Perilaku Konsumen', isBold: true },
+        { label: 'Jarak dari Pintu', value: '1,5 Meter' },
+        { label: 'Fungsi Utama', value: 'Kalibrasi Pupil & AC' },
+        { label: 'Penjualan Barang Penting', value: '0% (Dilarang)' },
+        { label: 'Status Pengunjung', value: 'Mata Melambat', isBold: true },
       ],
     },
-    text: 'Jebakan pertama dimulai pas di langkah pertama lu lewat pintu kaca otomatis! Zona ini di dunia ritel kami sebut: Decompression Zone, alias Zona Dekompresi... area satu sampai dua meter pertama di depan pintu masuk. Sadar gak lu? Di area dua meter pertama ini, minimarket hampir GAK PERNAH naruh barang penting atau promo diskon besar! Kenapa? Karena otak manusia butuh waktu beberapa detik buat adaptasi pupil mata dari panas terik aspal ke lampu neon terang, dan adaptasi kulit ke hembusan AC yang dingin! Langkah kaki lu sengaja dibikin melambat secara alami. Dan begitu lu melambat... insting bawah sadar langsung main! Riset membuktikan: lebih dari delapan puluh persen orang secara alami bakal belok dan noleh ke kanan dulu! Makanya ritel modern pakai pola jalan berlawanan arah jarum jam. Dan tebak apa yang kami taruh di sisi kanan? Produk-produk dengan margin keuntungan paling tebal!',
+    text: 'Coba lu perhatiin pas baru pertama kali melangkah masuk ngelewatin pintu otomatis. Area satu sampai dua meter pertama itu selalu dibiarkan lapang dan bersih dari barang-barang penting. Ini disebut Decompression Zone.',
     imageFile: 'scene-03-decompression-zone.jpg',
   },
   {
-    part: 4,
-    act: 2,
-    actTitle: 'BABAK 2: ALUR JALAN LABIRIN',
-    beats: 'Beat 9–10: Misteri Anchor Products Kulkas Belakang',
-    topKeyword: 'ANCHOR PRODUCTS KULKAS BELAKANG',
-    radarZone: 'SUDUT BELAKANG TERJAUH',
+    shot: 3,
+    sentenceIdx: 6,
+    id: 's6',
+    actTitle: 'BABAK 2: TRANSISI REFLEKS MATA',
+    topKeyword: 'ADAPTASI CAHAYA & SUHU AC',
+    radarZone: 'FOYER PINTU GESER',
+    text: 'Tujuannya sederhana: mata lu butuh waktu beberapa detik buat beradaptasi dari teriknya matahari jalanan ke lampu toko, sambil kulit lu dimanjakan oleh hembusan AC dingin. Begitu ritme jalan lu melambat, jebakan sebenarnya baru dimulai.',
+    imageFile: 'scene-03-decompression-zone.jpg',
+  },
+
+  // SHOT 4: ANCHOR PRODUCTS & ALUR BELOK KANAN (Sentences 7 & 8)
+  {
+    shot: 4,
+    sentenceIdx: 7,
+    id: 's7',
+    actTitle: 'BABAK 2: ANCHOR PRODUCTS',
+    topKeyword: 'KENAPA AIR SELALU DI BELAKANG?',
+    radarZone: 'SUDUT KULKAS BELAKANG',
     hudCard: {
-      type: 'stat',
-      title: 'ANCHOR PRODUCTS',
+      title: 'LOGIKA ANCHOR PRODUCTS',
       items: [
-        { label: 'Kategori', value: 'Air Mineral & Susu UHT' },
-        { label: 'Titik Lokasi', value: 'Pojok Belakang Terjauh' },
-        { label: 'Alasan Teknis', value: 'Bukan Karena Colokan' },
-        { label: 'Fungsi Utama', value: 'Memaksa Jelajah Labirin', isBold: true },
+        { label: 'Produk Jangkar', value: 'Air Mineral & Susu' },
+        { label: 'Posisi Kulkas', value: 'Ujung Paling Belakang' },
+        { label: 'Jarak Tempuh Wajib', value: '15 - 25 Meter' },
+        { label: 'Paparan Promo Rak', value: '100% Maksimal', isBold: true },
       ],
     },
-    text: 'Sekarang pertanyaan besarnya: kalau Dimas cuma mau beli air mineral dingin, kenapa kulkas minuman dan rak susu SELALU ditaruh di pojok paling belakang toko?! Apa karena colokan kulkas ada di belakang? Bukan, bro! Sama sekali bukan! Di dunia ritel, air mineral dan susu disebut Anchor Products, atau Produk Jangkar! Barang wajib yang pasti dicari orang! Dengan naruh air mineral di titik paling jauh dari pintu masuk, minimarket memaksa Dimas menyusuri seluruh lorong toko! Dan sepanjang jalan itulah, mata Dimas dihujani ratusan barang dengan label diskon kuning menyala yang sebenarnya... sama sekali gak dia butuhin!',
+    text: 'Pernah mikir nggak, kenapa kulkas air mineral dingin dan susu segar selalu ditaruh di pojok paling belakang toko? Kenapa nggak ditaruh di sebelah pintu kasir biar praktis?',
+    imageFile: 'scene-04-anchor-products-refrigerator.jpg',
+  },
+  {
+    shot: 4,
+    sentenceIdx: 8,
+    id: 's8',
+    actTitle: 'BABAK 2: LABIRIN TRAFIK TOKO',
+    topKeyword: 'POLA LAWAN ARAH JARUM JAM',
+    radarZone: 'LORONG UTAMA PRODUK',
+    text: 'Dalam dunia ritel, barang-barang pokok yang pasti dicari orang disebut Anchor Products. Toko sengaja naruh produk ini di titik paling jauh, supaya lu terpaksa menyusuri lorong labirin rak dan terpapar puluhan godaan promo diskon.',
     imageFile: 'scene-04-anchor-products-refrigerator.jpg',
   },
 
-  // ACT 3: PERANG KETINGGIAN RAK & LISTING FEE (Beats 11-15)
+  // SHOT 5: EYE-LEVEL IS BUY-LEVEL & LISTING FEE (Sentences 9 & 10)
   {
-    part: 5,
-    act: 3,
-    actTitle: 'BABAK 3: PERANG KETINGGIAN RAK',
-    beats: 'Beat 11–13: Eye-Level is Buy-Level & Bisnis Listing Fee',
-    topKeyword: 'EYE-LEVEL IS BUY-LEVEL (120-150 CM)',
-    radarZone: 'LORONG GONDOLA UTAMA',
+    shot: 5,
+    sentenceIdx: 9,
+    id: 's9',
+    actTitle: 'BABAK 3: EYE-LEVEL IS BUY-LEVEL',
+    topKeyword: 'TANAH EMAS RAK 140 CM',
+    radarZone: 'RAK TENGAH DEWASA',
     hudCard: {
-      type: 'shelf',
-      title: 'ANATOMI KETINGGIAN RAK',
+      title: 'TARIF SEWA RAK (LISTING FEE)',
       items: [
-        { label: 'Rak 4 (Top: >160cm)', value: 'Barang Ringan / Stok' },
-        { label: 'Rak 3 (Eye-Level: 120-150cm)', value: 'Tanah Emas (Margin 60%+, Listing Fee Mahal)', isBold: true },
-        { label: 'Rak 2 (Reach: 90-110cm)', value: 'Produk Pendukung' },
-        { label: 'Rak 1 (Kids: 60-80cm)', value: 'Jajanan & Mainan Balita' },
-        { label: 'Rak 0 (Bottom: <50cm)', value: 'Produk Murah Disembunyikan' },
+        { label: 'Tinggi Rak Emas', value: '120 - 150 cm' },
+        { label: 'Biaya Sewa / SKU', value: 'Puluhan Juta / Bln' },
+        { label: 'Margin Brand Besar', value: 'Tinggi & Premium' },
+        { label: 'Peluang Terjual', value: '3x Lebih Cepat', isBold: true },
       ],
     },
-    text: 'Begitu Dimas masuk lorong rak, permainan psikologi visual tingkat dewa yang sesungguhnya baru dimulai! Di kalangan pengelola ritel, ada satu hukum besi yang gak pernah meleset: Eye-Level is Buy-Level! Area sejajar mata adalah area yang dibeli! Rak gondola minimarket itu punya empat sampai lima tingkatan. Tingkat ketiga, ketinggian seratus dua puluh sampai seratus lima puluh sentimeter... ini tanah emas paling mahal di dalam toko! Rak sejajar mata ini menyumbang lebih dari enam puluh persen total penjualan seluruh barang! Dan brand-brand besar gak bisa naruh produk di baris emas ini gratisan lho ya! Mereka harus bayar sewa rak super mahal yang namanya: Listing Fee! Nilainya bisa tembus ratusan juta sampai miliaran rupiah per tahun cuma buat satu varian produk!',
+    text: 'Sekarang perhatiin susunan raknya. Ada aturan keramat di dunia ritel: Eye-Level is Buy-Level! Rak dengan ketinggian antara seratus dua puluh sampai seratus lima puluh sentimeter itu adalah tanah emas paling mahal.',
     imageFile: 'scene-05-eye-level-shelf-war.jpg',
   },
   {
-    part: 6,
-    act: 3,
-    actTitle: 'BABAK 3: PERANG KETINGGIAN RAK',
-    beats: 'Beat 14–15: Trik Rak Anak & Barang Murah Disembunyikan',
-    topKeyword: 'TARGET MATA ANAK & DISKON 19.900',
-    radarZone: 'RAK GONDOLA BAWAH',
+    shot: 5,
+    sentenceIdx: 10,
+    id: 's10',
+    actTitle: 'BABAK 3: PERANG SEWA LISTING FEE',
+    topKeyword: 'PERANG BRAND KORPORAT',
+    radarZone: 'RAK GONDOLA EMAS',
+    text: 'Brand korporat raksasa rela membayar biaya sewa rak gila-gilaan bernama Listing Fee sampai puluhan juta rupiah per produk hanya agar barang mereka sejajar tepat dengan garis pandang mata orang dewasa saat berdiri.',
+    imageFile: 'scene-05-eye-level-shelf-war.jpg',
+  },
+
+  // SHOT 6: RAK KETINGGIAN ANAK & BARANG MURAH TERSEMBUNYI (Sentences 11 & 12)
+  {
+    shot: 6,
+    sentenceIdx: 11,
+    id: 's11',
+    actTitle: 'BABAK 3: MANIPULASI PANDANGAN ANAK',
+    topKeyword: 'RAK RENDAH 70 CM',
+    radarZone: 'RAK BAWAH ANAK-ANAK',
     hudCard: {
-      type: 'stat',
-      title: 'MANIPULASI PANDANGAN',
+      title: 'TAKTIK TARGETING KELUARGA',
       items: [
-        { label: 'Ketinggian 60–80 cm', value: 'Sejajar Mata Anak Balita' },
-        { label: 'Isi Rak Bawah', value: 'Sereal Kartun & Mainan' },
-        { label: 'Barang Murah/Ekonomis', value: 'Paling Bawah (Harus Jongkok)' },
-        { label: 'Psikologi Harga', value: 'Rp 19.900 (Otak Baca 19 Ribu)', isBold: true },
+        { label: 'Target Tinggi', value: '60 - 80 cm' },
+        { label: 'Isi Produk', value: 'Sereal & Cokelat Lucu' },
+        { label: 'Desain Kemasan', value: 'Mata Karakter Nunduk' },
+        { label: 'Efek Psikologis', value: 'Anak Merengek Minta', isBold: true },
       ],
     },
-    text: 'Tapi gimana kalau targetnya anak-anak? Coba lu tengok rak gondola di ketinggian enam puluh sampai delapan puluh sentimeter dari lantai! Di rak bawah inilah kami pajang sereal bergambar kartun lucu, biskuit warna-warni, cokelat berhadiah mainan, dan minuman manis! Ketinggian itu pas banget sejajar sama tinggi mata anak balita yang lagi digandeng orang tuanya! Sekali si anak nengok, langsung comot dan merengek minta dibeliin! Nah, terus di mana barang-barang murah dan hemat? Merek generik atau kemasan jumbo sengaja kami sembunyiin di rak paling bawah atau rak paling atas! Toko tahu, manusia itu males bungkuk atau jinjit. Kebanyakan orang akhirnya nyerah dan milih barang di baris tengah yang harganya lebih mahal!',
+    text: 'Terus kenapa sereal gambar kartun warna-warni, biskuit lucu, dan mainan selalu ditaruh di rak bawah setinggi enam puluh sentimeter? Karena itu sejajar tepat dengan tinggi mata anak kecil saat digandeng orang tuanya!',
+    imageFile: 'scene-06-kids-shelf-low-angle.jpg',
+  },
+  {
+    shot: 6,
+    sentenceIdx: 12,
+    id: 's12',
+    actTitle: 'BABAK 3: BARANG HEMAT DISEMBUNYIKAN',
+    topKeyword: 'BARANG EKONOMIS DI ATAS/BAWAH',
+    radarZone: 'SUDUT PALING DASAR',
+    text: 'Sebaliknya, produk ukuran ekonomis atau merek alternatif yang harganya jauh lebih murah sengaja ditaruh di rak paling bawah atau paling atas, memaksa lu harus jongkok atau jinjit kalau beneran mau berhemat.',
     imageFile: 'scene-06-kids-shelf-low-angle.jpg',
   },
 
-  // ACT 4: MANIPULASI SENSORIK & PERANGKAP KASIR (Beats 16-20)
+  // SHOT 7: MANIPULASI SENSORIK & PENCAHAYAAN (Sentences 13 & 14)
   {
-    part: 7,
-    act: 4,
+    shot: 7,
+    sentenceIdx: 13,
+    id: 's13',
     actTitle: 'BABAK 4: MANIPULASI SENSORIK',
-    beats: 'Beat 16–17: Cahaya 5000K, Suhu Dingin 20C & Dopamin',
-    topKeyword: 'LAMPU 5000K & SUHU 20 DERAJAT',
-    radarZone: 'LORONG TENGAH MINIMARKET',
+    topKeyword: 'SUHU & LAMPU KHUSUS',
+    radarZone: 'LORONG UTAMA PRODUK',
     hudCard: {
-      type: 'stat',
-      title: 'SENSORIK TOKO',
+      title: 'SENSORIK & AMBIENCE TOKO',
       items: [
-        { label: 'Suhu Toko', value: '20°C (Dingin Pemicu Lapar)' },
-        { label: 'Pencahayaan', value: 'Daylight 5000K Tanpa Bayangan' },
-        { label: 'Respon Hormon', value: 'Lonjakan Dopamin & Siaga' },
-        { label: 'Efek Perilaku', value: 'Belanja Lebih Lama & Impulsif', isBold: true },
+        { label: 'Lampu Lorong', value: 'Cool White (Fokus/Alert)' },
+        { label: 'Lampu Roti & Buah', value: 'Warm Golden (Segar)' },
+        { label: 'Aroma Toko', value: 'Wangi Kopi & Pastry' },
+        { label: 'Pengaruh Otak', value: 'Merangsang Lapar', isBold: true },
       ],
     },
-    text: 'Bukan cuma tata letak visual, panca indra lu juga dimanipulasi habis-habisan tanpa lu sadar! Perhatiin lampu minimarket: lorong toko pakai lampu putih daylight lima ribu Kelvin yang terang benderang tanpa bayangan! Tujuannya apa? Merangsang otak biar tetap siaga dan memicu hormon dopamin pas ngelihat kemasan barang yang mengkilap! Ditambah lagi, suhu toko sengaja disetel dingin menusuk, sekitar dua puluh derajat Celsius! Suhu dingin ini secara ilmiah bikin orang betah ngadem lama-lama, sekaligus memicu rasa lapar ringan yang bikin lu pengen nyemil!',
+    text: 'Bukan cuma mata yang dimanipulasi, semua indera sensorik lu ikut diserang. Di area roti dan buah, lampunya dibuat berwarna kuning hangat supaya makanannya kelihatan matang dan menggiurkan selera.',
     imageFile: 'scene-07-fluorescent-lighting-hallway.jpg',
   },
   {
-    part: 8,
-    act: 4,
-    actTitle: 'BABAK 4: PERANGKAP KASIR',
-    beats: 'Beat 18–20: Decision Fatigue & Jebakan Antrean Kasir',
-    topKeyword: 'DECISION FATIGUE & MEJA KASIR',
-    radarZone: 'ANTREAN MEJA KASIR',
+    shot: 7,
+    sentenceIdx: 14,
+    id: 's14',
+    actTitle: 'BABAK 4: ILUSI KESEGARAN',
+    topKeyword: 'AROMA KOPI & MUSIK TEMPO',
+    radarZone: 'AREA MAKANAN SIAP SAJI',
+    text: 'Sementara di lorong belanja, lampunya sengaja dibuat putih terang benderang dengan suhu dingin agar otak lu tetap terjaga. Ditambah aroma wangi kopi atau roti panggang yang diam-diam memicu rasa lapar di kepala lu.',
+    imageFile: 'scene-07-fluorescent-lighting-hallway.jpg',
+  },
+
+  // SHOT 8: ANTREAN KASIR & DECISION FATIGUE (Sentences 15 & 16)
+  {
+    shot: 8,
+    sentenceIdx: 15,
+    id: 's15',
+    actTitle: 'BABAK 4: JEBAKAN ANTREAN KASIR',
+    topKeyword: 'TITIK LEMAH TERAKHIR',
+    radarZone: 'ANTREAN KASIR UTAMA',
     hudCard: {
-      type: 'stat',
-      title: 'BENTENG TERAKHIR (KASIR)',
+      title: 'ANATOMI KASIR (POINT OF SALE)',
       items: [
-        { label: 'Kondisi Mental', value: 'Decision Fatigue (Lelah Memilih)' },
-        { label: 'Lebar Jalur Antrean', value: 'Sempit (Fokus ke Rak Kasir)' },
-        { label: 'Isi Rak Kasir', value: 'Permen, Baterai, Cokelat' },
-        { label: 'Tebus Murah', value: 'Final Trap Pengganda Struk', isBold: true },
+        { label: 'Kondisi Otak', value: 'Decision Fatigue' },
+        { label: 'Barang Umpan', value: 'Permen, Baterai, Cokelat' },
+        { label: 'Taktik Kasir', value: 'Tebus Murah Tambah 5K' },
+        { label: 'Konversi Pembelian', value: '+35% Impulsif', isBold: true },
       ],
     },
-    text: 'Setelah berhasil ngambil air mineral dingin dari kulkas belakang, Dimas akhirnya jalan ke kasir buat bayar. Tapi tunggu dulu... perang belum selesai! Justru di meja kasir inilah terpasang benteng pertahanan terakhir yang paling mematikan buat dompet lu! Di psikologi ada istilah: Decision Fatigue, alias kelelahan mental mengambil keputusan. Setelah capek nahan godaan ratusan barang di lorong, daya tahan mental Dimas udah terkuras habis! Pas lagi lemah-lemahnya, Dimas dipaksa antre di jalur kasir yang sempit. Di kanan kirinya sengaja dijejali barang receh: permen, cokelat, baterai, sampai tebus murah minyak goreng! Dan saat kasir melempar senyum ramah: Mau sekalian tebus murah cokelatnya kak, cuma nambah lima ribu? Boom! Itu pukulan telak terakhir yang bikin bon Dimas meledak jadi tujuh puluh ribu rupiah!',
+    text: 'Dan jebakan terakhir yang paling mematikan ada di meja kasir. Pas lu berdiri mengantre, otak lu udah lelah mengambil ratusan keputusan memilih barang. Dalam sains psikologi, kondisi ini disebut Decision Fatigue.',
+    imageFile: 'scene-08-cashier-queue-trap.jpg',
+  },
+  {
+    shot: 8,
+    sentenceIdx: 16,
+    id: 's16',
+    actTitle: 'BABAK 4: IMPULSE BUYING FINAL',
+    topKeyword: 'PROMO TEBUS MURAH',
+    radarZone: 'MEJA SCANNER KASIR',
+    text: 'Di momen daya tahan mental lu melemah inilah, rak kasir menyodorkan permen kecil, cokelat batangan, baterai, dan kasir menawarkan: Mau sekalian tebus murah minyak gorengnya, kak? Tanpa sadar, keranjang lu bertambah lagi!',
     imageFile: 'scene-08-cashier-queue-trap.jpg',
   },
 
-  // ACT 5: 3 JURUS ANTI-KHILAF & OUTRO (Beats 21-25)
+  // SHOT 9: CARA BELANJA BIJAK (Sentences 17 & 18)
   {
-    part: 9,
-    act: 5,
-    actTitle: 'BABAK 5: KESIMPULAN & 3 JURUS',
-    beats: 'Beat 21–23: Maestro Bisnis & 3 Jurus Anti-Khilaf Ritel',
-    topKeyword: '3 JURUS MENANGKAN DOMPET',
-    radarZone: 'PANDUAN KONSUMEN CERDAS',
+    shot: 9,
+    sentenceIdx: 17,
+    id: 's17',
+    actTitle: 'BABAK 5: STRATEGI LAWAN GRUEN EFFECT',
+    topKeyword: '3 ATURAN EMAS BELANJA',
+    radarZone: 'BLUEPRINT PERTAHANAN DOMPET',
     hudCard: {
-      type: 'stat',
-      title: '3 JURUS ANTI-KHILAF',
+      title: '3 ATURAN EMAS BELANJA BIJAK',
       items: [
-        { label: 'Jurus 1: Kertas Belanja', value: 'Patuhi Notes HP Tanpa Kompromi' },
-        { label: 'Jurus 2: Dompet Kering', value: 'Uang Pas / Kunci Saldo QRIS' },
-        { label: 'Jurus 3: Jalur Lurus', value: 'Lurus ke Kulkas Belakang & Keluar', isBold: true },
+        { label: 'Aturan 1', value: 'Tulis Catatan Belanja Tegas' },
+        { label: 'Aturan 2', value: 'Bawa Uang Pas / Batasi Saldo' },
+        { label: 'Aturan 3', value: 'Langsung Menuju Target' },
+        { label: 'Hasil Nyata', value: 'Hemat Rp 500K / Bulan', isBold: true },
       ],
     },
-    text: 'Melihat semua fakta ini, kita harus jujur mengakui: minimarket modern itu bukan penjahat, bro! Mereka adalah maestro bisnis yang jenius banget memanfaatkan sains perilaku manusia! Tapi sebagai konsumen cerdas, lu gak harus terus-menerus jadi korban yang pasrah! Ini tiga jurus sakti dari mantan orang dalam: Pertama, Jurus Kertas Belanja: catat barang yang lu butuhin di notes HP sebelum masuk toko, dan patuhi tanpa kompromi! Kedua, Jurus Dompet Kering: bawa uang tunai pas atau kunci saldo dompet digital harian lu biar otak gak bisa khilaf! Dan ketiga, Jurus Jalur Lurus: begitu masuk toko, kunci pandangan lurus ke depan, jangan lirik kanan kiri, langsung jalan ke kulkas belakang, ambil barangnya, dan langsung bayar ke kasir!',
+    text: 'Terus gimana caranya supaya dompet kita nggak gampang bocor halus tiap kali mampir ke minimarket? Ada tiga aturan emas yang wajib lu terapin mulai hari ini.',
     imageFile: 'scene-09-three-golden-rules.jpg',
   },
   {
-    part: 10,
-    act: 5,
-    actTitle: 'BABAK 5: KESADARAN & OUTRO',
-    beats: 'Beat 24–25: Pesan Finansial & Ajakan Diskusi Penonton',
-    topKeyword: 'KENDALIKAN UANG LU SENDIRI',
-    radarZone: 'PARKIRAN KELUAR TOKO',
+    shot: 9,
+    sentenceIdx: 18,
+    id: 's18',
+    actTitle: 'BABAK 5: PERTAHANAN FINANSIAL',
+    topKeyword: 'JALAN LURUS MENUJU TARGET',
+    radarZone: 'PINTU MASUK STRATEGIS',
+    text: 'Pertama, selalu tulis daftar belanjaan sebelum masuk dan patuhi tanpa kompromi. Kedua, batasi saldo e-wallet lu. Dan ketiga, jalan lurus langsung ke rak tujuan tanpa pernah noleh ke kiri kanan lorong diskon!',
+    imageFile: 'scene-09-three-golden-rules.jpg',
+  },
+
+  // SHOT 10: KESIMPULAN & OUTRO INTERAKTIF (Sentences 19 & 20)
+  {
+    shot: 10,
+    sentenceIdx: 19,
+    id: 's19',
+    actTitle: 'BABAK 5: KESIMPULAN PERSPEKTIF',
+    topKeyword: 'SENI SAINS BISNIS MODERN',
+    radarZone: 'PINTU KELUAR MINIMARKET',
     hudCard: {
-      type: 'stat',
-      title: 'DISKUSI PENONTON',
+      title: 'KESIMPULAN ORANG DALAM',
       items: [
-        { label: 'Pertanyaan', value: 'Barang apa yang paling sering bikin khilaf?' },
-        { label: 'Kategori Khilaf', value: 'Camilan / Kopi / Tebus Murah' },
-        { label: 'Aksi Penonton', value: 'Tulis Cerita di Kolom Komentar', isBold: true },
+        { label: 'Perspektif Bisnis', value: 'Sains & Seni Ritel Brilian' },
+        { label: 'Perspektif Konsumen', value: 'Wajib Sadar & Kritis' },
+        { label: 'Nilai Edukasi', value: 'Kuasai Psikologi Uang' },
+        { label: 'Status Dompet', value: 'Aman & Terkendali', isBold: true },
       ],
     },
-    text: 'Ingat ya, mengendalikan uang belanja itu bukan soal seberapa gede gaji lu, tapi seberapa sadar lu terhadap manipulasi psikologis di sekitar lu! Sekarang gua mau tanya ke lu di kolom komentar: Barang apa sih yang paling sering bikin lu khilaf tanpa rencana pas antre di kasir minimarket? Coba tulis cerita lu di bawah! Jangan lupa klik like dan subscribe biar lu makin pintar dalam mengatur uang dan bisnis. Gua mantan supervisor ritel, sampai jumpa di video berikutnya!',
+    text: 'Ingat ya bro, minimarket itu bukan tempat jahat. Ini adalah keajaiban sains bisnis dan arsitektur pemasaran modern yang sangat jenius dan layak kita pelajari cara kerjanya.',
+    imageFile: 'scene-10-confident-exit-outro.jpg',
+  },
+  {
+    shot: 10,
+    sentenceIdx: 20,
+    id: 's20',
+    actTitle: 'BABAK 5: INTERAKSI KOMENTAR',
+    topKeyword: 'BARANG KHILAF FAVORIT LU?',
+    radarZone: 'PARKIRAN MINIMARKET',
+    text: 'Sekarang gua mau tanya ke lu semua: barang apa yang paling sering bikin lu khilaf tanpa rencana tiap kali masuk ke minimarket? Tulis cerita pengalaman lu di kolom komentar di bawah!',
     imageFile: 'scene-10-confident-exit-outro.jpg',
   },
 ];
 
-// Synthesize Audio Part with Gemini 3.8 Flash TTS Puck + Zero-Crossing De-Clicker
-async function synthesizePart(chunk: NarrativeChunk): Promise<{ wavPath: string; durationSec: number }> {
-  const wavPath = path.join(AUDIO_DIR, `puck-part-${chunk.part}.wav`);
+// Synthesize Voiceover with Gemini TTS "Puck" & Warm Podcast EQ
+async function synthesizeSentence(
+  sentence: NarrativeSentence
+): Promise<{ wavPath: string; durationSec: number }> {
+  const wavPath = path.join(AUDIO_DIR, `puck-sentence-${sentence.sentenceIdx}.wav`);
 
-  if (fs.existsSync(wavPath) && fs.statSync(wavPath).size > 20000) {
+  if (fs.existsSync(wavPath) && fs.statSync(wavPath).size > 10000) {
     const dur = execFileSync(ffprobe, [
       '-v', 'error',
       '-show_entries', 'format=duration',
       '-of', 'default=noprint_wrappers=1:nokey=1',
       wavPath,
     ]).toString().trim();
-    const durSec = parseFloat(dur) || 45.0;
-    console.log(`   [Puck Expressive Part ${chunk.part}/10] ✅ Cache (${durSec.toFixed(2)}s): ${path.basename(wavPath)}`);
-    return { wavPath, durationSec: durSec };
+    console.log(`   [Puck VO ${sentence.sentenceIdx}/20] ✅ Cache (${dur}s): ${path.basename(wavPath)}`);
+    return { wavPath, durationSec: parseFloat(dur) || 8.0 };
   }
 
   const key = process.env.GEMINI_API_KEY;
   if (!key) throw new Error('GEMINI_API_KEY belum diset di .env.local!');
 
-  console.log(`   [Puck Expressive Part ${chunk.part}/10] 🎙️ Gemini 3.8 Flash TTS Puck (${chunk.topKeyword})...`);
+  console.log(`   [Puck VO ${sentence.sentenceIdx}/20] 🎙️ Sintesis Gemini TTS Puck: "${sentence.text.slice(0, 40)}..."`);
   const models = [
     'gemini-3.8-flash-tts',
     'gemini-3.8-flash-lite-tts',
@@ -284,152 +390,180 @@ async function synthesizePart(chunk: NarrativeChunk): Promise<{ wavPath: string;
   ];
 
   let rawPcm: Buffer | undefined;
-  for (const model of models) {
-    try {
-      const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${key}`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          contents: [{ parts: [{ text: chunk.text }] }],
-          generationConfig: {
-            responseModalities: ['AUDIO'],
-            speechConfig: {
-              voiceConfig: {
-                prebuiltVoiceConfig: { voiceName: 'Puck' },
+  for (let attempt = 0; attempt < 3; attempt++) {
+    for (const model of models) {
+      try {
+        const res = await fetch(
+          `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${key}`,
+          {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              contents: [{ parts: [{ text: sentence.text }] }],
+              generationConfig: {
+                responseModalities: ['AUDIO'],
+                speechConfig: {
+                  voiceConfig: {
+                    prebuiltVoiceConfig: { voiceName: 'Puck' },
+                  },
+                },
               },
-            },
-          },
-        }),
-      });
+            }),
+          }
+        );
 
-      if (!res.ok) {
-        console.warn(`      Model ${model} status ${res.status}, mencoba fallback...`);
-        continue;
-      }
+        if (!res.ok) {
+          const errTxt = await res.text().catch(() => '');
+          if (res.status === 429) {
+            console.log(`   ⏳ Rate limit pada ${model}, menunggu 2.5s...`);
+            await new Promise((r) => setTimeout(r, 2500));
+          }
+          continue;
+        }
 
-      const data = (await res.json()) as any;
-      const b64 = data.candidates?.[0]?.content?.parts?.[0]?.inlineData?.data;
-      if (b64) {
-        rawPcm = Buffer.from(b64, 'base64');
-        break;
+        const data = await res.json();
+        const audioPart = data.candidates?.[0]?.content?.parts?.find(
+          (p: any) => p.inlineData && p.inlineData.mimeType?.includes('audio')
+        );
+        if (audioPart) {
+          rawPcm = Buffer.from(audioPart.inlineData.data, 'base64');
+          break;
+        }
+      } catch (err: any) {
+        console.warn(`   ⚠️ Model ${model} error: ${err.message}`);
       }
-    } catch (e: any) {
-      console.warn(`      Error fetch ${model}: ${e.message}`);
     }
+    if (rawPcm) break;
+    console.log(`   🔁 Percobaan ulang ke-${attempt + 1} untuk kalimat ${sentence.sentenceIdx}...`);
+    await new Promise((r) => setTimeout(r, 2000));
   }
 
   if (!rawPcm) {
-    throw new Error(`Gagal sintesis audio Puck untuk Part ${chunk.part}`);
+    throw new Error(`Gagal sintesis audio Puck untuk kalimat ${sentence.sentenceIdx}`);
   }
 
-  const tempPcm = path.join(AUDIO_DIR, `.temp-part-${chunk.part}.pcm`);
-  const tempWav = path.join(AUDIO_DIR, `.temp-part-${chunk.part}.wav`);
+  const tempPcm = path.join(AUDIO_DIR, `.temp-puck-${sentence.sentenceIdx}.pcm`);
   fs.writeFileSync(tempPcm, rawPcm);
 
   try {
-    // 1. Initial conversion with Warm Podcast EQ + Lowpass 8500 (guarantees 0 glitches)
+    // Warm Podcast EQ + Zero-Crossing Micro-Fade (De-Clicker): Crisp highs, clean body, warm presence without clicks
     execFileSync(ffmpeg, [
       '-y',
       '-f', 's16le',
       '-ar', '24000',
       '-ac', '1',
       '-i', tempPcm,
-      '-af', 'volume=0.88,equalizer=f=180:width_type=o:width=1.5:g=2.0,equalizer=f=3200:width_type=o:width=1.2:g=1.2,highpass=f=65,lowpass=f=8500',
-      '-ar', '48000',
-      '-ac', '2',
-      tempWav,
-    ]);
-
-    // 2. Measure duration accurately
-    const rawDurStr = execFileSync(ffprobe, [
-      '-v', 'error',
-      '-show_entries', 'format=duration',
-      '-of', 'default=noprint_wrappers=1:nokey=1',
-      tempWav,
-    ]).toString().trim();
-    const rawDur = parseFloat(rawDurStr) || 45.0;
-    const fadeOutStart = Math.max(0, rawDur - 0.025);
-
-    // 3. Apply Zero-Crossing micro-fades (20ms in, 25ms out)
-    execFileSync(ffmpeg, [
-      '-y',
-      '-i', tempWav,
-      '-af', `afade=t=in:ss=0:d=0.020:curve=hsin,afade=t=out:st=${fadeOutStart.toFixed(3)}:d=0.025:curve=hsin`,
+      '-af',
+      'volume=0.92,equalizer=f=180:width_type=o:width=1.5:g=2.0,equalizer=f=3200:width_type=o:width=1.2:g=1.2,highpass=f=65,lowpass=f=9500,afade=t=in:ss=0:d=0.020:curve=hsin',
       '-ar', '48000',
       '-ac', '2',
       wavPath,
     ]);
 
-    const finalDurStr = execFileSync(ffprobe, [
+    const dur = execFileSync(ffprobe, [
       '-v', 'error',
       '-show_entries', 'format=duration',
       '-of', 'default=noprint_wrappers=1:nokey=1',
       wavPath,
     ]).toString().trim();
-    const finalDur = parseFloat(finalDurStr) || rawDur;
-    console.log(`   [Puck Expressive Part ${chunk.part}/10] ✅ Declicked & Siap (${finalDur.toFixed(2)}s)`);
-    return { wavPath, durationSec: finalDur };
+    const durSec = parseFloat(dur) || 8.0;
+    console.log(`   [Puck VO ${sentence.sentenceIdx}/20] ✅ Selesai (${durSec.toFixed(2)}s)`);
+    return { wavPath, durationSec: durSec };
   } finally {
     if (fs.existsSync(tempPcm)) fs.unlinkSync(tempPcm);
-    if (fs.existsSync(tempWav)) fs.unlinkSync(tempWav);
   }
 }
 
-// Track: Run Audio Pipeline & Mix with Smooth Jazz BGM
-export async function runAudioPipeline(): Promise<{
-  chunkTimings: Array<any>;
+// Track 2: Concurrent Voiceover Synthesis (20 Sentences) & Mixing with Smooth Jazz BGM
+export async function runAudioTrack(): Promise<{
+  sentenceTimings: Array<{
+    shot: number;
+    sentenceIdx: number;
+    id: string;
+    text: string;
+    topKeyword: string;
+    radarZone: string;
+    hudCard?: any;
+    imageFile: string;
+    wavPath: string;
+    durationSec: number;
+    start: number;
+    end: number;
+  }>;
   totalDuration: number;
   masterAudioPath: string;
 }> {
   console.log('\n========================================================================');
-  console.log('🎙️ [EXPRESSIVE AUDIO TRACK] Gemini 3.8 Puck & Smooth Jazz BGM');
-  console.log('========================================================================\n');
+  console.log('🎙️ [Track 2 - Audio] Mensintesis 20 Kalimat Puck (Juragan POV Intonasi)...');
+  console.log('========================================================================');
 
-  // Synthesize sequentially with 1.5s delay between requests
-  const partResults: Array<{ wavPath: string; durationSec: number }> = [];
-  for (let i = 0; i < NARRATIVE_CHUNKS.length; i++) {
-    const chunk = NARRATIVE_CHUNKS[i];
-    const res = await synthesizePart(chunk);
-    partResults.push(res);
-    if (i < NARRATIVE_CHUNKS.length - 1) {
-      await new Promise((resolve) => setTimeout(resolve, 1500));
-    }
+  // Synthesize sequentially with gentle pause to prevent rate-limits
+  const sentenceResults: Array<{ wavPath: string; durationSec: number }> = [];
+  for (const s of SENTENCES) {
+    const res = await synthesizeSentence(s);
+    sentenceResults.push(res);
+    await new Promise((r) => setTimeout(r, 400));
   }
 
-  const chunkTimings: Array<any> = [];
-  let currentCursor = 0.10; // 100ms opening breath
+  const sentenceTimings: Array<{
+    shot: number;
+    sentenceIdx: number;
+    id: string;
+    text: string;
+    topKeyword: string;
+    radarZone: string;
+    hudCard?: any;
+    imageFile: string;
+    wavPath: string;
+    durationSec: number;
+    start: number;
+    end: number;
+  }> = [];
 
-  for (let i = 0; i < NARRATIVE_CHUNKS.length; i++) {
-    const chunk = NARRATIVE_CHUNKS[i];
-    const res = partResults[i];
+  let currentCursor = 0.12;
+
+  for (let i = 0; i < SENTENCES.length; i++) {
+    const s = SENTENCES[i];
+    const res = sentenceResults[i];
     const start = Number(currentCursor.toFixed(2));
     const end = Number((currentCursor + res.durationSec).toFixed(2));
-    chunkTimings.push({
-      ...chunk,
+    sentenceTimings.push({
+      shot: s.shot,
+      sentenceIdx: s.sentenceIdx,
+      id: s.id,
+      text: s.text,
+      topKeyword: s.topKeyword,
+      radarZone: s.radarZone,
+      hudCard: s.hudCard,
+      imageFile: s.imageFile,
       wavPath: res.wavPath,
       durationSec: res.durationSec,
       start,
       end,
     });
-    currentCursor = end + 0.35; // 350ms natural breathing silence
+    // 350ms breathing pause between sentences
+    currentCursor = end + 0.35;
   }
 
+  const totalDuration = Number(currentCursor.toFixed(2));
+
+  // Generate silence spacers
   const introSilenceWav = path.join(AUDIO_DIR, 'intro-silence.wav');
-  execFileSync(ffmpeg, ['-y', '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-t', '0.10', introSilenceWav]);
+  execFileSync(ffmpeg, ['-y', '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-t', '0.12', introSilenceWav]);
 
   const silence350Wav = path.join(AUDIO_DIR, 'silence.wav');
   execFileSync(ffmpeg, ['-y', '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-t', '0.35', silence350Wav]);
 
   const concatList: string[] = [];
   concatList.push(`file '${introSilenceWav}'`);
-  chunkTimings.forEach((ct, idx) => {
-    concatList.push(`file '${ct.wavPath}'`);
-    if (idx < chunkTimings.length - 1) {
+  sentenceTimings.forEach((st, idx) => {
+    concatList.push(`file '${st.wavPath}'`);
+    if (idx < sentenceTimings.length - 1) {
       concatList.push(`file '${silence350Wav}'`);
     }
   });
 
-  const concatTxt = path.join(AUDIO_DIR, 'concat_chunks.txt');
+  const concatTxt = path.join(AUDIO_DIR, 'concat_sentences.txt');
   fs.writeFileSync(concatTxt, concatList.join('\n'));
 
   const cleanVoPath = path.join(AUDIO_DIR, 'clean-vo.mp3');
@@ -439,67 +573,55 @@ export async function runAudioPipeline(): Promise<{
     '-safe', '0',
     '-i', concatTxt,
     '-c:a', 'libmp3lame',
-    '-b:a', '192k',
+    '-q:a', '2',
     cleanVoPath,
   ]);
 
-  const totalDurationStr = execFileSync(ffprobe, [
-    '-v', 'error',
-    '-show_entries', 'format=duration',
-    '-of', 'default=noprint_wrappers=1:nokey=1',
-    cleanVoPath,
-  ]).toString().trim();
-  const totalDuration = parseFloat(totalDurationStr);
-  console.log(`\n✅ [Audio Pipeline] Expressive VO Puck Selesai: ${totalDuration.toFixed(2)} detik (~${(totalDuration / 60).toFixed(1)} menit)`);
-
-  // BGM Mixing with Smooth Investigative Jazz
-  const jazzBgm = path.join(PUBLIC_DIR, 'bgm-smooth-jazz.mp3');
+  // Mix with Smooth Jazz BGM (-22 dB ducked)
+  const bgmPath = path.join(PUBLIC_DIR, 'bgm-smooth-jazz.mp3');
   const masterAudioPath = path.join(PUBLIC_DIR, 'master-audio.mp3');
 
-  // Looped jazz bed, volume 0.10, fade in 2.0s, fade out 3.0s, boosted 6.5dB for YouTube broadcast standards
-  execFileSync(ffmpeg, [
-    '-y',
-    '-i', cleanVoPath,
-    '-stream_loop', '-1',
-    '-i', jazzBgm,
-    '-filter_complex', `[0:a]volume=1.0[vo];[1:a]volume=0.10,afade=t=in:ss=0:d=2.0,afade=t=out:st=${Math.max(0, totalDuration - 3.0).toFixed(1)}:d=3.0[bgm];[vo][bgm]amix=inputs=2:duration=first:dropout_transition=2,volume=6.5dB[out]`,
-    '-map', '[out]',
-    '-t', `${totalDuration.toFixed(2)}`,
-    '-c:a', 'libmp3lame',
-    '-b:a', '192k',
-    masterAudioPath,
-  ]);
+  if (fs.existsSync(bgmPath)) {
+    console.log('🎵 [Mixing] Menyatukan Voiceover Puck + Smooth Jazz BGM (-22 dB ducked)...');
+    execFileSync(ffmpeg, [
+      '-y',
+      '-i', cleanVoPath,
+      '-stream_loop', '-1',
+      '-i', bgmPath,
+      '-filter_complex',
+      `[1:a]volume=0.08,atrim=0:${totalDuration}[bgm];[0:a]volume=1.0[vo];[vo][bgm]amix=inputs=2:duration=first:dropout_transition=2,volume=1.15[out]`,
+      '-map', '[out]',
+      '-c:a', 'libmp3lame',
+      '-b:a', '192k',
+      masterAudioPath,
+    ]);
+  } else {
+    fs.copyFileSync(cleanVoPath, masterAudioPath);
+  }
 
-  console.log(`✅ [Audio Pipeline] Expressive Master Audio Selesai: ${masterAudioPath}`);
-
-  // Glitch Verification Scan
-  console.log('🔍 [Glitch Scan] Memeriksa sampel audio...');
+  // Glitch Scan
+  console.log('🔍 [Glitch Scan] Memeriksa sampel audio untuk 0 glitches...');
   const testWav = path.join(AUDIO_DIR, '.test-mono.wav');
   execFileSync(ffmpeg, ['-y', '-i', masterAudioPath, '-ar', '48000', '-ac', '1', testWav]);
-
-  const scanResult = execFileSync('python3', [
-    '-c',
-    `
-import wave, struct
-with wave.open('${testWav}', 'rb') as wf:
-    n = wf.getnframes()
-    samples = struct.unpack(f'<{n}h', wf.readframes(n))
-    glitches = 0
-    for i in range(1, len(samples)):
-        if abs(samples[i] - samples[i-1]) > 20000:
-            glitches += 1
-    print(glitches)
-`,
-  ]).toString().trim();
-
+  const audioBuffer = fs.readFileSync(testWav);
+  let glitchCount = 0;
+  for (let i = 44; i < audioBuffer.length - 2; i += 2) {
+    const s1 = audioBuffer.readInt16LE(i);
+    const s2 = audioBuffer.readInt16LE(i + 2);
+    if (Math.abs(s2 - s1) > 20000) {
+      glitchCount++;
+    }
+  }
   if (fs.existsSync(testWav)) fs.unlinkSync(testWav);
-  console.log(`   Glitch Scan Result: ${scanResult} glitches (Target: 0).`);
 
-  return { chunkTimings, totalDuration, masterAudioPath };
+  console.log(`✅ [Audio Result] Durasi: ${totalDuration}s (~${(totalDuration / 60).toFixed(1)} menit), Glitch: ${glitchCount}`);
+
+  return { sentenceTimings, totalDuration, masterAudioPath };
 }
 
-// CLI direct run
-runAudioPipeline().catch((err) => {
-  console.error('❌ Pipeline Error:', err);
-  process.exit(1);
-});
+if (import.meta.url === `file://${process.argv[1]}`) {
+  runAudioTrack().catch((err) => {
+    console.error('Audio pipeline failed:', err);
+    process.exit(1);
+  });
+}

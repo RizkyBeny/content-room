@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { NARRATIVE_CHUNKS } from './pipeline-retail-psychology';
+import { SENTENCES, NarrativeSentence } from './pipeline-retail-psychology';
 import { groupWordsIntoPhrases, CaptionWord } from '../lib/orchestrator/audio/noirAudioPipeline';
 import { renderHyperframes } from '../lib/hyperframes/renderEngine';
 
@@ -22,10 +22,28 @@ function resolveFfmpegBin(): { ffmpeg: string; ffprobe: string } {
 
 const { ffmpeg, ffprobe } = resolveFfmpegBin();
 
-async function main() {
+interface SentenceTiming extends NarrativeSentence {
+  durationSec: number;
+  startSec: number;
+  endSec: number;
+}
+
+interface ShotTiming {
+  shot: number;
+  imageFile: string;
+  startSec: number;
+  endSec: number;
+  durationSec: number;
+  sentences: SentenceTiming[];
+}
+
+export async function buildMasterComposition(): Promise<{
+  totalDuration: number;
+  htmlPath: string;
+}> {
   console.log('========================================================================');
   console.log('🎬 [MASTER RENDER] Membangun Video Edukasi Psikologi Ritel (16:9 Widescreen)');
-  console.log('   (10 Keyframes Flow MCP • Clean Gemini Puck • Smooth Jazz • Minimal HUD)');
+  console.log('   (10 Keyframes Flow MCP • Clean Gemini Puck • Smooth Jazz • Juragan HUD)');
   console.log('========================================================================\n');
 
   fs.mkdirSync(PUBLIC_DIR, { recursive: true });
@@ -33,26 +51,13 @@ async function main() {
   const assetsDir = path.join(HF_WORKSPACE, 'assets');
   fs.mkdirSync(assetsDir, { recursive: true });
 
-  // 1. Calculate Timings from actual WAV files
-  console.log('1. Mengukur durasi audio tiap part...');
-  const partTimings: Array<{
-    part: number;
-    act: number;
-    actTitle: string;
-    beats: string;
-    topKeyword: string;
-    radarZone: string;
-    hudCard?: any;
-    text: string;
-    imageFile: string;
-    durationSec: number;
-    startSec: number;
-    endSec: number;
-  }> = [];
+  // 1. Calculate Timings from actual WAV files (20 Sentences)
+  console.log('1. Mengukur durasi audio tiap kalimat (20 Sentences)...');
+  const sentenceTimings: SentenceTiming[] = [];
+  let currentCursor = 0.12;
 
-  let currentCursor = 0.10; // 100ms opening
-  for (const chunk of NARRATIVE_CHUNKS) {
-    const wavPath = path.join(AUDIO_DIR, `puck-part-${chunk.part}.wav`);
+  for (const s of SENTENCES) {
+    const wavPath = path.join(AUDIO_DIR, `puck-sentence-${s.sentenceIdx}.wav`);
     if (!fs.existsSync(wavPath)) {
       throw new Error(`File audio tidak ditemukan: ${wavPath}`);
     }
@@ -66,13 +71,30 @@ async function main() {
     const startSec = Number(currentCursor.toFixed(2));
     const endSec = Number((currentCursor + dur).toFixed(2));
 
-    partTimings.push({
-      ...chunk,
+    sentenceTimings.push({
+      ...s,
       durationSec: dur,
       startSec,
       endSec,
     });
     currentCursor = endSec + 0.35; // 350ms breathing silence
+  }
+
+  // Group into 10 Shots
+  const shotTimings: ShotTiming[] = [];
+  for (let shotNum = 1; shotNum <= 10; shotNum++) {
+    const sGroup = sentenceTimings.filter((st) => st.shot === shotNum);
+    if (sGroup.length === 0) continue;
+    const startSec = sGroup[0].startSec;
+    const endSec = sGroup[sGroup.length - 1].endSec;
+    shotTimings.push({
+      shot: shotNum,
+      imageFile: sGroup[0].imageFile,
+      startSec,
+      endSec,
+      durationSec: Number((endSec - startSec).toFixed(2)),
+      sentences: sGroup,
+    });
   }
 
   const masterAudioPath = path.join(PUBLIC_DIR, 'master-audio.mp3');
@@ -86,26 +108,26 @@ async function main() {
   console.log(`✅ Total durasi video: ${totalDuration.toFixed(2)}s (~${(totalDuration / 60).toFixed(1)} menit)\n`);
 
   // 2. Copy Keyframes from Flow MCP
-  console.log('2. Mempersiapkan aset visual Flow MCP...');
-  for (const pt of partTimings) {
-    const src = path.join(KEYFRAMES_DIR, pt.imageFile);
-    const dst = path.join(assetsDir, pt.imageFile);
+  console.log('2. Mempersiapkan aset visual Flow MCP (10 Keyframes)...');
+  for (const st of shotTimings) {
+    const src = path.join(KEYFRAMES_DIR, st.imageFile);
+    const dst = path.join(assetsDir, st.imageFile);
     if (!fs.existsSync(src)) {
-      throw new Error(`Keyframe ${pt.imageFile} belum siap di ${src}!`);
+      throw new Error(`Keyframe ${st.imageFile} belum siap di ${src}!`);
     }
     fs.copyFileSync(src, dst);
-    console.log(`   [Asset] ${pt.imageFile} (${(fs.statSync(src).size / 1024).toFixed(0)} KB)`);
+    console.log(`   [Asset] ${st.imageFile} (${(fs.statSync(src).size / 1024).toFixed(0)} KB)`);
   }
 
   // 3. Generate Word-Level Captions & Phrases
   console.log('\n3. Menghitung timing kata untuk karaoke caption...');
   const allWords: CaptionWord[] = [];
-  partTimings.forEach((pt) => {
-    const rawWords = pt.text.split(/\s+/).filter(Boolean);
+  sentenceTimings.forEach((st) => {
+    const rawWords = st.text.split(/\s+/).filter(Boolean);
     const weights = rawWords.map((w) => Math.max(2, w.length) + (/[.,;]/.test(w) ? 3 : 0));
     const totalW = weights.reduce((a, b) => a + b, 0);
-    const available = pt.durationSec;
-    let wordCursor = pt.startSec;
+    const available = st.durationSec;
+    let wordCursor = st.startSec;
     rawWords.forEach((w, widx) => {
       const wDur = (weights[widx] / totalW) * available;
       const wStart = wordCursor;
@@ -119,7 +141,7 @@ async function main() {
     });
   });
 
-  const phrases = groupWordsIntoPhrases(allWords, 6);
+  const phrases = groupWordsIntoPhrases(allWords, 7);
 
   // 4. Ken Burns Camera Motions for 16:9 Widescreen
   const cameraMotions = [
@@ -130,19 +152,25 @@ async function main() {
   ];
 
   // 5. Generate GSAP HyperFrames HTML
-  console.log('\n4. Mengompilasi HyperFrames HTML dengan GSAP Timeline...');
+  console.log('\n4. Mengompilasi HyperFrames HTML dengan GSAP Timeline & Juragan HUD...');
   const htmlContent = `<!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=1920, height=1080">
+  <title>Arsitektur Psikologi Ritel - The Gruen Effect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
+    html, body {
       width: 1920px;
       height: 1080px;
       overflow: hidden;
       background: #0A0D14;
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       color: #F8FAFC;
     }
     #root {
@@ -164,125 +192,159 @@ async function main() {
     .vignette {
       position: absolute;
       top: 0; left: 0; width: 100%; height: 100%;
-      background: radial-gradient(circle at center, rgba(0,0,0,0.05) 50%, rgba(10,13,20,0.60) 100%);
+      background: radial-gradient(circle at center, rgba(0,0,0,0.08) 50%, rgba(10,13,20,0.65) 100%);
       pointer-events: none;
       z-index: 5;
     }
 
-    /* Minimal HUD: Radar Zone Tag (Top Right) */
-    .radar-tag {
+    /* Top Left Channel Tag (Juragan POV Badge) */
+    .channel-tag {
       position: absolute;
-      top: 36px;
-      right: 48px;
+      top: 40px;
+      left: 54px;
       display: flex;
       align-items: center;
-      gap: 12px;
-      background: rgba(10, 13, 20, 0.78);
-      backdrop-filter: blur(14px);
-      border: 1px solid rgba(255, 184, 0, 0.45);
+      gap: 10px;
+      background: rgba(14, 18, 24, 0.88);
+      border: 1px solid rgba(255, 255, 255, 0.16);
       border-radius: 30px;
-      padding: 10px 24px;
-      z-index: 20;
+      padding: 8px 20px;
+      z-index: 25;
+      backdrop-filter: blur(12px);
       box-shadow: 0 8px 24px rgba(0,0,0,0.55);
     }
-    .radar-dot {
+    .channel-tag .dot {
       width: 10px;
       height: 10px;
       border-radius: 50%;
-      background: #FFB800;
-      box-shadow: 0 0 10px #FFB800;
-      animation: pulse 1.8s infinite;
+      background: #E5A93C;
+      box-shadow: 0 0 10px #E5A93C;
     }
-    @keyframes pulse {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.4; transform: scale(0.85); }
-    }
-    .radar-text {
+    .channel-tag .name {
+      font-family: 'Space Grotesk', sans-serif;
       font-size: 13px;
       font-weight: 800;
-      letter-spacing: 2px;
+      letter-spacing: 2.2px;
+      color: #F8FAFC;
       text-transform: uppercase;
-      color: #FFB800;
     }
 
-    /* Minimal HUD: Left Infographic Card */
-    .hud-card {
+    /* Top Right Keyword / Chapter Pill */
+    .keyword-pill {
       position: absolute;
-      top: 96px;
-      left: 48px;
-      width: 380px;
-      background: rgba(14, 18, 26, 0.86);
-      backdrop-filter: blur(16px);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      border-left: 4px solid #FFB800;
-      border-radius: 12px;
-      padding: 20px 24px;
-      z-index: 20;
-      box-shadow: 0 16px 36px rgba(0,0,0,0.65);
-      opacity: 0;
-      transform: translateX(-30px);
-    }
-    .hud-card-title {
-      font-size: 13px;
-      font-weight: 900;
-      letter-spacing: 1.5px;
-      color: #FFB800;
+      top: 40px;
+      right: 54px;
+      background: rgba(14, 18, 24, 0.90);
+      border: 1.5px solid #E5A93C;
+      color: #E5A93C;
+      padding: 8px 22px;
+      border-radius: 8px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 2px;
       text-transform: uppercase;
-      margin-bottom: 14px;
-      padding-bottom: 8px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.65), 0 0 14px rgba(229,169,60,0.20);
+      z-index: 25;
+      backdrop-filter: blur(12px);
     }
-    .hud-card-item {
+
+    /* Bottom Left Receipt / Simulation HUD Card (Matching Screenshot) */
+    .receipt-card {
+      position: absolute;
+      bottom: 95px;
+      left: 54px;
+      width: 440px;
+      background: rgba(14, 18, 24, 0.94);
+      border: 1.5px solid rgba(229, 169, 60, 0.65);
+      border-radius: 14px;
+      padding: 22px 24px;
+      backdrop-filter: blur(16px);
+      box-shadow: 0 16px 40px rgba(0,0,0,0.85), 0 0 20px rgba(229,169,60,0.15);
+      z-index: 25;
+      opacity: 0;
+      transform: translateY(20px) scale(0.96);
+      color: #F8FAFC;
+    }
+    .receipt-card .header-title {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      font-weight: 700;
+      color: #E5A93C;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 14px;
+      border-bottom: 1px dashed rgba(255,255,255,0.22);
+      padding-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+    }
+    .receipt-row {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 10px;
-      font-size: 13px;
+      margin-bottom: 9px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13.5px;
+      color: #CBD5E1;
     }
-    .hud-card-item:last-child {
+    .receipt-row.bold {
+      font-weight: 800;
+      color: #F8FAFC;
+      border-top: 1px solid rgba(255,255,255,0.15);
+      padding-top: 10px;
+      margin-top: 12px;
       margin-bottom: 0;
-      padding-top: 8px;
-      border-top: 1px dashed rgba(255, 255, 255, 0.15);
     }
-    .hud-item-label { color: #94A3B8; font-weight: 500; }
-    .hud-item-val { color: #F8FAFC; font-weight: 700; text-align: right; }
-    .hud-item-bold { color: #10B981 !important; font-weight: 800 !important; }
+    .receipt-row .val {
+      color: #2ECC71;
+      font-weight: 700;
+      text-align: right;
+    }
+    .receipt-row.bold .val {
+      color: #2ECC71;
+      font-weight: 800;
+      font-size: 14.5px;
+    }
 
-    /* Minimal Micro-Pill Subtitle (Bottom Center) */
+    /* Subtitles / Autocaption Karaoke - Opsi 2 Micro-Pill Translucent */
     .captions-wrapper {
       position: absolute;
-      bottom: 54px;
-      left: 0;
+      bottom: 42px;
       width: 100%;
-      display: flex;
-      justify-content: center;
+      padding: 0 120px;
       z-index: 30;
+      text-align: center;
       pointer-events: none;
     }
     .caption-box {
-      background: rgba(10, 13, 20, 0.65);
-      backdrop-filter: blur(14px);
-      border: 1px solid rgba(255, 255, 255, 0.15);
-      border-radius: 20px;
-      padding: 14px 34px;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+      display: inline-block;
       max-width: 1400px;
-      text-align: center;
+      background: rgba(0, 0, 0, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 12px;
+      padding: 12px 28px;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.50);
     }
     .caption-phrase {
+      opacity: 0;
       display: none;
-      font-size: 28px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 25px;
       font-weight: 700;
-      line-height: 1.4;
+      line-height: 1.35;
+      letter-spacing: 0.2px;
       color: #F8FAFC;
     }
     .word-span {
       display: inline-block;
       margin: 0 4px;
-      transition: color 0.15s ease, transform 0.15s ease;
+      color: rgba(248, 250, 252, 0.88);
     }
     .word-span.active {
-      color: #FFB800 !important;
+      color: #FFB800;
       font-weight: 800;
       transform: scale(1.06);
       text-shadow: 0 0 14px rgba(255, 184, 0, 0.55);
@@ -293,37 +355,42 @@ async function main() {
   <div id="root" data-composition-id="main" data-start="0" data-duration="${totalDuration.toFixed(3)}" data-width="1920" data-height="1080">
     <div class="vignette"></div>
 
-    <!-- Image Timeline Layers (Flow MCP Scenes) -->
-    ${partTimings
+    <!-- Top Left Juragan POV Badge -->
+    <div class="channel-tag">
+      <div class="dot"></div>
+      <div class="name">JURAGAN POV</div>
+    </div>
+
+    <!-- Top Right Topic / Pill -->
+    <div id="keywordTag" class="keyword-pill">THE GRUEN EFFECT</div>
+
+    <!-- 10 Background Layers from Flow MCP -->
+    ${shotTimings
       .map(
-        (pt) =>
-          `<img id="bg-scene-${pt.part}" class="bg-layer" src="assets/${pt.imageFile}">`
+        (st) =>
+          `<img id="bg-shot-${st.shot}" class="bg-layer" src="assets/${st.imageFile}">`
       )
       .join('\n    ')}
 
-    <!-- Minimal HUD Radar Tag -->
-    <div id="radarTag" class="radar-tag">
-      <div class="radar-dot"></div>
-      <div id="radarText" class="radar-text">${partTimings[0].radarZone}</div>
-    </div>
-
-    <!-- Dynamic Infographic HUD Cards -->
-    ${partTimings
+    <!-- Dynamic HUD Receipt Cards -->
+    ${shotTimings
+      .filter((st) => st.sentences[0]?.hudCard)
       .map(
-        (pt) => `
-      <div id="hud-card-${pt.part}" class="hud-card">
-        <div class="hud-card-title">${pt.hudCard?.title || pt.topKeyword}</div>
-        ${
-          pt.hudCard?.items
-            ?.map(
-              (it: any) => `
-          <div class="hud-card-item">
-            <span class="hud-item-label">${it.label}</span>
-            <span class="hud-item-val ${it.isBold ? 'hud-item-bold' : ''}">${it.value}</span>
+        (st) => `
+      <div id="receipt-card-${st.shot}" class="receipt-card">
+        <div class="header-title">
+          <span>${st.sentences[0].hudCard.title}</span>
+          <span>POV RITEL</span>
+        </div>
+        ${st.sentences[0].hudCard.items
+          .map(
+            (it: any) => `
+          <div class="receipt-row ${it.isBold ? 'bold' : ''}">
+            <span>${it.label}</span>
+            <span class="val">${it.value}</span>
           </div>`
-            )
-            .join('') || ''
-        }
+          )
+          .join('')}
       </div>`
       )
       .join('\n    ')}
@@ -354,30 +421,30 @@ async function main() {
     window.__timelines = window.__timelines || {};
     window.__timelines["main"] = masterTl;
 
-    // 1. Scene Transitions & Ken Burns Animations
-    ${partTimings
-      .map((pt, idx) => {
+    // 1. Scene Transitions & Ken Burns Animations (10 Shots)
+    ${shotTimings
+      .map((st, idx) => {
         const motion = cameraMotions[idx % cameraMotions.length];
-        const dur = pt.durationSec;
-        const start = pt.startSec;
-        const end = pt.endSec;
+        const dur = st.durationSec;
+        const start = st.startSec;
+        const end = st.endSec;
 
         return `
-    // Scene ${pt.part}
-    masterTl.set("#bg-scene-${pt.part}", {
+    // Shot ${st.shot} (${st.imageFile})
+    masterTl.set("#bg-shot-${st.shot}", {
       opacity: 0,
       scale: ${motion.from.scale},
       x: ${motion.from.x},
       y: ${motion.from.y}
     }, 0);
 
-    masterTl.to("#bg-scene-${pt.part}", {
+    masterTl.to("#bg-shot-${st.shot}", {
       opacity: 1,
       duration: 0.6,
       ease: "power2.out"
     }, ${start});
 
-    masterTl.to("#bg-scene-${pt.part}", {
+    masterTl.to("#bg-shot-${st.shot}", {
       scale: ${motion.to.scale},
       x: ${motion.to.x},
       y: ${motion.to.y},
@@ -386,30 +453,39 @@ async function main() {
     }, ${start});
 
     ${
-      idx < partTimings.length - 1
-        ? `masterTl.to("#bg-scene-${pt.part}", { opacity: 0, duration: 0.6, ease: "power2.in" }, ${end});`
+      idx < shotTimings.length - 1
+        ? `masterTl.to("#bg-shot-${st.shot}", { opacity: 0, duration: 0.6, ease: "power2.in" }, ${end});`
         : ''
     }
 
-    // Radar Tag update
+    // Top Keyword update for Shot ${st.shot}
     masterTl.call(() => {
-      document.getElementById("radarText").innerText = "${pt.radarZone}";
+      const el = document.getElementById("keywordTag");
+      if (el) el.innerText = "${st.sentences[0].topKeyword}";
     }, null, ${start});
 
-    // HUD Card Animation
-    masterTl.to("#hud-card-${pt.part}", {
+    ${
+      st.sentences[0]?.hudCard
+        ? `
+    // Receipt Card Animation for Shot ${st.shot}
+    masterTl.to("#receipt-card-${st.shot}", {
       opacity: 1,
-      x: 0,
+      y: 0,
+      scale: 1,
       duration: 0.45,
       ease: "back.out(1.4)"
-    }, ${start + 0.3});
+    }, ${start + 0.35});
 
-    masterTl.to("#hud-card-${pt.part}", {
+    masterTl.to("#receipt-card-${st.shot}", {
       opacity: 0,
-      x: -25,
+      y: 20,
+      scale: 0.96,
       duration: 0.35,
       ease: "power2.in"
-    }, ${Math.max(start + 1.0, end - 0.4)});
+    }, ${Math.max(start + 1.0, end - 0.45)});
+    `
+        : ''
+    }
     `;
       })
       .join('\n')}
@@ -448,43 +524,49 @@ async function main() {
 </body>
 </html>`;
 
-  fs.writeFileSync(path.join(HF_WORKSPACE, 'index.html'), htmlContent, 'utf-8');
-  console.log(`✅ File index.html HyperFrames tersimpan di ${HF_WORKSPACE}`);
+  const htmlPath = path.join(HF_WORKSPACE, 'index.html');
+  fs.writeFileSync(htmlPath, htmlContent);
+  console.log(`✅ File index.html HyperFrames tersimpan di ${htmlPath}`);
 
-  // 6. Render Video via HyperFrames Engine
+  return { totalDuration, htmlPath };
+}
+
+async function renderFinalVideo(): Promise<void> {
+  const { totalDuration, htmlPath } = await buildMasterComposition();
+
   console.log('\n5. Me-render Video via HyperFrames Engine (1920x1080 @ 30fps)...');
-  const tempVisualPath = path.join(PUBLIC_DIR, 'temp-visual.mp4');
-  const finalVideoPath = path.join(PUBLIC_DIR, 'arsitektur-psikologi-ritel-10min-final.mp4');
+  const tempVisual = path.join(PUBLIC_DIR, 'temp-visual.mp4');
+  const finalVideo = path.join(PUBLIC_DIR, 'arsitektur-psikologi-ritel-10min-final.mp4');
+  const masterAudio = path.join(PUBLIC_DIR, 'master-audio.mp3');
 
-  const startRender = Date.now();
   await renderHyperframes({
     projectDir: HF_WORKSPACE,
-    outputPath: tempVisualPath,
+    outputPath: tempVisual,
     fps: 30,
-    onProgress: (p) => process.stdout.write(p),
   });
 
-  const renderDurSec = ((Date.now() - startRender) / 1000).toFixed(1);
-  console.log(`\n\n✅ Visual render selesai dalam ${renderDurSec} detik!`);
-
-  // 7. Multiplex with Master Audio
-  console.log('\n6. Multiplexing Video dengan Master Audio (FFmpeg)...');
+  console.log('\n6. Menggabungkan Audio Master & Visual High-Res (Fast Remux)...');
   execFileSync(ffmpeg, [
     '-y',
-    '-i', tempVisualPath,
-    '-i', masterAudioPath,
+    '-i', tempVisual,
+    '-i', masterAudio,
     '-c:v', 'copy',
     '-c:a', 'aac',
     '-b:a', '192k',
     '-shortest',
-    finalVideoPath,
+    finalVideo,
   ]);
 
-  console.log(`\n🎉 MASTER VIDEO SELESAI DIPRODUKSI!`);
-  console.log(`   Lokasi File: ${finalVideoPath}`);
+  if (fs.existsSync(tempVisual)) fs.unlinkSync(tempVisual);
+
+  console.log(`\n🎉 [SUKSES BESAR] Video Edukasi Arsitektur Ritel Selesai:`);
+  console.log(`   File: ${finalVideo}`);
+  console.log(`   Durasi: ${totalDuration.toFixed(2)} detik (~${(totalDuration / 60).toFixed(1)} menit)`);
 }
 
-main().catch((err) => {
-  console.error('Fatal Master Render Error:', err);
-  process.exit(1);
-});
+if (import.meta.url === `file://${process.argv[1]}`) {
+  renderFinalVideo().catch((err) => {
+    console.error('Master render failed:', err);
+    process.exit(1);
+  });
+}

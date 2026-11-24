@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Review Portal: Arsitektur Psikologi Ritel (Juragan POV Master)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #090C12;
+      --card-bg: rgba(14, 18, 24, 0.85);
+      --border: rgba(255, 255, 255, 0.08);
+      --amber: #E5A93C;
+      --amber-glow: rgba(229, 169, 60, 0.25);
+      --emerald: #2ECC71;
+      --text-main: #F8FAFC;
+      --text-sub: #94A3B8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      padding: 40px 24px 80px;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    header {
+      margin-bottom: 40px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 16px;
+      background: rgba(229, 169, 60, 0.12);
+      border: 1px solid var(--amber);
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--amber);
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 12px;
+    }
+    .badge .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--amber);
+      box-shadow: 0 0 8px var(--amber);
+    }
+    h1 {
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      color: #FFF;
+    }
+    p.lead {
+      color: var(--text-sub);
+      font-size: 15px;
+      margin-top: 6px;
+    }
+    .metrics-bar {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+    .metric-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 20px;
+    }
+    .metric-label {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--text-sub);
+    }
+    .metric-val {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--amber);
+      margin-top: 4px;
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .video-wrapper {
+      background: #000;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 20px 50px rgba(0,0,0,0.8);
+      margin-bottom: 48px;
+    }
+    video {
+      width: 100%;
+      display: block;
+      aspect-ratio: 16/9;
+    }
+    .section-title {
+      font-size: 20px;
+      font-weight: 800;
+      color: #FFF;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .section-title::before {
+      content: '';
+      width: 4px;
+      height: 20px;
+      background: var(--amber);
+      border-radius: 2px;
+    }
+    .shots-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      margin-bottom: 48px;
+    }
+    .shot-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .shot-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(229, 169, 60, 0.4);
+    }
+    .shot-thumb {
+      width: 100%;
+      aspect-ratio: 16/9;
+      object-fit: cover;
+      display: block;
+      border-bottom: 1px solid var(--border);
+    }
+    .shot-content {
+      padding: 20px;
+    }
+    .shot-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .shot-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--amber);
+    }
+    .shot-tag {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: var(--emerald);
+      background: rgba(46, 204, 113, 0.12);
+      padding: 3px 10px;
+      border-radius: 12px;
+    }
+    .shot-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: #FFF;
+      margin-bottom: 8px;
+    }
+    .shot-desc {
+      font-size: 13px;
+      color: var(--text-sub);
+      line-height: 1.5;
+    }
+    .meta-box {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 32px;
+    }
+    .copy-btn {
+      background: var(--amber);
+      color: #000;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      margin-bottom: 12px;
+      transition: opacity 0.2s ease;
+    }
+    .copy-btn:hover { opacity: 0.9; }
+    pre {
+      background: rgba(0,0,0,0.4);
+      padding: 16px;
+      border-radius: 8px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      color: #CBD5E1;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <div class="badge"><div class="dot"></div> Juragan POV Master Release</div>
+        <h1>Arsitektur Psikologi Ritel</h1>
+        <p class="lead">Bedah Ilmiah The Gruen Effect, Anchor Products, Listing Fee, & Trik Meja Kasir</p>
+      </div>
+      <div style="text-align: right;">
+        <span style="font-size: 13px; color: var(--text-sub);">Format: 16:9 Widescreen • 30fps</span><br>
+        <span style="font-size: 13px; color: var(--emerald); font-weight: 700;">Broadcast Standard: 0 Glitches</span>
+      </div>
+    </header>
+
+    <div class="metrics-bar">
+      <div class="metric-card">
+        <div class="metric-label">Keyframe Rhythm</div>
+        <div class="metric-val">20 Rigid Shots</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Shorts Duration</div>
+        <div class="metric-val" style="color: var(--emerald);">52.9s (Viral Hook)</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Autocaption Style</div>
+        <div class="metric-val">Warung Madura Micro-Pill</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Audio & SFX</div>
+        <div class="metric-val" style="color: var(--emerald);">0 Glitch Verified</div>
+      </div>
+    </div>
+
+    <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 24px; margin-bottom: 48px;">
+      <div>
+        <div class="section-title">Master Video 16:9 Widescreen (1920×1080 • 4.7m)</div>
+        <div class="video-wrapper" style="margin-bottom: 0;">
+          <video controls poster="verify-16-9-shot1.jpg">
+            <source src="arsitektur-psikologi-ritel-10min-final.mp4?v=v2-warung-madura-captions" type="video/mp4">
+            Browser Anda tidak mendukung tag video HTML5.
+          </video>
+        </div>
+      </div>
+      <div>
+        <div class="section-title">Shorts 9:16 Viral (1080×1920 • 52.9s)</div>
+        <div class="video-wrapper" style="margin-bottom: 0;">
+          <video controls poster="verify-shorts-shot2-struk.jpg" style="aspect-ratio: 9/16; max-height: 480px; margin: 0 auto;">
+            <source src="arsitektur-psikologi-ritel-shorts-9-16.mp4?v=v2-warung-madura-captions" type="video/mp4">
+            Browser Anda tidak mendukung tag video HTML5.
+          </video>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-title">10 Flow MCP Visual Keyframes & Anatomi Ritel</div>
+    <div class="shots-grid">
+      <div class="shot-card">
+        <img class="shot-thumb" src="keyframes/scene-01-coldopen-receipt.jpg" alt="Scene 1">
+        <div class="shot-content">
+          <div class="shot-header">
+            <span class="shot-num">SHOT 01</span>
+            <span class="shot-tag">HOOK RELATABILITAS</span>
+          </div>
+          <div class="shot-title">Struk Khilaf: Niat 4K Jadi 70K</div>
+          <p class="shot-desc">Pintu masuk & kasir minimarket. Dimas kaget melihat struk belanjaannya membengkak padahal niat awal cuma beli sebotol air mineral dingin.</p>
+        </div>
+      </div>
+
+      <div class="shot-card">
+        <img class="shot-thumb" src="keyframes/scene-02-insider-supervisor-blueprint.jpg" alt="Scene 2">
+        <div class="shot-content">
+          <div class="shot-header">
+            <span class="shot-num">SHOT 02</span>
+            <span class="shot-tag">THE GRUEN EFFECT</span>
+          </div>
+          <div class="shot-title">Blueprint Rahasia Orang Dalam</div>
+          <p class="shot-desc">Supervisor ritel membedah denah arsitektur manipulasi toko rancangan Victor Gruen (1956) yang sengaja mendistraksi pikiran bawah sadar pengunjung.</p>
+        </div>
+      </div>
+
+      <div class="shot-card">
+        <img class="shot-thumb" src="keyframes/scene-03-decompression-zone.jpg" alt="Scene 3">
+        <div class="shot-content">
+          <div class="shot-header">
+            <span class="shot-num">SHOT 03</span>
+            <span class="shot-tag">DECOMPRESSION ZONE</span>
+          </div>
+          <div class="shot-title">Zona Dekompresi 1,5 Meter Pertama</div>
+          <p class="shot-desc">Area lapang steril di balik pintu masuk otomatis yang memberi waktu adaptasi bagi pupil mata dan suhu kulit agar ritme langkah kaki melambat.</p>
+        </div>
+      </div>
+
+      <div class="shot-card">
+        <img class="shot-thumb" src="keyframes/scene-04-anchor-products-refrigerator.jpg" alt="Scene 4">
+        <div class="shot-content">
+          <div class="shot-header">
+            <span class="shot-num">SHOT 04</span>
+            <span class="shot-tag">ANCHOR PRODUCTS</span>
+          </div>
+          <div class="shot-title">Kulkas Air & Susu di Sudut Belakang</div>
+          <p class="shot-desc">Logika produk jangkar yang sengaja ditaruh di titik terjauh toko untuk memaksa pengunjung menyusuri seluruh lorong labirin promo diskon.</p>
+        </div>
+      </div>
+
+      <div class="shot-card">
+        <img class="shot-thumb" src="keyframes/scene-05-eye-level-shelf-war.jpg" alt="Scene 5">
+        <div class="shot-content">
+          <div class="shot-header">
+            <span class="shot-num">SHOT 05</span>
+            <span class="shot-tag">LISTING FEE WAR</span>
+          </div>
+          <div class="shot-title">Tanah Emas Rak 120–150 cm</div>
+          <p class="shot-desc">Hukum besi "Eye-Level is Buy-Level". Brand-brand korporat membayar biaya listing fee puluhan juta per SKU demi merebut garis pandang orang dewasa.</p>
+        </div>
+      </div>
+
+      <div class="shot-card">
+        <img class="shot-thumb" src="keyframes/scene-06-kids-shelf-low-angle.jpg" alt="Scene 6">
+        <div class="shot-content">
+          <div class="shot-header">
+            <span class="shot-num">SHOT 06</span>
+            <span class="shot-tag">KIDS TARGETING</span>
+          </div>
+          <div class="shot-title">Trik Rak Bawah 60–80 cm</div>
+          <p class="shot-desc">Sereal kartun dan biskuit warna-warni yang sejajar pandangan mata anak, sementara produk hemat murah sengaja disembunyikan di rak paling dasar.</p>
+        </div>
+      </div>
+
+      <div class="shot-card">
+        <img class="shot-thumb" src="keyframes/scene-07-fluorescent-lighting-hallway.jpg" alt="Scene 7">
+        <div class="shot-content">
+          <div class="shot-header">
+            <span class="shot-num">SHOT 07</span>
+            <span class="shot-tag">SENSORIK & AMBIENCE</span>
+          </div>
+          <div class="shot-title">Manipulasi Cahaya Dingin vs Hangat</div>
+          <p class="shot-desc">Lampu halogen hangat di area bakery/roti segar vs lampu putih terang di lorong utama yang dipadukan aroma kopi pemancing nafsu belanja.</p>
+        </div>
+      </div>
+
+      <div class="shot-card">
+        <img class="shot-thumb" src="keyframes/scene-08-cashier-queue-trap.jpg" alt="Scene 8">
+        <div class="shot-content">
+          <div class="shot-header">
+            <span class="shot-num">SHOT 08</span>
+            <span class="shot-tag">DECISION FATIGUE</span>
+          </div>
+          <div class="shot-title">Jebakan Titik Lemah Meja Kasir</div>
+          <p class="shot-desc">Saat energi mental pembeli terkuras habis, rak kasir menyodorkan cokelat, permen, baterai, dan penawaran "tebus murah" penambah nilai keranjang.</p>
+        </div>
+      </div>
+
+      <div class="shot-card">
+        <img class="shot-thumb" src="keyframes/scene-09-three-golden-rules.jpg" alt="Scene 9">
+        <div class="shot-content">
+          <div class="shot-header">
+            <span class="shot-num">SHOT 09</span>
+            <span class="shot-tag">STRATEGI BELANJA</span>
+          </div>
+          <div class="shot-title">3 Aturan Emas Melawan Gruen Effect</div>
+          <p class="shot-desc">Panduan praktis: Catatan belanja tegas, batasi saldo e-wallet, dan jalan lurus ke tujuan tanpa tergoda lorong diskon.</p>
+        </div>
+      </div>
+
+      <div class="shot-card">
+        <img class="shot-thumb" src="keyframes/scene-10-confident-exit-outro.jpg" alt="Scene 10">
+        <div class="shot-content">
+          <div class="shot-header">
+            <span class="shot-num">SHOT 10</span>
+            <span class="shot-tag">OUTRO INTERAKTIF</span>
+          </div>
+          <div class="shot-title">Keluar Bijak & Diskusi Komentar</div>
+          <p class="shot-desc">Menghargai sains ritel modern dengan menjadi konsumen yang berdaya. Ajakan interaktif berbagi pengalaman khilaf di kolom komentar.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-title">YouTube Metadata & Chapter Timestamps</div>
+    <div class="meta-box">
+      <button class="copy-btn" onclick="navigator.clipboard.writeText(document.getElementById('meta-text').innerText); alert('Metadata tersalin!');">1-Click Copy Metadata</button>
+      <pre id="meta-text">JUDUL YOUTUBE:
+Rahasia Arsitektur Minimarket: Kenapa Niat Beli Air 4K Jadi Khilaf 70K? (The Gruen Effect)
+
+DESKRIPSI:
+Pernah nggak kamu masuk ke minimarket berniat cuma beli sebotol air mineral dingin Rp4.000, tapi pas keluar kasir struk belanjaanmu tembus Rp70.000?
+
+Jangan langsung menyalahkan dirimu boros. Ini bukan murni kelalaian, melainkan hasil riset psikologi tata ruang puluhan tahun bernama The Gruen Effect! Di video ini, kita membedah seluruh arsitektur psikologi ritel modern bersama Orang Dalam: dari Decompression Zone, kenapa air & susu selalu ditaruh di kulkas paling belakang (Anchor Products), perang sewa rak Eye-Level is Buy-Level (Listing Fee), trik rak bawah anak-anak, manipulasi lampu & aroma, sampai jebakan Decision Fatigue di antrean kasir.
+
+CHAPTER TIMESTAMPS:
+00:00 - Skenario Struk 70K vs Niat Air 4K
+00:45 - Apa Itu The Gruen Effect? (Victor Gruen 1956)
+01:30 - Decompression Zone: 1,5 Meter Pertama Pintu Masuk
+02:20 - Kenapa Kulkas Air & Susu Selalu di Belakang? (Anchor Products)
+03:15 - Eye-Level is Buy-Level & Perang Sewa Rak (Listing Fee)
+04:10 - Trik Rak Bawah 60 cm untuk Pandangan Anak-Anak
+05:00 - Manipulasi Sensorik: Suhu Dingin, Lampu Hangat, & Aroma Kopi
+05:55 - Antrean Kasir & Jebakan Terakhir (Decision Fatigue)
+06:50 - 3 Aturan Emas Belanja Bijak Melawan Gruen Effect
+07:45 - Kesimpulan & Barang Khilaf Favoritmu?</pre>
+    </div>
+  </div>
+</body>
+</html>

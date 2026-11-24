@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "historyId": "d512c720-c163-4ceb-b403-d7b0f9a9b19d",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/shot-1.jpg": {
+      "hash": "df65d5ddddc36aacdeeaffb3d4cd304c90609da528c35fd59f051dfb1f92e87b",
+      "content": "/Users/beny/.cache/hyperframes/history/d512c720-c163-4ceb-b403-d7b0f9a9b19d/blobs/df/df65d5ddddc36aacdeeaffb3d4cd304c90609da528c35fd59f051dfb1f92e87b"
+    },
+    "assets/shot-2.jpg": {
+      "hash": "c46257f5f381ad9fa44cc22bcb0bb93ac8a5c728ea35df030a982cfe2c2fd1c0",
+      "content": "/Users/beny/.cache/hyperframes/history/d512c720-c163-4ceb-b403-d7b0f9a9b19d/blobs/c4/c46257f5f381ad9fa44cc22bcb0bb93ac8a5c728ea35df030a982cfe2c2fd1c0"
+    },
+    "index.html": {
+      "hash": "bd9df83be2b57aac97a12660770108b77c89587c3ee4effd6c6fcb71c530aa81",
+      "content": "/Users/beny/.cache/hyperframes/history/d512c720-c163-4ceb-b403-d7b0f9a9b19d/blobs/bd/bd9df83be2b57aac97a12660770108b77c89587c3ee4effd6c6fcb71c530aa81"
+    },
+    "assets/shot-3.jpg": {
+      "hash": "dea547f535cda409ed59388fe1750abf8a82c8165efcd7e6c3d170a206b0b2aa",
+      "content": "/Users/beny/.cache/hyperframes/history/d512c720-c163-4ceb-b403-d7b0f9a9b19d/blobs/de/dea547f535cda409ed59388fe1750abf8a82c8165efcd7e6c3d170a206b0b2aa"
+    },
+    "assets/shot-4.jpg": {
+      "hash": "652f20423a170e05aefc6736107303e9189fc3d1e4aa9363d3f7f5efd578654e",
+      "content": "/Users/beny/.cache/hyperframes/history/d512c720-c163-4ceb-b403-d7b0f9a9b19d/blobs/65/652f20423a170e05aefc6736107303e9189fc3d1e4aa9363d3f7f5efd578654e"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "5b2e8e56-2746-40c6-b975-1f2a586e7d50-3"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "5b2e8e56-2746-40c6-b975-1f2a586e7d50-0",
+        "image": "/tmp/hf-snapshots-shorts/frame-00-at-2s.png",
+        "time": 2,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795536333971,
+        "contentHash": "933f51ba876df8ea846345548342553401f942cec7ace56e727fa3894eba2e58",
+        "revision": null,
+        "inputFingerprint": "2e7d507bacc65596b93764e7a5faaa52260f91d2972c1ed0664e3dd9efb4a0ef",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "5b2e8e56-2746-40c6-b975-1f2a586e7d50-1",
+        "image": "/tmp/hf-snapshots-shorts/frame-01-at-15s.png",
+        "time": 15,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795536333971,
+        "contentHash": "d1256801c6ec1c05c427fac4f4245ae748a8429b35ea2620ad3a99b9d790fda8",
+        "revision": null,
+        "inputFingerprint": "2e7d507bacc65596b93764e7a5faaa52260f91d2972c1ed0664e3dd9efb4a0ef",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "5b2e8e56-2746-40c6-b975-1f2a586e7d50-2",
+        "image": "/tmp/hf-snapshots-shorts/frame-02-at-30s.png",
+        "time": 30,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795536333971,
+        "contentHash": "91d67bceca428a532556e38d25524b327e903ca59d7f596165c5f795f0da8799",
+        "revision": null,
+        "inputFingerprint": "2e7d507bacc65596b93764e7a5faaa52260f91d2972c1ed0664e3dd9efb4a0ef",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "5b2e8e56-2746-40c6-b975-1f2a586e7d50-3",
+        "image": "/tmp/hf-snapshots-shorts/frame-03-at-52.673s.png",
+        "time": 52.673,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795536333971,
+        "contentHash": "9b679ae45b3d026ac4a29db5a70916fd5389c0821b7b212d8921ef0c7c3a274e",
+        "revision": null,
+        "inputFingerprint": "2e7d507bacc65596b93764e7a5faaa52260f91d2972c1ed0664e3dd9efb4a0ef",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "renders": {
+    "latest": {
+      "id": "db338ed6-9d02-4209-8d44-e152483f5756",
+      "completedAt": 1795537717979,
+      "output": "/Users/beny/Documents/Project-self/Content-automation/public/renders/arsitektur-psikologi-ritel-10min/temp-visual-shorts-viral.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

@@ -1,63 +1,289 @@
 {
   "version": 1,
-  "historyId": "6ca7e4be-4962-48fe-9777-f566082a0e15",
-  "currentRevision": null,
+  "historyId": "670c9977-3124-495e-80fd-81df2daf21bc",
+  "currentRevision": "cff43b64-b58d-439d-9114-cc7cbdbf9260",
   "pendingChanges": false,
   "files": {
+    "assets/rigid-01-niat-beli-air-center.jpg": {
+      "hash": "df65d5ddddc36aacdeeaffb3d4cd304c90609da528c35fd59f051dfb1f92e87b",
+      "content": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/df/df65d5ddddc36aacdeeaffb3d4cd304c90609da528c35fd59f051dfb1f92e87b"
+    },
+    "assets/rigid-02-struk-kasir-boncos-center.jpg": {
+      "hash": "c46257f5f381ad9fa44cc22bcb0bb93ac8a5c728ea35df030a982cfe2c2fd1c0",
+      "content": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/c4/c46257f5f381ad9fa44cc22bcb0bb93ac8a5c728ea35df030a982cfe2c2fd1c0"
+    },
+    "assets/rigid-03-gruen-effect-mind-center.jpg": {
+      "hash": "eb11bbb5311f7034e73b67749dfd1522fc7295ee599390e284083f06c4f996e0",
+      "content": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/eb/eb11bbb5311f7034e73b67749dfd1522fc7295ee599390e284083f06c4f996e0"
+    },
+    "assets/rigid-05-decompression-zone-foyer-center.jpg": {
+      "hash": "06796ee22333e1c12f8456ef37eb4c5f99240f731382ffb0f76bfd9660d28d1f",
+      "content": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/06/06796ee22333e1c12f8456ef37eb4c5f99240f731382ffb0f76bfd9660d28d1f"
+    },
+    "assets/rigid-06-pupil-ac-adaptation-center.jpg": {
+      "hash": "6016ac9d895bf65e0a913349e0424ff0e45ba6e18c11f894ce5616641410c3a5",
+      "content": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/60/6016ac9d895bf65e0a913349e0424ff0e45ba6e18c11f894ce5616641410c3a5"
+    },
+    "assets/rigid-09-eye-level-gondola-center.jpg": {
+      "hash": "e8302df91777bb2fb1e8568c03153f22d73f3ff737e8b37c81c774c1d9bd414b",
+      "content": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/e8/e8302df91777bb2fb1e8568c03153f22d73f3ff737e8b37c81c774c1d9bd414b"
+    },
+    "assets/rigid-10-listing-fee-brand-war-center.jpg": {
+      "hash": "b59a5ce7571b66b69ebd33a440a2a483df23d8b51dc574588819c3971878daaa",
+      "content": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/b5/b59a5ce7571b66b69ebd33a440a2a483df23d8b51dc574588819c3971878daaa"
+    },
+    "assets/rigid-13-warm-bakery-lighting-center.jpg": {
+      "hash": "3037b0f1c1a40541c579610688af1c1738ae4730476b3c261f290b2863500d09",
+      "content": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/30/3037b0f1c1a40541c579610688af1c1738ae4730476b3c261f290b2863500d09"
+    },
+    "assets/rigid-14-coffee-scent-hunger-center.jpg": {
+      "hash": "5fa200a17af94df0feca5a988121baa3e242e38148551ec3470bd45f16383c9c",
+      "content": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/5f/5fa200a17af94df0feca5a988121baa3e242e38148551ec3470bd45f16383c9c"
+    },
+    "assets/rigid-16-tebus-murah-cashier-center.jpg": {
+      "hash": "eadc35d3baff7f32210c5eb9faf7923b04c09d7a0045619866ca9079e2cab0a2",
+      "content": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/ea/eadc35d3baff7f32210c5eb9faf7923b04c09d7a0045619866ca9079e2cab0a2"
+    },
+    "assets/rigid-17-retail-science-brilliant-center.jpg": {
+      "hash": "eafc09979a078feb42aebb1b2298f2886367cde164b7391a53672aadbe5cbdd7",
+      "content": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/ea/eafc09979a078feb42aebb1b2298f2886367cde164b7391a53672aadbe5cbdd7"
+    },
+    "assets/rigid-18-rule-checklist-phone-center.jpg": {
+      "hash": "ef522a9c7950b571b40496db948e0e8becf41b901db777a0343933ce03e81a37",
+      "content": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/ef/ef522a9c7950b571b40496db948e0e8becf41b901db777a0343933ce03e81a37"
+    },
+    "assets/rigid-19-rule-wallet-budget-center.jpg": {
+      "hash": "f17675f64bd458505cef006c8490fc3be76a7a73682f051ecdb38cefbfc5b71d",
+      "content": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/f1/f17675f64bd458505cef006c8490fc3be76a7a73682f051ecdb38cefbfc5b71d"
+    },
     "assets/scene-02-insider-supervisor-blueprint.jpg": {
       "hash": "ddcf43a6b2194ac1f7ae15d18089410c8285f414a7db1e128a451f718f37ab48",
-      "content": "/Users/beny/.cache/hyperframes/history/6ca7e4be-4962-48fe-9777-f566082a0e15/blobs/dd/ddcf43a6b2194ac1f7ae15d18089410c8285f414a7db1e128a451f718f37ab48"
+      "content": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/dd/ddcf43a6b2194ac1f7ae15d18089410c8285f414a7db1e128a451f718f37ab48"
     },
     "assets/scene-03-decompression-zone.jpg": {
       "hash": "3bbc103099672dc094ec53103c3a0f981c4374b7cb209c9e22df62ef838bad84",
-      "content": "/Users/beny/.cache/hyperframes/history/6ca7e4be-4962-48fe-9777-f566082a0e15/blobs/3b/3bbc103099672dc094ec53103c3a0f981c4374b7cb209c9e22df62ef838bad84"
+      "content": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/3b/3bbc103099672dc094ec53103c3a0f981c4374b7cb209c9e22df62ef838bad84"
     },
     "assets/scene-09-three-golden-rules.jpg": {
       "hash": "a8a4a51b53f5e9b4d0a51d22603a818b004c9b1064cf61914db0e8c0c84ffeb5",
-      "content": "/Users/beny/.cache/hyperframes/history/6ca7e4be-4962-48fe-9777-f566082a0e15/blobs/a8/a8a4a51b53f5e9b4d0a51d22603a818b004c9b1064cf61914db0e8c0c84ffeb5"
+      "content": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/a8/a8a4a51b53f5e9b4d0a51d22603a818b004c9b1064cf61914db0e8c0c84ffeb5"
     },
     "index.html": {
-      "hash": "302a6f5be2ad46a4bdd7eb2a90843c47d0d2e8dd16d59e041c3672970c27b3c2",
-      "content": "/Users/beny/.cache/hyperframes/history/6ca7e4be-4962-48fe-9777-f566082a0e15/blobs/30/302a6f5be2ad46a4bdd7eb2a90843c47d0d2e8dd16d59e041c3672970c27b3c2"
+      "hash": "db603ece6a84c9170c93379f6c0ee9266818df7366b67c94ba1e26842caf49f7",
+      "content": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/db/db603ece6a84c9170c93379f6c0ee9266818df7366b67c94ba1e26842caf49f7"
+    },
+    "assets/rigid-04-victor-gruen-blueprint-center.jpg": {
+      "hash": "0c8f3249d933b7e8ae24522e1b44bbfbccb08e177dee227066305f727d97245a",
+      "content": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/0c/0c8f3249d933b7e8ae24522e1b44bbfbccb08e177dee227066305f727d97245a"
+    },
+    "assets/rigid-07-kulkas-belakang-center.jpg": {
+      "hash": "dea547f535cda409ed59388fe1750abf8a82c8165efcd7e6c3d170a206b0b2aa",
+      "content": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/de/dea547f535cda409ed59388fe1750abf8a82c8165efcd7e6c3d170a206b0b2aa"
+    },
+    "assets/rigid-08-anchor-products-maze-center.jpg": {
+      "hash": "652f20423a170e05aefc6736107303e9189fc3d1e4aa9363d3f7f5efd578654e",
+      "content": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/65/652f20423a170e05aefc6736107303e9189fc3d1e4aa9363d3f7f5efd578654e"
+    },
+    "assets/rigid-11-kids-cereal-shelf-center.jpg": {
+      "hash": "97c45ee2b5b139f18209ae3a985e5f684b58c4e342f44fa58f616fa04de02ad4",
+      "content": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/97/97c45ee2b5b139f18209ae3a985e5f684b58c4e342f44fa58f616fa04de02ad4"
+    },
+    "assets/rigid-12-budget-items-hidden-center.jpg": {
+      "hash": "ce9f1a5b8a5a7e4616d491209e9f427587c78a6823b1fa45e74ace3322e3c7b4",
+      "content": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/ce/ce9f1a5b8a5a7e4616d491209e9f427587c78a6823b1fa45e74ace3322e3c7b4"
+    },
+    "assets/rigid-15-cashier-queue-fatigue-center.jpg": {
+      "hash": "bb5e15490ecd43047f4126e82deda867a2594129ae9969bed261d84f66c5bd96",
+      "content": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/bb/bb5e15490ecd43047f4126e82deda867a2594129ae9969bed261d84f66c5bd96"
+    },
+    "assets/rigid-20-outro-confident-dimas-center.jpg": {
+      "hash": "e9abcc5a0bc5224331d7d1b4ea2acb3dd2f9378c9d860da15ebec4ac8a1618dd",
+      "content": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/e9/e9abcc5a0bc5224331d7d1b4ea2acb3dd2f9378c9d860da15ebec4ac8a1618dd"
     },
     "assets/scene-01-coldopen-receipt.jpg": {
       "hash": "6976e644f2cd6328ab7f2899bdaa38c446abb4f6b56a974bc034d5ab7241300c",
-      "content": "/Users/beny/.cache/hyperframes/history/6ca7e4be-4962-48fe-9777-f566082a0e15/blobs/69/6976e644f2cd6328ab7f2899bdaa38c446abb4f6b56a974bc034d5ab7241300c"
+      "content": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/69/6976e644f2cd6328ab7f2899bdaa38c446abb4f6b56a974bc034d5ab7241300c"
     },
     "assets/scene-04-anchor-products-refrigerator.jpg": {
       "hash": "d2d1efa71dd0af111875931ac060e4714fc50c146cbeb845d0e97b76ae3f87b2",
-      "content": "/Users/beny/.cache/hyperframes/history/6ca7e4be-4962-48fe-9777-f566082a0e15/blobs/d2/d2d1efa71dd0af111875931ac060e4714fc50c146cbeb845d0e97b76ae3f87b2"
+      "content": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/d2/d2d1efa71dd0af111875931ac060e4714fc50c146cbeb845d0e97b76ae3f87b2"
     },
     "assets/scene-05-eye-level-shelf-war.jpg": {
       "hash": "9dc6dc1194460ae4bd9bf968ca2c790c5a4450956d8bb4b8979c78b58647ca97",
-      "content": "/Users/beny/.cache/hyperframes/history/6ca7e4be-4962-48fe-9777-f566082a0e15/blobs/9d/9dc6dc1194460ae4bd9bf968ca2c790c5a4450956d8bb4b8979c78b58647ca97"
+      "content": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/9d/9dc6dc1194460ae4bd9bf968ca2c790c5a4450956d8bb4b8979c78b58647ca97"
     },
     "assets/scene-06-kids-shelf-low-angle.jpg": {
       "hash": "201ce82e9645ad14f04bb1881ee1ae174a5f4109a667b0e8f7b3bd87d675f9b2",
-      "content": "/Users/beny/.cache/hyperframes/history/6ca7e4be-4962-48fe-9777-f566082a0e15/blobs/20/201ce82e9645ad14f04bb1881ee1ae174a5f4109a667b0e8f7b3bd87d675f9b2"
+      "content": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/20/201ce82e9645ad14f04bb1881ee1ae174a5f4109a667b0e8f7b3bd87d675f9b2"
     },
     "assets/scene-07-fluorescent-lighting-hallway.jpg": {
       "hash": "5ecaa325240bb54f6fcb040963e0365fbf282a2c5051bee07f9220614d09f02a",
-      "content": "/Users/beny/.cache/hyperframes/history/6ca7e4be-4962-48fe-9777-f566082a0e15/blobs/5e/5ecaa325240bb54f6fcb040963e0365fbf282a2c5051bee07f9220614d09f02a"
+      "content": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/5e/5ecaa325240bb54f6fcb040963e0365fbf282a2c5051bee07f9220614d09f02a"
     },
     "assets/scene-08-cashier-queue-trap.jpg": {
       "hash": "3b8a3d2d68040b51bfe355dab0adb32a2db7c5789f2dfeda394acc0a202bd89a",
-      "content": "/Users/beny/.cache/hyperframes/history/6ca7e4be-4962-48fe-9777-f566082a0e15/blobs/3b/3b8a3d2d68040b51bfe355dab0adb32a2db7c5789f2dfeda394acc0a202bd89a"
+      "content": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/3b/3b8a3d2d68040b51bfe355dab0adb32a2db7c5789f2dfeda394acc0a202bd89a"
     },
     "assets/scene-10-confident-exit-outro.jpg": {
       "hash": "ccc182970a31ee95cc3f8ba8cb1d2c7a98facfa36aa500bc09da2b6eec8bf7f2",
-      "content": "/Users/beny/.cache/hyperframes/history/6ca7e4be-4962-48fe-9777-f566082a0e15/blobs/cc/ccc182970a31ee95cc3f8ba8cb1d2c7a98facfa36aa500bc09da2b6eec8bf7f2"
+      "content": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/cc/ccc182970a31ee95cc3f8ba8cb1d2c7a98facfa36aa500bc09da2b6eec8bf7f2"
     }
   },
-  "revisions": {},
+  "revisions": {
+    "6ae52d81-f7e8-45fa-abcb-697aa3849baa": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795533210655,
+      "endedAt": 1795533210656,
+      "files": {
+        "index.html": {
+          "before": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/79/79a7e06b73975eaff387c351d4bb2cb85ebdc234c5bf069d240631d92e333fdb",
+          "after": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/78/786c09ffb91775e24684c657e1a0780eb0251cfa64a4f6cb0b30c3373a5bf5de"
+        }
+      }
+    },
+    "9d3ab54f-9287-4864-b1a2-0c80656d1c40": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795535819724,
+      "endedAt": 1795535819726,
+      "files": {
+        "index.html": {
+          "before": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/78/786c09ffb91775e24684c657e1a0780eb0251cfa64a4f6cb0b30c3373a5bf5de",
+          "after": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/46/46910f886ea907812120d11d2b275d2de07fc01bfa5c34ee045b8ddf50adcf36"
+        }
+      }
+    },
+    "cff43b64-b58d-439d-9114-cc7cbdbf9260": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795535927631,
+      "endedAt": 1795535927632,
+      "files": {
+        "index.html": {
+          "before": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/46/46910f886ea907812120d11d2b275d2de07fc01bfa5c34ee045b8ddf50adcf36",
+          "after": "/Users/beny/.cache/hyperframes/history/670c9977-3124-495e-80fd-81df2daf21bc/blobs/db/db603ece6a84c9170c93379f6c0ee9266818df7366b67c94ba1e26842caf49f7"
+        }
+      }
+    }
+  },
   "checks": {
     "latest": null,
     "revisions": {},
     "unversioned": []
   },
   "snapshots": {
-    "latest": null,
-    "revisions": {},
+    "latest": {
+      "revision": "9d3ab54f-9287-4864-b1a2-0c80656d1c40",
+      "id": "fe8bc8c4-1936-4416-aaf8-3be95830b7b7-3"
+    },
+    "revisions": {
+      "9d3ab54f-9287-4864-b1a2-0c80656d1c40": [
+        {
+          "scope": "full",
+          "id": "fe8bc8c4-1936-4416-aaf8-3be95830b7b7-0",
+          "image": "/tmp/hf-snapshots/frame-00-at-2s.png",
+          "time": 2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795535848866,
+          "contentHash": "f8e1b65154c28f21cc87f0ec46be4eb77ff2f71c8f2dd52a0c335ada5a654f6c",
+          "revision": "9d3ab54f-9287-4864-b1a2-0c80656d1c40",
+          "inputFingerprint": "1aed7253e7172e7aa5ede6a029840e644575827eb64e0aeb6b0dc5ff1ad400b9",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "fe8bc8c4-1936-4416-aaf8-3be95830b7b7-1",
+          "image": "/tmp/hf-snapshots/frame-01-at-6s.png",
+          "time": 6,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795535848866,
+          "contentHash": "5e068f30ce1b5b862bbf48ef4c8ac782e5c916d4163ad829d6aa495d1de702df",
+          "revision": "9d3ab54f-9287-4864-b1a2-0c80656d1c40",
+          "inputFingerprint": "1aed7253e7172e7aa5ede6a029840e644575827eb64e0aeb6b0dc5ff1ad400b9",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "fe8bc8c4-1936-4416-aaf8-3be95830b7b7-2",
+          "image": "/tmp/hf-snapshots/frame-02-at-15s.png",
+          "time": 15,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795535848866,
+          "contentHash": "6ad6123eae5963caa97d2e09e78eccfb4de4dcf66265f60a87bd56d3c5689e6b",
+          "revision": "9d3ab54f-9287-4864-b1a2-0c80656d1c40",
+          "inputFingerprint": "1aed7253e7172e7aa5ede6a029840e644575827eb64e0aeb6b0dc5ff1ad400b9",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "fe8bc8c4-1936-4416-aaf8-3be95830b7b7-3",
+          "image": "/tmp/hf-snapshots/frame-03-at-280.286s.png",
+          "time": 280.286,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795535848866,
+          "contentHash": "c9985747ce4bcedf8fadc1bcbb75b520e696d72b873837720b6473527f82170b",
+          "revision": "9d3ab54f-9287-4864-b1a2-0c80656d1c40",
+          "inputFingerprint": "1aed7253e7172e7aa5ede6a029840e644575827eb64e0aeb6b0dc5ff1ad400b9",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
     "unversioned": []
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "5cf6cc98-8b76-4ce1-a71c-087d7c69e5e4",
+      "completedAt": 1795537356925,
+      "output": "/Users/beny/Documents/Project-self/Content-automation/public/renders/arsitektur-psikologi-ritel-10min/temp-visual.mp4",
+      "status": "completed",
+      "revision": "cff43b64-b58d-439d-9114-cc7cbdbf9260"
+    },
+    "retainedRevisions": [
+      "cff43b64-b58d-439d-9114-cc7cbdbf9260",
+      "6ae52d81-f7e8-45fa-abcb-697aa3849baa"
+    ]
+  },
+  "pendingArtifactCleanup": []
 }

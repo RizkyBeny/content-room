@@ -9,11 +9,12 @@ export interface RenderOptions {
   outputPath: string;
   fps?: number;
   format?: 'mp4' | 'webm';
+  resolution?: 'landscape' | 'portrait' | 'square';
   onProgress?: (progressText: string) => void;
 }
 
 export async function renderHyperframes(options: RenderOptions): Promise<{ outputPath: string; durationSec: number }> {
-  const { projectDir, outputPath, fps = 30 } = options;
+  const { projectDir, outputPath, fps = 30, resolution } = options;
 
   const resolvedProjectDir = path.resolve(projectDir);
   const resolvedOutputPath = path.resolve(outputPath);
@@ -39,6 +40,10 @@ export async function renderHyperframes(options: RenderOptions): Promise<{ outpu
       '-f',
       String(fps),
     ];
+
+    if (resolution) {
+      args.push(`--resolution=${resolution}`);
+    }
 
     const proc = spawn('pnpm', args, {
       cwd: process.cwd(),

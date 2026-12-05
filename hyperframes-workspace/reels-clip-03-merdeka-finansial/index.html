@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="id" data-resolution="portrait">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1080, height=1920">
+  <title>Opsi 3: Fakta Lapangan — Gaji Kos vs Merdeka Finansial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0A0D14; font-family: 'Plus Jakarta Sans', sans-serif; }
+    .stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+    .shot-layer { position: absolute; inset: 0; opacity: 0; visibility: hidden; transform-origin: center center; }
+    .shot-layer img { width: 100%; height: 100%; object-fit: cover; object-position: center center; display: block; }
+    .vignette-bottom { position: absolute; bottom: 0; left: 0; width: 100%; height: 500px; background: linear-gradient(to top, rgba(10, 13, 20, 0.85) 0%, rgba(10, 13, 20, 0) 100%); z-index: 10; pointer-events: none; }
+    .captions-wrapper { position: absolute; bottom: 360px; left: 0; width: 100%; display: flex; justify-content: center; align-items: center; z-index: 30; pointer-events: none; text-align: center; }
+    .caption-pill { display: none; opacity: 0; background: rgba(14, 18, 24, 0.85); border: 1.5px solid rgba(255, 255, 255, 0.16); border-radius: 999px; padding: 10px 28px; backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.75); font-size: 34px; font-weight: 800; line-height: 1.25; color: #F8FAFC; white-space: nowrap; text-align: center; }
+    .word-span { display: inline-block; margin: 0 5px; color: rgba(248, 250, 252, 0.88); font-weight: 800; transform-origin: center center; }
+  </style>
+</head>
+<body>
+  <div class="stage" id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="45.78">
+    <div class="shot-layer" id="shot-1"><img src="assets/scene-04.jpg" alt="Shot 1"></div>
+    <div class="shot-layer" id="shot-2"><img src="assets/scene-18.jpg" alt="Shot 2"></div>
+    <div class="shot-layer" id="shot-3"><img src="assets/scene-19.jpg" alt="Shot 3"></div>
+    <div class="shot-layer" id="shot-4"><img src="assets/scene-22.jpg" alt="Shot 4"></div>
+    <div class="shot-layer" id="shot-5"><img src="assets/scene-26.jpg" alt="Shot 5"></div>
+    <div class="shot-layer" id="shot-6"><img src="assets/scene-27.jpg" alt="Shot 6"></div>
+    <div class="shot-layer" id="shot-7"><img src="assets/scene-28.jpg" alt="Shot 7"></div>
+    <div class="shot-layer" id="shot-8"><img src="assets/scene-29.jpg" alt="Shot 8"></div>
+    <div class="shot-layer" id="shot-9"><img src="assets/scene-30.jpg" alt="Shot 9"></div>
+    <div class="vignette-bottom"></div>
+    <div class="captions-wrapper">
+      <div class="caption-pill" id="cp-0"><span class="word-span" id="w-0-0">Ini</span> <span class="word-span" id="w-0-1">bukan</span></div>
+      <div class="caption-pill" id="cp-1"><span class="word-span" id="w-1-0">cerita</span> <span class="word-span" id="w-1-1">bohong.</span></div>
+      <div class="caption-pill" id="cp-2"><span class="word-span" id="w-2-0">Ini</span> <span class="word-span" id="w-2-1">fakta</span></div>
+      <div class="caption-pill" id="cp-3"><span class="word-span" id="w-3-0">di</span> <span class="word-span" id="w-3-1">lapangan.</span></div>
+      <div class="caption-pill" id="cp-4"><span class="word-span" id="w-4-0">Tukang</span> <span class="word-span" id="w-4-1">kaki</span></div>
+      <div class="caption-pill" id="cp-5"><span class="word-span" id="w-5-0">lima</span> <span class="word-span" id="w-5-1">bisa</span></div>
+      <div class="caption-pill" id="cp-6"><span class="word-span" id="w-6-0">lebih</span> <span class="word-span" id="w-6-1">kaya</span></div>
+      <div class="caption-pill" id="cp-7"><span class="word-span" id="w-7-0">dari</span> <span class="word-span" id="w-7-1">lo</span></div>
+      <div class="caption-pill" id="cp-8"><span class="word-span" id="w-8-0">yang</span> <span class="word-span" id="w-8-1">kerja</span></div>
+      <div class="caption-pill" id="cp-9"><span class="word-span" id="w-9-0">kantoran.</span></div>
+      <div class="caption-pill" id="cp-10"><span class="word-span" id="w-10-0">Gerobak</span> <span class="word-span" id="w-10-1">nasi</span></div>
+      <div class="caption-pill" id="cp-11"><span class="word-span" id="w-11-0">goreng?</span></div>
+      <div class="caption-pill" id="cp-12"><span class="word-span" id="w-12-0">Nol</span> <span class="word-span" id="w-12-1">sewa</span></div>
+      <div class="caption-pill" id="cp-13"><span class="word-span" id="w-13-0">gedung.</span></div>
+      <div class="caption-pill" id="cp-14"><span class="word-span" id="w-14-0">Nol</span> <span class="word-span" id="w-14-1">AC.</span></div>
+      <div class="caption-pill" id="cp-15"><span class="word-span" id="w-15-0">Nol</span> <span class="word-span" id="w-15-1">gengsi.</span></div>
+      <div class="caption-pill" id="cp-16"><span class="word-span" id="w-16-0">Modal</span> <span class="word-span" id="w-16-1">awal</span></div>
+      <div class="caption-pill" id="cp-17"><span class="word-span" id="w-17-0">tiga</span> <span class="word-span" id="w-17-1">juta.</span></div>
+      <div class="caption-pill" id="cp-18"><span class="word-span" id="w-18-0">Balik</span> <span class="word-span" id="w-18-1">modal</span></div>
+      <div class="caption-pill" id="cp-19"><span class="word-span" id="w-19-0">dalam</span> <span class="word-span" id="w-19-1">dua</span></div>
+      <div class="caption-pill" id="cp-20"><span class="word-span" id="w-20-0">minggu.</span></div>
+      <div class="caption-pill" id="cp-21"><span class="word-span" id="w-21-0">Hujan</span> <span class="word-span" id="w-21-1">angin?</span></div>
+      <div class="caption-pill" id="cp-22"><span class="word-span" id="w-22-0">Tetap</span> <span class="word-span" id="w-22-1">jualan.</span></div>
+      <div class="caption-pill" id="cp-23"><span class="word-span" id="w-23-0">Tenda</span> <span class="word-span" id="w-23-1">bocor,</span></div>
+      <div class="caption-pill" id="cp-24"><span class="word-span" id="w-24-0">pembeli</span> <span class="word-span" id="w-24-1">nunggu.</span></div>
+      <div class="caption-pill" id="cp-25"><span class="word-span" id="w-25-0">Tapi</span> <span class="word-span" id="w-25-1">lihat</span></div>
+      <div class="caption-pill" id="cp-26"><span class="word-span" id="w-26-0">cashflow</span> <span class="word-span" id="w-26-1">bersihnya.</span></div>
+      <div class="caption-pill" id="cp-27"><span class="word-span" id="w-27-0">Sepuluh</span> <span class="word-span" id="w-27-1">juta</span></div>
+      <div class="caption-pill" id="cp-28"><span class="word-span" id="w-28-0">per</span> <span class="word-span" id="w-28-1">bulan.</span></div>
+      <div class="caption-pill" id="cp-29"><span class="word-span" id="w-29-0">Gaji</span> <span class="word-span" id="w-29-1">kantoran</span></div>
+      <div class="caption-pill" id="cp-30"><span class="word-span" id="w-30-0">UMR?</span></div>
+      <div class="caption-pill" id="cp-31"><span class="word-span" id="w-31-0">Tiga</span> <span class="word-span" id="w-31-1">juta.</span></div>
+      <div class="caption-pill" id="cp-32"><span class="word-span" id="w-32-0">Habis</span> <span class="word-span" id="w-32-1">buat</span></div>
+      <div class="caption-pill" id="cp-33"><span class="word-span" id="w-33-0">kos</span> <span class="word-span" id="w-33-1">dan</span></div>
+      <div class="caption-pill" id="cp-34"><span class="word-span" id="w-34-0">makan.</span></div>
+      <div class="caption-pill" id="cp-35"><span class="word-span" id="w-35-0">Bisnis</span> <span class="word-span" id="w-35-1">rakyat</span></div>
+      <div class="caption-pill" id="cp-36"><span class="word-span" id="w-36-0">bukan</span> <span class="word-span" id="w-36-1">soal</span></div>
+      <div class="caption-pill" id="cp-37"><span class="word-span" id="w-37-0">gengsi.</span></div>
+      <div class="caption-pill" id="cp-38"><span class="word-span" id="w-38-0">Ini</span> <span class="word-span" id="w-38-1">soal</span></div>
+      <div class="caption-pill" id="cp-39"><span class="word-span" id="w-39-0">merdeka</span> <span class="word-span" id="w-39-1">finansial.</span></div>
+      <div class="caption-pill" id="cp-40"><span class="word-span" id="w-40-0">Lo</span> <span class="word-span" id="w-40-1">mau</span></div>
+      <div class="caption-pill" id="cp-41"><span class="word-span" id="w-41-0">tetap</span> <span class="word-span" id="w-41-1">gengsi,</span></div>
+      <div class="caption-pill" id="cp-42"><span class="word-span" id="w-42-0">atau</span> <span class="word-span" id="w-42-1">mulai</span></div>
+      <div class="caption-pill" id="cp-43"><span class="word-span" id="w-43-0">hitung</span> <span class="word-span" id="w-43-1">ulang?</span></div>
+      <div class="caption-pill" id="cp-44"><span class="word-span" id="w-44-0">Komentar</span> <span class="word-span" id="w-44-1">di</span></div>
+      <div class="caption-pill" id="cp-45"><span class="word-span" id="w-45-0">bawah.</span></div>
+      <div class="caption-pill" id="cp-46"><span class="word-span" id="w-46-0">Gua</span> <span class="word-span" id="w-46-1">tunggu</span></div>
+      <div class="caption-pill" id="cp-47"><span class="word-span" id="w-47-0">jawaban</span> <span class="word-span" id="w-47-1">lo.</span></div>
+    </div>
+  </div>
+  <script>
+    window.__timelines = {};
+    const tl = gsap.timeline({ paused: true });
+    window.__timelines["main"] = tl; window.__timelines[0] = tl; window.__gsapTimeline = tl; window.__totalDuration = 45.78;
+    
+    tl.set("#shot-1", { visibility: "visible", opacity: 1 }, 0.12);
+    tl.fromTo("#shot-1", { scale: 1, x: 0, y: 0 }, { scale: 1.05, x: 0, y: -6, duration: 8.06, ease: "power1.inOut" }, 0.12);
+    tl.set("#shot-1", { visibility: "hidden", opacity: 0 }, 8.18);
+
+    tl.set("#shot-2", { visibility: "visible", opacity: 1 }, 8.18);
+    tl.fromTo("#shot-2", { scale: 1.05, x: 0, y: -6 }, { scale: 1, x: 0, y: 0, duration: 5.39, ease: "power1.inOut" }, 8.18);
+    tl.set("#shot-2", { visibility: "hidden", opacity: 0 }, 13.57);
+
+    tl.set("#shot-3", { visibility: "visible", opacity: 1 }, 13.57);
+    tl.fromTo("#shot-3", { scale: 1.01, x: -4, y: 0 }, { scale: 1.04, x: 4, y: 4, duration: 4.11, ease: "power1.inOut" }, 13.57);
+    tl.set("#shot-3", { visibility: "hidden", opacity: 0 }, 17.68);
+
+    tl.set("#shot-4", { visibility: "visible", opacity: 1 }, 17.68);
+    tl.fromTo("#shot-4", { scale: 1.04, x: 4, y: 4 }, { scale: 1.01, x: -4, y: 0, duration: 5.23, ease: "power1.inOut" }, 17.68);
+    tl.set("#shot-4", { visibility: "hidden", opacity: 0 }, 22.91);
+
+    tl.set("#shot-5", { visibility: "visible", opacity: 1 }, 22.91);
+    tl.fromTo("#shot-5", { scale: 1, x: 0, y: 0 }, { scale: 1.05, x: 0, y: -6, duration: 4.42, ease: "power1.inOut" }, 22.91);
+    tl.set("#shot-5", { visibility: "hidden", opacity: 0 }, 27.33);
+
+    tl.set("#shot-6", { visibility: "visible", opacity: 1 }, 27.33);
+    tl.fromTo("#shot-6", { scale: 1.05, x: 0, y: -6 }, { scale: 1, x: 0, y: 0, duration: 5.71, ease: "power1.inOut" }, 27.33);
+    tl.set("#shot-6", { visibility: "hidden", opacity: 0 }, 33.04);
+
+    tl.set("#shot-7", { visibility: "visible", opacity: 1 }, 33.04);
+    tl.fromTo("#shot-7", { scale: 1.01, x: -4, y: 0 }, { scale: 1.04, x: 4, y: 4, duration: 5.26, ease: "power1.inOut" }, 33.04);
+    tl.set("#shot-7", { visibility: "hidden", opacity: 0 }, 38.3);
+
+    tl.set("#shot-8", { visibility: "visible", opacity: 1 }, 38.3);
+    tl.fromTo("#shot-8", { scale: 1.04, x: 4, y: 4 }, { scale: 1.01, x: -4, y: 0, duration: 3.94, ease: "power1.inOut" }, 38.3);
+    tl.set("#shot-8", { visibility: "hidden", opacity: 0 }, 42.24);
+
+    tl.set("#shot-9", { visibility: "visible", opacity: 1 }, 42.24);
+    tl.fromTo("#shot-9", { scale: 1, x: 0, y: 0 }, { scale: 1.05, x: 0, y: -6, duration: 3.54, ease: "power1.inOut" }, 42.24);
+    
+    
+    tl.set("#cp-0", { display: "inline-block", opacity: 1 }, 0.12);
+    tl.set("#cp-0", { display: "none", opacity: 0 }, 0.829);
+    
+    tl.set("#w-0-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 0.12);
+    tl.set("#w-0-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 0.386);
+    tl.set("#w-0-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 0.386);
+    tl.set("#w-0-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 0.829);
+
+    tl.set("#cp-1", { display: "inline-block", opacity: 1 }, 0.829);
+    tl.set("#cp-1", { display: "none", opacity: 0 }, 1.893);
+    
+    tl.set("#w-1-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 0.829);
+    tl.set("#w-1-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 1.361);
+    tl.set("#w-1-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 1.361);
+    tl.set("#w-1-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 1.893);
+
+    tl.set("#cp-2", { display: "inline-block", opacity: 1 }, 1.893);
+    tl.set("#cp-2", { display: "none", opacity: 0 }, 2.602);
+    
+    tl.set("#w-2-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 1.893);
+    tl.set("#w-2-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 2.159);
+    tl.set("#w-2-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 2.159);
+    tl.set("#w-2-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 2.602);
+
+    tl.set("#cp-3", { display: "inline-block", opacity: 1 }, 2.602);
+    tl.set("#cp-3", { display: "none", opacity: 0 }, 3.488);
+    
+    tl.set("#w-3-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 2.602);
+    tl.set("#w-3-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 2.779);
+    tl.set("#w-3-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 2.779);
+    tl.set("#w-3-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 3.488);
+
+    tl.set("#cp-4", { display: "inline-block", opacity: 1 }, 3.488);
+    tl.set("#cp-4", { display: "none", opacity: 0 }, 4.375);
+    
+    tl.set("#w-4-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 3.488);
+    tl.set("#w-4-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 4.02);
+    tl.set("#w-4-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 4.02);
+    tl.set("#w-4-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 4.375);
+
+    tl.set("#cp-5", { display: "inline-block", opacity: 1 }, 4.375);
+    tl.set("#cp-5", { display: "none", opacity: 0 }, 5.084);
+    
+    tl.set("#w-5-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 4.375);
+    tl.set("#w-5-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 4.729);
+    tl.set("#w-5-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 4.729);
+    tl.set("#w-5-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 5.084);
+
+    tl.set("#cp-6", { display: "inline-block", opacity: 1 }, 5.084);
+    tl.set("#cp-6", { display: "none", opacity: 0 }, 5.881);
+    
+    tl.set("#w-6-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 5.084);
+    tl.set("#w-6-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 5.527);
+    tl.set("#w-6-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 5.527);
+    tl.set("#w-6-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 5.881);
+
+    tl.set("#cp-7", { display: "inline-block", opacity: 1 }, 5.881);
+    tl.set("#cp-7", { display: "none", opacity: 0 }, 6.413);
+    
+    tl.set("#w-7-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 5.881);
+    tl.set("#w-7-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 6.236);
+    tl.set("#w-7-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 6.236);
+    tl.set("#w-7-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 6.413);
+
+    tl.set("#cp-8", { display: "inline-block", opacity: 1 }, 6.413);
+    tl.set("#cp-8", { display: "none", opacity: 0 }, 7.211);
+    
+    tl.set("#w-8-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 6.413);
+    tl.set("#w-8-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 6.768);
+    tl.set("#w-8-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 6.768);
+    tl.set("#w-8-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 7.211);
+
+    tl.set("#cp-9", { display: "inline-block", opacity: 1 }, 7.211);
+    tl.set("#cp-9", { display: "none", opacity: 0 }, 7.92);
+    
+    tl.set("#w-9-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 7.211);
+    tl.set("#w-9-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 7.92);
+
+    tl.set("#cp-10", { display: "inline-block", opacity: 1 }, 8.18);
+    tl.set("#cp-10", { display: "none", opacity: 0 }, 9.463);
+    
+    tl.set("#w-10-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 8.18);
+    tl.set("#w-10-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 8.996);
+    tl.set("#w-10-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 8.996);
+    tl.set("#w-10-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 9.463);
+
+    tl.set("#cp-11", { display: "inline-block", opacity: 1 }, 9.463);
+    tl.set("#cp-11", { display: "none", opacity: 0 }, 10.162);
+    
+    tl.set("#w-11-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 9.463);
+    tl.set("#w-11-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 10.162);
+
+    tl.set("#cp-12", { display: "inline-block", opacity: 1 }, 10.162);
+    tl.set("#cp-12", { display: "none", opacity: 0 }, 10.979);
+    
+    tl.set("#w-12-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 10.162);
+    tl.set("#w-12-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 10.512);
+    tl.set("#w-12-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 10.512);
+    tl.set("#w-12-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 10.979);
+
+    tl.set("#cp-13", { display: "inline-block", opacity: 1 }, 10.979);
+    tl.set("#cp-13", { display: "none", opacity: 0 }, 11.678);
+    
+    tl.set("#w-13-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 10.979);
+    tl.set("#w-13-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 11.678);
+
+    tl.set("#cp-14", { display: "inline-block", opacity: 1 }, 11.678);
+    tl.set("#cp-14", { display: "none", opacity: 0 }, 12.261);
+    
+    tl.set("#w-14-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 11.678);
+    tl.set("#w-14-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 12.028);
+    tl.set("#w-14-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 12.028);
+    tl.set("#w-14-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 12.261);
+
+    tl.set("#cp-15", { display: "inline-block", opacity: 1 }, 12.261);
+    tl.set("#cp-15", { display: "none", opacity: 0 }, 13.311);
+    
+    tl.set("#w-15-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 12.261);
+    tl.set("#w-15-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 12.611);
+    tl.set("#w-15-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 12.611);
+    tl.set("#w-15-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 13.311);
+
+    tl.set("#cp-16", { display: "inline-block", opacity: 1 }, 13.57);
+    tl.set("#cp-16", { display: "none", opacity: 0 }, 14.415);
+    
+    tl.set("#w-16-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 13.57);
+    tl.set("#w-16-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 14.04);
+    tl.set("#w-16-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 14.04);
+    tl.set("#w-16-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 14.415);
+
+    tl.set("#cp-17", { display: "inline-block", opacity: 1 }, 14.415);
+    tl.set("#cp-17", { display: "none", opacity: 0 }, 15.167);
+    
+    tl.set("#w-17-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 14.415);
+    tl.set("#w-17-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 14.791);
+    tl.set("#w-17-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 14.791);
+    tl.set("#w-17-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 15.167);
+
+    tl.set("#cp-18", { display: "inline-block", opacity: 1 }, 15.167);
+    tl.set("#cp-18", { display: "none", opacity: 0 }, 16.106);
+    
+    tl.set("#w-18-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 15.167);
+    tl.set("#w-18-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 15.636);
+    tl.set("#w-18-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 15.636);
+    tl.set("#w-18-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 16.106);
+
+    tl.set("#cp-19", { display: "inline-block", opacity: 1 }, 16.106);
+    tl.set("#cp-19", { display: "none", opacity: 0 }, 16.857);
+    
+    tl.set("#w-19-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 16.106);
+    tl.set("#w-19-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 16.576);
+    tl.set("#w-19-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 16.576);
+    tl.set("#w-19-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 16.857);
+
+    tl.set("#cp-20", { display: "inline-block", opacity: 1 }, 16.857);
+    tl.set("#cp-20", { display: "none", opacity: 0 }, 17.421);
+    
+    tl.set("#w-20-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 16.857);
+    tl.set("#w-20-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 17.421);
+
+    tl.set("#cp-21", { display: "inline-block", opacity: 1 }, 17.68);
+    tl.set("#cp-21", { display: "none", opacity: 0 }, 18.81);
+    
+    tl.set("#w-21-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 17.68);
+    tl.set("#w-21-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 18.245);
+    tl.set("#w-21-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 18.245);
+    tl.set("#w-21-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 18.81);
+
+    tl.set("#cp-22", { display: "inline-block", opacity: 1 }, 18.81);
+    tl.set("#cp-22", { display: "none", opacity: 0 }, 20.053);
+    
+    tl.set("#w-22-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 18.81);
+    tl.set("#w-22-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 19.375);
+    tl.set("#w-22-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 19.375);
+    tl.set("#w-22-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 20.053);
+
+    tl.set("#cp-23", { display: "inline-block", opacity: 1 }, 20.053);
+    tl.set("#cp-23", { display: "none", opacity: 0 }, 21.182);
+    
+    tl.set("#w-23-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 20.053);
+    tl.set("#w-23-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 20.617);
+    tl.set("#w-23-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 20.617);
+    tl.set("#w-23-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 21.182);
+
+    tl.set("#cp-24", { display: "inline-block", opacity: 1 }, 21.182);
+    tl.set("#cp-24", { display: "none", opacity: 0 }, 22.651);
+    
+    tl.set("#w-24-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 21.182);
+    tl.set("#w-24-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 21.973);
+    tl.set("#w-24-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 21.973);
+    tl.set("#w-24-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 22.651);
+
+    tl.set("#cp-25", { display: "inline-block", opacity: 1 }, 22.91);
+    tl.set("#cp-25", { display: "none", opacity: 0 }, 23.742);
+    
+    tl.set("#w-25-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 22.91);
+    tl.set("#w-25-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 23.28);
+    tl.set("#w-25-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 23.28);
+    tl.set("#w-25-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 23.742);
+
+    tl.set("#cp-26", { display: "inline-block", opacity: 1 }, 23.742);
+    tl.set("#cp-26", { display: "none", opacity: 0 }, 25.314);
+    
+    tl.set("#w-26-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 23.742);
+    tl.set("#w-26-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 24.482);
+    tl.set("#w-26-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 24.482);
+    tl.set("#w-26-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 25.314);
+
+    tl.set("#cp-27", { display: "inline-block", opacity: 1 }, 25.314);
+    tl.set("#cp-27", { display: "none", opacity: 0 }, 26.33);
+    
+    tl.set("#w-27-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 25.314);
+    tl.set("#w-27-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 25.961);
+    tl.set("#w-27-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 25.961);
+    tl.set("#w-27-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 26.33);
+
+    tl.set("#cp-28", { display: "inline-block", opacity: 1 }, 26.33);
+    tl.set("#cp-28", { display: "none", opacity: 0 }, 27.07);
+    
+    tl.set("#w-28-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 26.33);
+    tl.set("#w-28-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 26.608);
+    tl.set("#w-28-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 26.608);
+    tl.set("#w-28-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 27.07);
+
+    tl.set("#cp-29", { display: "inline-block", opacity: 1 }, 27.33);
+    tl.set("#cp-29", { display: "none", opacity: 0 }, 28.851);
+    
+    tl.set("#w-29-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 27.33);
+    tl.set("#w-29-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 27.837);
+    tl.set("#w-29-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 27.837);
+    tl.set("#w-29-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 28.851);
+
+    tl.set("#cp-30", { display: "inline-block", opacity: 1 }, 28.851);
+    tl.set("#cp-30", { display: "none", opacity: 0 }, 29.231);
+    
+    tl.set("#w-30-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 28.851);
+    tl.set("#w-30-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 29.231);
+
+    tl.set("#cp-31", { display: "inline-block", opacity: 1 }, 29.231);
+    tl.set("#cp-31", { display: "none", opacity: 0 }, 30.246);
+    
+    tl.set("#w-31-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 29.231);
+    tl.set("#w-31-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 29.739);
+    tl.set("#w-31-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 29.739);
+    tl.set("#w-31-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 30.246);
+
+    tl.set("#cp-32", { display: "inline-block", opacity: 1 }, 30.246);
+    tl.set("#cp-32", { display: "none", opacity: 0 }, 31.387);
+    
+    tl.set("#w-32-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 30.246);
+    tl.set("#w-32-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 30.879);
+    tl.set("#w-32-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 30.879);
+    tl.set("#w-32-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 31.387);
+
+    tl.set("#cp-33", { display: "inline-block", opacity: 1 }, 31.387);
+    tl.set("#cp-33", { display: "none", opacity: 0 }, 32.147);
+    
+    tl.set("#w-33-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 31.387);
+    tl.set("#w-33-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 31.767);
+    tl.set("#w-33-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 31.767);
+    tl.set("#w-33-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 32.147);
+
+    tl.set("#cp-34", { display: "inline-block", opacity: 1 }, 32.147);
+    tl.set("#cp-34", { display: "none", opacity: 0 }, 32.781);
+    
+    tl.set("#w-34-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 32.147);
+    tl.set("#w-34-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 32.781);
+
+    tl.set("#cp-35", { display: "inline-block", opacity: 1 }, 33.04);
+    tl.set("#cp-35", { display: "none", opacity: 0 }, 34.24);
+    
+    tl.set("#w-35-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 33.04);
+    tl.set("#w-35-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 33.64);
+    tl.set("#w-35-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 33.64);
+    tl.set("#w-35-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 34.24);
+
+    tl.set("#cp-36", { display: "inline-block", opacity: 1 }, 34.24);
+    tl.set("#cp-36", { display: "none", opacity: 0 }, 35.14);
+    
+    tl.set("#w-36-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 34.24);
+    tl.set("#w-36-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 34.74);
+    tl.set("#w-36-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 34.74);
+    tl.set("#w-36-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 35.14);
+
+    tl.set("#cp-37", { display: "inline-block", opacity: 1 }, 35.14);
+    tl.set("#cp-37", { display: "none", opacity: 0 }, 35.74);
+    
+    tl.set("#w-37-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 35.14);
+    tl.set("#w-37-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 35.74);
+
+    tl.set("#cp-38", { display: "inline-block", opacity: 1 }, 35.74);
+    tl.set("#cp-38", { display: "none", opacity: 0 }, 36.44);
+    
+    tl.set("#w-38-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 35.74);
+    tl.set("#w-38-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 36.04);
+    tl.set("#w-38-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 36.04);
+    tl.set("#w-38-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 36.44);
+
+    tl.set("#cp-39", { display: "inline-block", opacity: 1 }, 36.44);
+    tl.set("#cp-39", { display: "none", opacity: 0 }, 38.04);
+    
+    tl.set("#w-39-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 36.44);
+    tl.set("#w-39-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 37.14);
+    tl.set("#w-39-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 37.14);
+    tl.set("#w-39-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 38.04);
+
+    tl.set("#cp-40", { display: "inline-block", opacity: 1 }, 38.3);
+    tl.set("#cp-40", { display: "none", opacity: 0 }, 38.811);
+    
+    tl.set("#w-40-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 38.3);
+    tl.set("#w-40-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 38.504);
+    tl.set("#w-40-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 38.504);
+    tl.set("#w-40-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 38.811);
+
+    tl.set("#cp-41", { display: "inline-block", opacity: 1 }, 38.811);
+    tl.set("#cp-41", { display: "none", opacity: 0 }, 39.936);
+    
+    tl.set("#w-41-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 38.811);
+    tl.set("#w-41-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 39.322);
+    tl.set("#w-41-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 39.322);
+    tl.set("#w-41-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 39.936);
+
+    tl.set("#cp-42", { display: "inline-block", opacity: 1 }, 39.936);
+    tl.set("#cp-42", { display: "none", opacity: 0 }, 40.856);
+    
+    tl.set("#w-42-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 39.936);
+    tl.set("#w-42-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 40.344);
+    tl.set("#w-42-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 40.344);
+    tl.set("#w-42-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 40.856);
+
+    tl.set("#cp-43", { display: "inline-block", opacity: 1 }, 40.856);
+    tl.set("#cp-43", { display: "none", opacity: 0 }, 41.98);
+    
+    tl.set("#w-43-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 40.856);
+    tl.set("#w-43-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 41.469);
+    tl.set("#w-43-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 41.469);
+    tl.set("#w-43-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 41.98);
+
+    tl.set("#cp-44", { display: "inline-block", opacity: 1 }, 42.24);
+    tl.set("#cp-44", { display: "none", opacity: 0 }, 43.234);
+    
+    tl.set("#w-44-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 42.24);
+    tl.set("#w-44-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 43.035);
+    tl.set("#w-44-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 43.035);
+    tl.set("#w-44-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 43.234);
+
+    tl.set("#cp-45", { display: "inline-block", opacity: 1 }, 43.234);
+    tl.set("#cp-45", { display: "none", opacity: 0 }, 43.731);
+    
+    tl.set("#w-45-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 43.234);
+    tl.set("#w-45-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 43.731);
+
+    tl.set("#cp-46", { display: "inline-block", opacity: 1 }, 43.731);
+    tl.set("#cp-46", { display: "none", opacity: 0 }, 44.625);
+    
+    tl.set("#w-46-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 43.731);
+    tl.set("#w-46-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 44.029);
+    tl.set("#w-46-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 44.029);
+    tl.set("#w-46-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 44.625);
+
+    tl.set("#cp-47", { display: "inline-block", opacity: 1 }, 44.625);
+    tl.set("#cp-47", { display: "none", opacity: 0 }, 45.52);
+    
+    tl.set("#w-47-0", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 44.625);
+    tl.set("#w-47-0", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 45.321);
+    tl.set("#w-47-1", { color: "#FFB800", fontWeight: "900", scale: 1.06, textShadow: "0 0 16px rgba(255, 184, 0, 0.65)" }, 45.321);
+    tl.set("#w-47-1", { color: "rgba(248, 250, 252, 0.88)", fontWeight: "800", scale: 1.0, textShadow: "none" }, 45.52);
+    window.__seekTimeline = function(t) { tl.seek(t); };
+    window.__renderFrame = function(t) { tl.seek(t); };
+  </script>
+</body>
+</html>

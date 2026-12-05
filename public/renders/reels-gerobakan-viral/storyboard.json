@@ -1,0 +1,108 @@
+{
+  "projectId": "reels-gerobakan-viral",
+  "title": "Gaji Kantoran Kalah: Omzet Gerobak Kaki Lima",
+  "winnerHook": {
+    "id": 4,
+    "archetype": "Fakta Kontras (Longform Exact VO)",
+    "hookText": "Ini bukan cerita bohong. Ini fakta di lapangan. Tukang kaki lima bisa lebih kaya dari lo yang kerja kantoran.",
+    "totalScore": 96
+  },
+  "scenes": [
+    {
+      "shot": 1,
+      "longformScene": 4,
+      "segment": "Hook Staccato",
+      "voText": "Ini bukan cerita bohong. Ini fakta di lapangan. Tukang kaki lima bisa lebih kaya dari lo yang kerja kantoran.",
+      "sfx": "whoosh",
+      "visualPrompt": "Raka, a 25-year-old Indonesian man with slightly messy black hair, thin round wire-rimmed glasses, wearing an unbuttoned dark grey plaid flannel shirt over a black t-shirt and dark chinos, standing firmly on a bustling Indonesian night sidewalk beside a glowing wooden nasi goreng cart, looking straight at camera with a knowing expression and one hand gesturing toward an office worker passing by. 2D semi-realistic comic graphic novel illustration style, gritty urban night atmosphere, warm amber streetlamp glow vs cool slate shadows, bold clean ink outlines, rich cel-shading, vertical 9:16 portrait composition, full-body or knee-up subject grounded firmly with feet/legs standing naturally on wet dark asphalt or tiled floor filling the bottom frame, NO fading fog at legs, NO floating torso, NO text overlays unless specified"
+    },
+    {
+      "shot": 2,
+      "longformScene": 16,
+      "segment": "BABAK 4: BEBAN OVERHEAD NOL",
+      "voText": "Sewa ruko dua puluh juta per bulan. AC mati, pelanggan kabur.",
+      "sfx": "pop",
+      "visualPrompt": "Empty modern cafe shophouse interior at night seen vertically, warm pendant lights flickering off, broken AC unit dripping on tiled floor, a frustrated cafe owner standing on the floor holding a \"SEWA 20 JT\" invoice. 2D semi-realistic comic graphic novel illustration style, gritty urban night atmosphere, warm amber streetlamp glow vs cool slate shadows, bold clean ink outlines, rich cel-shading, vertical 9:16 portrait composition, full-body or knee-up subject grounded firmly with feet/legs standing naturally on wet dark asphalt or tiled floor filling the bottom frame, NO fading fog at legs, NO floating torso, NO text overlays unless specified"
+    },
+    {
+      "shot": 3,
+      "longformScene": 17,
+      "segment": "BABAK 4: BEBAN OVERHEAD NOL",
+      "voText": "Gaji barista lima juta. Belum listrik, air, dan pajak bumi.",
+      "sfx": "none",
+      "visualPrompt": "Vertical shot of a tired young barista standing behind a tall espresso counter on wooden shop flooring, surrounded by stacked utility bills and electricity meter glowing red. 2D semi-realistic comic graphic novel illustration style, gritty urban night atmosphere, warm amber streetlamp glow vs cool slate shadows, bold clean ink outlines, rich cel-shading, vertical 9:16 portrait composition, full-body or knee-up subject grounded firmly with feet/legs standing naturally on wet dark asphalt or tiled floor filling the bottom frame, NO fading fog at legs, NO floating torso, NO text overlays unless specified"
+    },
+    {
+      "shot": 4,
+      "longformScene": 18,
+      "segment": "BABAK 4: BEBAN OVERHEAD NOL",
+      "voText": "Gerobak nasi goreng? Nol sewa gedung. Nol AC. Nol gengsi.",
+      "sfx": "whoosh",
+      "visualPrompt": "Raka, a 25-year-old Indonesian man with slightly messy black hair, thin round wire-rimmed glasses, wearing an unbuttoned dark grey plaid flannel shirt over a black t-shirt and dark chinos, standing confidently on wet asphalt beside a humble glowing wooden street food cart under a warm tungsten bulb, smiling slightly and pointing down at the clean simple cart wheels. 2D semi-realistic comic graphic novel illustration style, gritty urban night atmosphere, warm amber streetlamp glow vs cool slate shadows, bold clean ink outlines, rich cel-shading, vertical 9:16 portrait composition, full-body or knee-up subject grounded firmly with feet/legs standing naturally on wet dark asphalt or tiled floor filling the bottom frame, NO fading fog at legs, NO floating torso, NO text overlays unless specified"
+    },
+    {
+      "shot": 5,
+      "longformScene": 19,
+      "segment": "BABAK 4: BEBAN OVERHEAD NOL",
+      "voText": "Modal awal tiga juta. Balik modal dalam dua minggu.",
+      "sfx": "cash",
+      "visualPrompt": "Close-medium vertical shot of a street vendor counting crisp Indonesian Rupiah banknotes beside a compact wooden cart on dark street pavement, warm amber lantern light reflecting on coins and cash. 2D semi-realistic comic graphic novel illustration style, gritty urban night atmosphere, warm amber streetlamp glow vs cool slate shadows, bold clean ink outlines, rich cel-shading, vertical 9:16 portrait composition, full-body or knee-up subject grounded firmly with feet/legs standing naturally on wet dark asphalt or tiled floor filling the bottom frame, NO fading fog at legs, NO floating torso, NO text overlays unless specified"
+    },
+    {
+      "shot": 6,
+      "longformScene": 21,
+      "segment": "BABAK 5: HARGA YANG HARUS DIBAYAR",
+      "voText": "Tapi jangan salah. Asap wajan panas bikin mata perih.",
+      "sfx": "pop",
+      "visualPrompt": "Dramatic vertical shot of a street chef standing firmly in front of a roaring wok fire at night, thick aromatic smoke rising past his squinted eyes, glowing orange embers and steel spatula in motion. 2D semi-realistic comic graphic novel illustration style, gritty urban night atmosphere, warm amber streetlamp glow vs cool slate shadows, bold clean ink outlines, rich cel-shading, vertical 9:16 portrait composition, full-body or knee-up subject grounded firmly with feet/legs standing naturally on wet dark asphalt or tiled floor filling the bottom frame, NO fading fog at legs, NO floating torso, NO text overlays unless specified"
+    },
+    {
+      "shot": 7,
+      "longformScene": 22,
+      "segment": "BABAK 5: HARGA YANG HARUS DIBAYAR",
+      "voText": "Hujan angin? Tetap jualan. Tenda bocor, pembeli nunggu.",
+      "sfx": "whoosh",
+      "visualPrompt": "Heavy tropical rain pouring at night over a blue plastic tarpaulin street food stall, water splashing on dark asphalt street, vendor standing in raincoat cooking while loyal customers wait under umbrellas. 2D semi-realistic comic graphic novel illustration style, gritty urban night atmosphere, warm amber streetlamp glow vs cool slate shadows, bold clean ink outlines, rich cel-shading, vertical 9:16 portrait composition, full-body or knee-up subject grounded firmly with feet/legs standing naturally on wet dark asphalt or tiled floor filling the bottom frame, NO fading fog at legs, NO floating torso, NO text overlays unless specified"
+    },
+    {
+      "shot": 8,
+      "longformScene": 26,
+      "segment": "BABAK 6: KESIMPULAN & CTA",
+      "voText": "Tapi lihat cashflow bersihnya. Sepuluh juta per bulan.",
+      "sfx": "cash",
+      "visualPrompt": "Raka, a 25-year-old Indonesian man with slightly messy black hair, thin round wire-rimmed glasses, wearing an unbuttoned dark grey plaid flannel shirt over a black t-shirt and dark chinos, standing grounded on a night street holding an open small notebook showing clean handwritten daily profit tally, warm golden streetlamp illuminating his confident expression. 2D semi-realistic comic graphic novel illustration style, gritty urban night atmosphere, warm amber streetlamp glow vs cool slate shadows, bold clean ink outlines, rich cel-shading, vertical 9:16 portrait composition, full-body or knee-up subject grounded firmly with feet/legs standing naturally on wet dark asphalt or tiled floor filling the bottom frame, NO fading fog at legs, NO floating torso, NO text overlays unless specified"
+    },
+    {
+      "shot": 9,
+      "longformScene": 27,
+      "segment": "BABAK 6: KESIMPULAN & CTA",
+      "voText": "Gaji kantoran UMR? Tiga juta. Habis buat kos dan makan.",
+      "sfx": "pop",
+      "visualPrompt": "Vertical shot of a weary Indonesian office worker in a crumpled white shirt sitting on the edge of a cramped boarding room bed, staring at an empty wallet and kos rent receipt on the tiled floor. 2D semi-realistic comic graphic novel illustration style, gritty urban night atmosphere, warm amber streetlamp glow vs cool slate shadows, bold clean ink outlines, rich cel-shading, vertical 9:16 portrait composition, full-body or knee-up subject grounded firmly with feet/legs standing naturally on wet dark asphalt or tiled floor filling the bottom frame, NO fading fog at legs, NO floating torso, NO text overlays unless specified"
+    },
+    {
+      "shot": 10,
+      "longformScene": 28,
+      "segment": "BABAK 6: KESIMPULAN & CTA",
+      "voText": "Bisnis rakyat bukan soal gengsi. Ini soal merdeka finansial.",
+      "sfx": "whoosh",
+      "visualPrompt": "Raka, a 25-year-old Indonesian man with slightly messy black hair, thin round wire-rimmed glasses, wearing an unbuttoned dark grey plaid flannel shirt over a black t-shirt and dark chinos, standing proudly on the sidewalk in front of a thriving busy street food cart with warm golden light and happy customers queued along the pavement. 2D semi-realistic comic graphic novel illustration style, gritty urban night atmosphere, warm amber streetlamp glow vs cool slate shadows, bold clean ink outlines, rich cel-shading, vertical 9:16 portrait composition, full-body or knee-up subject grounded firmly with feet/legs standing naturally on wet dark asphalt or tiled floor filling the bottom frame, NO fading fog at legs, NO floating torso, NO text overlays unless specified"
+    },
+    {
+      "shot": 11,
+      "longformScene": 29,
+      "segment": "BABAK 6: KESIMPULAN & CTA",
+      "voText": "Lo mau tetap gengsi, atau mulai hitung ulang?",
+      "sfx": "pop",
+      "visualPrompt": "Raka, a 25-year-old Indonesian man with slightly messy black hair, thin round wire-rimmed glasses, wearing an unbuttoned dark grey plaid flannel shirt over a black t-shirt and dark chinos, medium-full portrait standing firmly on dark city street pavement under dramatic amber backlight, leaning slightly forward toward camera with a challenging raised-eyebrow expression. 2D semi-realistic comic graphic novel illustration style, gritty urban night atmosphere, warm amber streetlamp glow vs cool slate shadows, bold clean ink outlines, rich cel-shading, vertical 9:16 portrait composition, full-body or knee-up subject grounded firmly with feet/legs standing naturally on wet dark asphalt or tiled floor filling the bottom frame, NO fading fog at legs, NO floating torso, NO text overlays unless specified"
+    },
+    {
+      "shot": 12,
+      "longformScene": 30,
+      "segment": "BABAK 6: KESIMPULAN & CTA",
+      "voText": "Komentar di bawah. Gua tunggu jawaban lo.",
+      "sfx": "none",
+      "visualPrompt": "Raka, a 25-year-old Indonesian man with slightly messy black hair, thin round wire-rimmed glasses, wearing an unbuttoned dark grey plaid flannel shirt over a black t-shirt and dark chinos, standing grounded on a lively night culinary street, giving a warm friendly point toward the camera as if inviting viewers to comment, glowing food carts in the background. 2D semi-realistic comic graphic novel illustration style, gritty urban night atmosphere, warm amber streetlamp glow vs cool slate shadows, bold clean ink outlines, rich cel-shading, vertical 9:16 portrait composition, full-body or knee-up subject grounded firmly with feet/legs standing naturally on wet dark asphalt or tiled floor filling the bottom frame, NO fading fog at legs, NO floating torso, NO text overlays unless specified"
+    }
+  ]
+}

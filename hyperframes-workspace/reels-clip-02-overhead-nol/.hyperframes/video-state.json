@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "historyId": "30de6d75-bcc2-4f1c-8127-7dce30d4728f",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/scene-16.jpg": {
+      "hash": "1f50275a69dc63661194dd9a2919ce2584172f761de82e35cd72500c800a1923",
+      "content": "/Users/beny/.cache/hyperframes/history/30de6d75-bcc2-4f1c-8127-7dce30d4728f/blobs/1f/1f50275a69dc63661194dd9a2919ce2584172f761de82e35cd72500c800a1923"
+    },
+    "assets/scene-17.jpg": {
+      "hash": "09d1da383962240b309ded37e2c084fe563b95ca575e3b0aa5ba2eb062f4c69e",
+      "content": "/Users/beny/.cache/hyperframes/history/30de6d75-bcc2-4f1c-8127-7dce30d4728f/blobs/09/09d1da383962240b309ded37e2c084fe563b95ca575e3b0aa5ba2eb062f4c69e"
+    },
+    "assets/scene-18.jpg": {
+      "hash": "8d55f6adcb8beb7901dd7fd9ba2821ff84b9298d1983c193e23b8b2a0ee3acb5",
+      "content": "/Users/beny/.cache/hyperframes/history/30de6d75-bcc2-4f1c-8127-7dce30d4728f/blobs/8d/8d55f6adcb8beb7901dd7fd9ba2821ff84b9298d1983c193e23b8b2a0ee3acb5"
+    },
+    "assets/scene-19.jpg": {
+      "hash": "dd638e187a54cea6b0aa3132d0860cd4e56bdbb143439e550aac72bcbba9f9b5",
+      "content": "/Users/beny/.cache/hyperframes/history/30de6d75-bcc2-4f1c-8127-7dce30d4728f/blobs/dd/dd638e187a54cea6b0aa3132d0860cd4e56bdbb143439e550aac72bcbba9f9b5"
+    },
+    "assets/scene-20.jpg": {
+      "hash": "679a0d094fd1876cb81a4fba1d134b090a19d9edd34ebce44ef99c1ad1a525a6",
+      "content": "/Users/beny/.cache/hyperframes/history/30de6d75-bcc2-4f1c-8127-7dce30d4728f/blobs/67/679a0d094fd1876cb81a4fba1d134b090a19d9edd34ebce44ef99c1ad1a525a6"
+    },
+    "assets/scene-21.jpg": {
+      "hash": "dd3c6b5f523fa33471ed06636988353c67ec3fcf3979d2342f4985e68be9fecf",
+      "content": "/Users/beny/.cache/hyperframes/history/30de6d75-bcc2-4f1c-8127-7dce30d4728f/blobs/dd/dd3c6b5f523fa33471ed06636988353c67ec3fcf3979d2342f4985e68be9fecf"
+    },
+    "assets/scene-23.jpg": {
+      "hash": "9afe7c8e83c2e711326617b52e3898154405b9bac83edf6a7c965d66bcb60a36",
+      "content": "/Users/beny/.cache/hyperframes/history/30de6d75-bcc2-4f1c-8127-7dce30d4728f/blobs/9a/9afe7c8e83c2e711326617b52e3898154405b9bac83edf6a7c965d66bcb60a36"
+    },
+    "assets/scene-24.jpg": {
+      "hash": "e53347a8cade33ca7e7127469e81d280a0046c6254fdbd75d183cb2a338243c6",
+      "content": "/Users/beny/.cache/hyperframes/history/30de6d75-bcc2-4f1c-8127-7dce30d4728f/blobs/e5/e53347a8cade33ca7e7127469e81d280a0046c6254fdbd75d183cb2a338243c6"
+    },
+    "assets/scene-25.jpg": {
+      "hash": "301e2e69c97ee88b6826d1b3e81c6ad4e203bc95d1973d1f82d8a9738e6c3b43",
+      "content": "/Users/beny/.cache/hyperframes/history/30de6d75-bcc2-4f1c-8127-7dce30d4728f/blobs/30/301e2e69c97ee88b6826d1b3e81c6ad4e203bc95d1973d1f82d8a9738e6c3b43"
+    },
+    "assets/scene-26.jpg": {
+      "hash": "81a5fd6f9366551498282a9f11f72b08d11c88a1acdb235b0fb0c2c5fd106016",
+      "content": "/Users/beny/.cache/hyperframes/history/30de6d75-bcc2-4f1c-8127-7dce30d4728f/blobs/81/81a5fd6f9366551498282a9f11f72b08d11c88a1acdb235b0fb0c2c5fd106016"
+    },
+    "index.html": {
+      "hash": "18d402730c39449c718c3a8092675d28c550990ca89c6cd93bad9b96125f1b84",
+      "content": "/Users/beny/.cache/hyperframes/history/30de6d75-bcc2-4f1c-8127-7dce30d4728f/blobs/18/18d402730c39449c718c3a8092675d28c550990ca89c6cd93bad9b96125f1b84"
+    },
+    "assets/scene-22.jpg": {
+      "hash": "23c6d167c522576a7de9ee2c8d242f395e53c1387d38c68c25c4c3e45115432d",
+      "content": "/Users/beny/.cache/hyperframes/history/30de6d75-bcc2-4f1c-8127-7dce30d4728f/blobs/23/23c6d167c522576a7de9ee2c8d242f395e53c1387d38c68c25c4c3e45115432d"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "250d20ba-ec8d-4a01-b1f1-0e21519188bb",
+      "completedAt": 1795688968282,
+      "output": "/Users/beny/Documents/Project-self/Content-automation/hyperframes-workspace/reels-clip-02-overhead-nol/raw-render.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

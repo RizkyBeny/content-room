@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "historyId": "02da6fdc-179c-4948-93b7-ef8ce574a98d",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/shot-01-hook-cicilan-0.jpg": {
+      "hash": "b70f2108240d894700c459eda40e4dba5f8616a9559a1c5fc2f74c471bbad34a",
+      "content": "/Users/beny/.cache/hyperframes/history/02da6fdc-179c-4948-93b7-ef8ce574a98d/blobs/b7/b70f2108240d894700c459eda40e4dba5f8616a9559a1c5fc2f74c471bbad34a"
+    },
+    "assets/shot-02-produk-3-juta.jpg": {
+      "hash": "85f167ad226b8a38645cd24f996cfdcd4049020a26d9e3db5db74c085eb108ca",
+      "content": "/Users/beny/.cache/hyperframes/history/02da6fdc-179c-4948-93b7-ef8ce574a98d/blobs/85/85f167ad226b8a38645cd24f996cfdcd4049020a26d9e3db5db74c085eb108ca"
+    },
+    "assets/shot-03-kalkulator-250rb.jpg": {
+      "hash": "a162d37a32282103d2de8d658a2acc03582486ec49c58bfc311fbb962f925f75",
+      "content": "/Users/beny/.cache/hyperframes/history/02da6fdc-179c-4948-93b7-ef8ce574a98d/blobs/a1/a162d37a32282103d2de8d658a2acc03582486ec49c58bfc311fbb962f925f75"
+    },
+    "assets/shot-04-sorot-biaya-layanan.jpg": {
+      "hash": "98f9c3c0779e311a716d64c64deb980bfec876ee689e45b3cace9b3bae09e9a9",
+      "content": "/Users/beny/.cache/hyperframes/history/02da6fdc-179c-4948-93b7-ef8ce574a98d/blobs/98/98f9c3c0779e311a716d64c64deb980bfec876ee689e45b3cace9b3bae09e9a9"
+    },
+    "assets/shot-05-total-3360rb.jpg": {
+      "hash": "e86b52c767ac5b90fedec3e42f5b56b498e55ebf44a9adcd9536099a4c04f2d8",
+      "content": "/Users/beny/.cache/hyperframes/history/02da6fdc-179c-4948-93b7-ef8ce574a98d/blobs/e8/e86b52c767ac5b90fedec3e42f5b56b498e55ebf44a9adcd9536099a4c04f2d8"
+    },
+    "assets/shot-06-checklist-1.jpg": {
+      "hash": "7f5edad7f1e934af082c8f408eb7c6eec3938848b40630d1c0add4b74ee294e8",
+      "content": "/Users/beny/.cache/hyperframes/history/02da6fdc-179c-4948-93b7-ef8ce574a98d/blobs/7f/7f5edad7f1e934af082c8f408eb7c6eec3938848b40630d1c0add4b74ee294e8"
+    },
+    "assets/shot-07-checklist-2.jpg": {
+      "hash": "525cb6f1e8f4405eb2514d0a6515516d120d7fa5b2be1281d55e78b81d581daa",
+      "content": "/Users/beny/.cache/hyperframes/history/02da6fdc-179c-4948-93b7-ef8ce574a98d/blobs/52/525cb6f1e8f4405eb2514d0a6515516d120d7fa5b2be1281d55e78b81d581daa"
+    },
+    "assets/shot-08-cta-save.jpg": {
+      "hash": "188a5d491025e4a94d1b01e67e7e028689356d875a2623f10d65552bf3f96ca9",
+      "content": "/Users/beny/.cache/hyperframes/history/02da6fdc-179c-4948-93b7-ef8ce574a98d/blobs/18/188a5d491025e4a94d1b01e67e7e028689356d875a2623f10d65552bf3f96ca9"
+    },
+    "assets/shot-09-cta-follow.jpg": {
+      "hash": "4b7f22bc52ecc36c12fe95f5e63e777630bcb2b44b26ec00d30ff9c6416519de",
+      "content": "/Users/beny/.cache/hyperframes/history/02da6fdc-179c-4948-93b7-ef8ce574a98d/blobs/4b/4b7f22bc52ecc36c12fe95f5e63e777630bcb2b44b26ec00d30ff9c6416519de"
+    },
+    "index.html": {
+      "hash": "36d8929c75962d37589ffb3beb6d0ee8d1dd33fc9548116487c421af8382f1d3",
+      "content": "/Users/beny/.cache/hyperframes/history/02da6fdc-179c-4948-93b7-ef8ce574a98d/blobs/36/36d8929c75962d37589ffb3beb6d0ee8d1dd33fc9548116487c421af8382f1d3"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "5dbbfe08-8098-4be2-a855-02ecb8b020f1",
+      "completedAt": 1795611697752,
+      "output": "/Users/beny/Documents/Project-self/Content-automation/hyperframes-workspace/cuan-chaos-cicilan-0-persen/raw-render.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

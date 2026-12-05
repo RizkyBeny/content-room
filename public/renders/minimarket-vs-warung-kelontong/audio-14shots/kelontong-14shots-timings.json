@@ -1,0 +1,1472 @@
+{
+  "projectId": "minimarket-vs-warung-kelontong",
+  "totalDuration": 68.15,
+  "shotTimings": [
+    {
+      "shot": 1,
+      "id": "shot-01",
+      "topic": "DILEMA RITEL MODERN",
+      "text": "Pernah mikir nggak? Di depan minimarket modern ber-AC megah...",
+      "imageFile": "rigid-01-minimarket-vs-kelontong-split.jpg",
+      "sourceImage": "public/renders/juragan-pov-shorts/keyframes/short2-beat01-minimarket-contrast.jpg",
+      "start": 0,
+      "end": 4.170958,
+      "duration": 4.170958
+    },
+    {
+      "shot": 2,
+      "id": "shot-02",
+      "topic": "WARUNG RAMAI PEMBELI",
+      "text": "...warung kelontong seberangnya justru tetap ramai dan nggak pernah sepi?",
+      "imageFile": "rigid-02-warung-ramai-motor-tetangga.jpg",
+      "sourceImage": "public/renders/juragan-pov-shorts/keyframes/short3-beat03-warung-glowing-beacon.jpg",
+      "start": 4.170958,
+      "end": 8.021916,
+      "duration": 3.850958
+    },
+    {
+      "shot": 3,
+      "id": "shot-03",
+      "topic": "SERBA JUMBO DI MINIMARKET",
+      "text": "Di minimarket, kita dipaksa beli kemasan besar atau volume jumbo...",
+      "imageFile": "rigid-03-minimarket-kemasan-jumbo.jpg",
+      "sourceImage": "public/renders/juragan-pov-shorts/keyframes/short1-beat03-survey-kiosk.jpg",
+      "start": 8.021916,
+      "end": 12.392873999999999,
+      "duration": 4.370958
+    },
+    {
+      "shot": 4,
+      "id": "shot-04",
+      "topic": "STRUK KASIR MEMBENGKAK",
+      "text": "...bikin struk belanjaan langsung membengkak padahal cuma butuh masak malam ini.",
+      "imageFile": "rigid-04-minimarket-telur-pack-kasir.jpg",
+      "sourceImage": "public/renders/juragan-pov-shorts/keyframes/short2-beat04-cigarette-pack-margin.jpg",
+      "start": 12.392873999999999,
+      "end": 17.323832,
+      "duration": 4.930958
+    },
+    {
+      "shot": 5,
+      "id": "shot-05",
+      "topic": "KEKUATAN NGECER WARGA",
+      "text": "Senjata pertama warung kelontong: kekuatan ngecer yang super fleksibel!",
+      "imageFile": "rigid-05-kelontong-bisa-ngecer-telur.jpg",
+      "sourceImage": "public/renders/juragan-pov-shorts/keyframes/short2-shot4-small-groceries.jpg",
+      "start": 17.323832,
+      "end": 22.603832,
+      "duration": 5.28
+    },
+    {
+      "shot": 6,
+      "id": "shot-06",
+      "topic": "KETENGAN & SACHET SERIBU",
+      "text": "Bisa beli telur dua butir, rokok ketengan, atau bumbu seribuan.",
+      "imageFile": "rigid-06-kelontong-sachet-ketengan.jpg",
+      "sourceImage": "public/renders/juragan-pov-shorts/keyframes/short2-shot3-loose-cigarette.jpg",
+      "start": 22.603832,
+      "end": 27.803832,
+      "duration": 5.2
+    },
+    {
+      "shot": 7,
+      "id": "shot-07",
+      "topic": "BUKU BON KAS KULTURAL",
+      "text": "Senjata kedua yang mustahil ditiru ritel modern: Buku Bon Kultural!",
+      "imageFile": "rigid-07-buku-kasbon-batik-close.jpg",
+      "sourceImage": "public/renders/juragan-pov-shorts/keyframes/short3-shot3-counting-cash.jpg",
+      "start": 27.803832,
+      "end": 33.763832,
+      "duration": 5.96
+    },
+    {
+      "shot": 8,
+      "id": "shot-08",
+      "topic": "SISTEM SALING PERCAYA",
+      "text": "Sistem utang saling percaya yang bikin belanja warga tetap muter.",
+      "imageFile": "rigid-08-kasbon-kepercayaan-warga.jpg",
+      "sourceImage": "public/renders/juragan-pov-shorts/keyframes/short3-beat04-hasan-shift-handshake.jpg",
+      "start": 33.763832,
+      "end": 37.85479,
+      "duration": 4.090958,
+      "hudCard": {
+        "title": "BUKU BON KAS KULTURAL",
+        "items": [
+          {
+            "label": "Telur 2 butir + Royco (Bu Joko)",
+            "value": "Rp 6.000"
+          },
+          {
+            "label": "Beras 1 Liter (Pak RT)",
+            "value": "Rp 14.000"
+          },
+          {
+            "label": "Rokok Ketengan 3 btg (Dimas)",
+            "value": "Rp 9.000"
+          },
+          {
+            "label": "TOTAL KASBON MINGGUAN",
+            "value": "Rp 185.000",
+            "isBold": true
+          }
+        ]
+      }
+    },
+    {
+      "shot": 9,
+      "id": "shot-09",
+      "topic": "BIAYA OVERHEAD RAKSASA",
+      "text": "Belum lagi operasional. Minimarket nanggung beban AC dingin 24 jam...",
+      "imageFile": "rigid-09-minimarket-ac-dingin-overhead.jpg",
+      "sourceImage": "public/renders/juragan-pov-shorts/keyframes/short3-beat01-minimarket-lights-off.jpg",
+      "start": 37.85479,
+      "end": 43.425748,
+      "duration": 5.570958
+    },
+    {
+      "shot": 10,
+      "id": "shot-10",
+      "topic": "SEWA RUKO & GAJI KARYAWAN",
+      "text": "...sewa ruko ratusan juta, plus beban gaji karyawan shift berjenjang.",
+      "imageFile": "rigid-10-minimarket-beban-karyawan-sewa.jpg",
+      "sourceImage": "public/renders/juragan-pov-shorts/keyframes/short3-shot1-indomaret-closed.jpg",
+      "start": 43.425748,
+      "end": 48.236706,
+      "duration": 4.810958
+    },
+    {
+      "shot": 11,
+      "id": "shot-11",
+      "topic": "RUKO SENDIRI BEBAS SEWA",
+      "text": "Warung kelontong? Ruko sendiri bebas sewa, dikelola mandiri bareng keluarga...",
+      "imageFile": "rigid-11-kelontong-keluarga-teras-rumah.jpg",
+      "sourceImage": "public/renders/juragan-pov-shorts/keyframes/short1-shot2-kiosk-renovation.jpg",
+      "start": 48.236706,
+      "end": 53.207664,
+      "duration": 4.970958
+    },
+    {
+      "shot": 12,
+      "id": "shot-12",
+      "topic": "10 LANGKAH BEBAS PARKIR",
+      "text": "...cuma sepuluh langkah sandal jepit tanpa biaya parkir dua ribu perak!",
+      "imageFile": "rigid-12-sandal-jepit-bebas-parkir.jpg",
+      "sourceImage": "public/renders/juragan-pov-shorts/keyframes/short2-shot2-cak-rasyid.jpg",
+      "start": 53.207664,
+      "end": 57.938622,
+      "duration": 4.730958
+    },
+    {
+      "shot": 13,
+      "id": "shot-13",
+      "topic": "KENYAMANAN VS RELASI",
+      "text": "Ritel modern emang jualan kenyamanan dingin dan gengsi sesaat...",
+      "imageFile": "rigid-13-kontras-gengsi-vs-relasi.jpg",
+      "sourceImage": "public/renders/juragan-pov-shorts/keyframes/short1-beat07-sembako-shelves.jpg",
+      "start": 57.938622,
+      "end": 62.06958,
+      "duration": 4.130958
+    },
+    {
+      "shot": 14,
+      "id": "shot-14",
+      "topic": "CUAN AKAR RUMPUT",
+      "text": "...tapi warung kelontong jualan relasi sosial dan kebutuhan nyata warga!",
+      "imageFile": "rigid-14-juragan-pov-senja-cuan.jpg",
+      "sourceImage": "public/renders/juragan-pov-shorts/keyframes/short3-shot4-success-smile.jpg",
+      "start": 62.06958,
+      "end": 68.14958,
+      "duration": 6.08
+    }
+  ],
+  "phrases": [
+    {
+      "id": 0,
+      "start": 0,
+      "end": 0.765,
+      "text": "Pernah mikir",
+      "words": [
+        {
+          "word": "Pernah",
+          "start": 0,
+          "end": 0.417
+        },
+        {
+          "word": "mikir",
+          "start": 0.417,
+          "end": 0.765
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 0.765,
+      "end": 1.39,
+      "text": "nggak?",
+      "words": [
+        {
+          "word": "nggak?",
+          "start": 0.765,
+          "end": 1.39
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 1.39,
+      "end": 1.877,
+      "text": "Di depan",
+      "words": [
+        {
+          "word": "Di",
+          "start": 1.39,
+          "end": 1.529
+        },
+        {
+          "word": "depan",
+          "start": 1.529,
+          "end": 1.877
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 1.877,
+      "end": 2.989,
+      "text": "minimarket modern",
+      "words": [
+        {
+          "word": "minimarket",
+          "start": 1.877,
+          "end": 2.572
+        },
+        {
+          "word": "modern",
+          "start": 2.572,
+          "end": 2.989
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 2.989,
+      "end": 4.171,
+      "text": "ber-AC megah...",
+      "words": [
+        {
+          "word": "ber-AC",
+          "start": 2.989,
+          "end": 3.406
+        },
+        {
+          "word": "megah...",
+          "start": 3.406,
+          "end": 4.171
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 4.171,
+      "end": 5.326,
+      "text": "...warung kelontong",
+      "words": [
+        {
+          "word": "...warung",
+          "start": 4.171,
+          "end": 4.831
+        },
+        {
+          "word": "kelontong",
+          "start": 4.831,
+          "end": 5.326
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 5.326,
+      "end": 6.261,
+      "text": "seberangnya justru",
+      "words": [
+        {
+          "word": "seberangnya",
+          "start": 5.326,
+          "end": 5.931
+        },
+        {
+          "word": "justru",
+          "start": 5.931,
+          "end": 6.261
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 6.261,
+      "end": 6.812,
+      "text": "tetap ramai",
+      "words": [
+        {
+          "word": "tetap",
+          "start": 6.261,
+          "end": 6.537
+        },
+        {
+          "word": "ramai",
+          "start": 6.537,
+          "end": 6.812
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 6.812,
+      "end": 7.252,
+      "text": "dan nggak",
+      "words": [
+        {
+          "word": "dan",
+          "start": 6.812,
+          "end": 6.977
+        },
+        {
+          "word": "nggak",
+          "start": 6.977,
+          "end": 7.252
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 7.252,
+      "end": 8.022,
+      "text": "pernah sepi?",
+      "words": [
+        {
+          "word": "pernah",
+          "start": 7.252,
+          "end": 7.582
+        },
+        {
+          "word": "sepi?",
+          "start": 7.582,
+          "end": 8.022
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 8.022,
+      "end": 9.115,
+      "text": "Di minimarket,",
+      "words": [
+        {
+          "word": "Di",
+          "start": 8.022,
+          "end": 8.159
+        },
+        {
+          "word": "minimarket,",
+          "start": 8.159,
+          "end": 9.115
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 9.115,
+      "end": 9.866,
+      "text": "kita dipaksa",
+      "words": [
+        {
+          "word": "kita",
+          "start": 9.115,
+          "end": 9.388
+        },
+        {
+          "word": "dipaksa",
+          "start": 9.388,
+          "end": 9.866
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 9.866,
+      "end": 10.617,
+      "text": "beli kemasan",
+      "words": [
+        {
+          "word": "beli",
+          "start": 9.866,
+          "end": 10.139
+        },
+        {
+          "word": "kemasan",
+          "start": 10.139,
+          "end": 10.617
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 10.617,
+      "end": 11.232,
+      "text": "besar atau",
+      "words": [
+        {
+          "word": "besar",
+          "start": 10.617,
+          "end": 10.959
+        },
+        {
+          "word": "atau",
+          "start": 10.959,
+          "end": 11.232
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 11.232,
+      "end": 12.393,
+      "text": "volume jumbo...",
+      "words": [
+        {
+          "word": "volume",
+          "start": 11.232,
+          "end": 11.642
+        },
+        {
+          "word": "jumbo...",
+          "start": 11.642,
+          "end": 12.393
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 12.393,
+      "end": 13.431,
+      "text": "...bikin struk",
+      "words": [
+        {
+          "word": "...bikin",
+          "start": 12.393,
+          "end": 13.107
+        },
+        {
+          "word": "struk",
+          "start": 13.107,
+          "end": 13.431
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 13.431,
+      "end": 14.534,
+      "text": "belanjaan langsung",
+      "words": [
+        {
+          "word": "belanjaan",
+          "start": 13.431,
+          "end": 14.015
+        },
+        {
+          "word": "langsung",
+          "start": 14.015,
+          "end": 14.534
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 14.534,
+      "end": 15.637,
+      "text": "membengkak padahal",
+      "words": [
+        {
+          "word": "membengkak",
+          "start": 14.534,
+          "end": 15.183
+        },
+        {
+          "word": "padahal",
+          "start": 15.183,
+          "end": 15.637
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 15.637,
+      "end": 16.221,
+      "text": "cuma butuh",
+      "words": [
+        {
+          "word": "cuma",
+          "start": 15.637,
+          "end": 15.896
+        },
+        {
+          "word": "butuh",
+          "start": 15.896,
+          "end": 16.221
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 16.221,
+      "end": 16.87,
+      "text": "masak malam",
+      "words": [
+        {
+          "word": "masak",
+          "start": 16.221,
+          "end": 16.545
+        },
+        {
+          "word": "malam",
+          "start": 16.545,
+          "end": 16.87
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 16.87,
+      "end": 17.324,
+      "text": "ini.",
+      "words": [
+        {
+          "word": "ini.",
+          "start": 16.87,
+          "end": 17.324
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 17.324,
+      "end": 18.444,
+      "text": "Senjata pertama",
+      "words": [
+        {
+          "word": "Senjata",
+          "start": 17.324,
+          "end": 17.884
+        },
+        {
+          "word": "pertama",
+          "start": 17.884,
+          "end": 18.444
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 18.444,
+      "end": 19.724,
+      "text": "warung kelontong:",
+      "words": [
+        {
+          "word": "warung",
+          "start": 18.444,
+          "end": 18.924
+        },
+        {
+          "word": "kelontong:",
+          "start": 18.924,
+          "end": 19.724
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "start": 19.724,
+      "end": 20.844,
+      "text": "kekuatan ngecer",
+      "words": [
+        {
+          "word": "kekuatan",
+          "start": 19.724,
+          "end": 20.364
+        },
+        {
+          "word": "ngecer",
+          "start": 20.364,
+          "end": 20.844
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "start": 20.844,
+      "end": 21.564,
+      "text": "yang super",
+      "words": [
+        {
+          "word": "yang",
+          "start": 20.844,
+          "end": 21.164
+        },
+        {
+          "word": "super",
+          "start": 21.164,
+          "end": 21.564
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "start": 21.564,
+      "end": 22.604,
+      "text": "fleksibel!",
+      "words": [
+        {
+          "word": "fleksibel!",
+          "start": 21.564,
+          "end": 22.604
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "start": 22.604,
+      "end": 23.264,
+      "text": "Bisa beli",
+      "words": [
+        {
+          "word": "Bisa",
+          "start": 22.604,
+          "end": 22.934
+        },
+        {
+          "word": "beli",
+          "start": 22.934,
+          "end": 23.264
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "start": 23.264,
+      "end": 23.924,
+      "text": "telur dua",
+      "words": [
+        {
+          "word": "telur",
+          "start": 23.264,
+          "end": 23.677
+        },
+        {
+          "word": "dua",
+          "start": 23.677,
+          "end": 23.924
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "start": 23.924,
+      "end": 24.667,
+      "text": "butir,",
+      "words": [
+        {
+          "word": "butir,",
+          "start": 23.924,
+          "end": 24.667
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "start": 24.667,
+      "end": 26.07,
+      "text": "rokok ketengan,",
+      "words": [
+        {
+          "word": "rokok",
+          "start": 24.667,
+          "end": 25.08
+        },
+        {
+          "word": "ketengan,",
+          "start": 25.08,
+          "end": 26.07
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "start": 26.07,
+      "end": 26.813,
+      "text": "atau bumbu",
+      "words": [
+        {
+          "word": "atau",
+          "start": 26.07,
+          "end": 26.401
+        },
+        {
+          "word": "bumbu",
+          "start": 26.401,
+          "end": 26.813
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "start": 26.813,
+      "end": 27.804,
+      "text": "seribuan.",
+      "words": [
+        {
+          "word": "seribuan.",
+          "start": 26.813,
+          "end": 27.804
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "start": 27.804,
+      "end": 28.976,
+      "text": "Senjata kedua",
+      "words": [
+        {
+          "word": "Senjata",
+          "start": 27.804,
+          "end": 28.488
+        },
+        {
+          "word": "kedua",
+          "start": 28.488,
+          "end": 28.976
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "start": 28.976,
+      "end": 30.149,
+      "text": "yang mustahil",
+      "words": [
+        {
+          "word": "yang",
+          "start": 28.976,
+          "end": 29.367
+        },
+        {
+          "word": "mustahil",
+          "start": 29.367,
+          "end": 30.149
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "start": 30.149,
+      "end": 31.224,
+      "text": "ditiru ritel",
+      "words": [
+        {
+          "word": "ditiru",
+          "start": 30.149,
+          "end": 30.735
+        },
+        {
+          "word": "ritel",
+          "start": 30.735,
+          "end": 31.224
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "start": 31.224,
+      "end": 32.298,
+      "text": "modern: Buku",
+      "words": [
+        {
+          "word": "modern:",
+          "start": 31.224,
+          "end": 31.907
+        },
+        {
+          "word": "Buku",
+          "start": 31.907,
+          "end": 32.298
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "start": 32.298,
+      "end": 33.764,
+      "text": "Bon Kultural!",
+      "words": [
+        {
+          "word": "Bon",
+          "start": 32.298,
+          "end": 32.591
+        },
+        {
+          "word": "Kultural!",
+          "start": 32.591,
+          "end": 33.764
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "start": 33.764,
+      "end": 34.527,
+      "text": "Sistem utang",
+      "words": [
+        {
+          "word": "Sistem",
+          "start": 33.764,
+          "end": 34.18
+        },
+        {
+          "word": "utang",
+          "start": 34.18,
+          "end": 34.527
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "start": 34.527,
+      "end": 35.428,
+      "text": "saling percaya",
+      "words": [
+        {
+          "word": "saling",
+          "start": 34.527,
+          "end": 34.943
+        },
+        {
+          "word": "percaya",
+          "start": 34.943,
+          "end": 35.428
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "start": 35.428,
+      "end": 36.052,
+      "text": "yang bikin",
+      "words": [
+        {
+          "word": "yang",
+          "start": 35.428,
+          "end": 35.705
+        },
+        {
+          "word": "bikin",
+          "start": 35.705,
+          "end": 36.052
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "start": 36.052,
+      "end": 36.884,
+      "text": "belanja warga",
+      "words": [
+        {
+          "word": "belanja",
+          "start": 36.052,
+          "end": 36.537
+        },
+        {
+          "word": "warga",
+          "start": 36.537,
+          "end": 36.884
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "start": 36.884,
+      "end": 37.855,
+      "text": "tetap muter.",
+      "words": [
+        {
+          "word": "tetap",
+          "start": 36.884,
+          "end": 37.231
+        },
+        {
+          "word": "muter.",
+          "start": 37.231,
+          "end": 37.855
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "start": 37.855,
+      "end": 38.614,
+      "text": "Belum lagi",
+      "words": [
+        {
+          "word": "Belum",
+          "start": 37.855,
+          "end": 38.277
+        },
+        {
+          "word": "lagi",
+          "start": 38.277,
+          "end": 38.614
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "start": 38.614,
+      "end": 39.881,
+      "text": "operasional.",
+      "words": [
+        {
+          "word": "operasional.",
+          "start": 38.614,
+          "end": 39.881
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "start": 39.881,
+      "end": 41.4,
+      "text": "Minimarket nanggung",
+      "words": [
+        {
+          "word": "Minimarket",
+          "start": 39.881,
+          "end": 40.725
+        },
+        {
+          "word": "nanggung",
+          "start": 40.725,
+          "end": 41.4
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "start": 41.4,
+      "end": 41.991,
+      "text": "beban AC",
+      "words": [
+        {
+          "word": "beban",
+          "start": 41.4,
+          "end": 41.822
+        },
+        {
+          "word": "AC",
+          "start": 41.822,
+          "end": 41.991
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "start": 41.991,
+      "end": 42.666,
+      "text": "dingin 24",
+      "words": [
+        {
+          "word": "dingin",
+          "start": 41.991,
+          "end": 42.497
+        },
+        {
+          "word": "24",
+          "start": 42.497,
+          "end": 42.666
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "start": 42.666,
+      "end": 43.426,
+      "text": "jam...",
+      "words": [
+        {
+          "word": "jam...",
+          "start": 42.666,
+          "end": 43.426
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "start": 43.426,
+      "end": 44.402,
+      "text": "...sewa ruko",
+      "words": [
+        {
+          "word": "...sewa",
+          "start": 43.426,
+          "end": 44.123
+        },
+        {
+          "word": "ruko",
+          "start": 44.123,
+          "end": 44.402
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "start": 44.402,
+      "end": 45.448,
+      "text": "ratusan juta,",
+      "words": [
+        {
+          "word": "ratusan",
+          "start": 44.402,
+          "end": 44.89
+        },
+        {
+          "word": "juta,",
+          "start": 44.89,
+          "end": 45.448
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "start": 45.448,
+      "end": 46.075,
+      "text": "plus beban",
+      "words": [
+        {
+          "word": "plus",
+          "start": 45.448,
+          "end": 45.727
+        },
+        {
+          "word": "beban",
+          "start": 45.727,
+          "end": 46.075
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "start": 46.075,
+      "end": 46.912,
+      "text": "gaji karyawan",
+      "words": [
+        {
+          "word": "gaji",
+          "start": 46.075,
+          "end": 46.354
+        },
+        {
+          "word": "karyawan",
+          "start": 46.354,
+          "end": 46.912
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "start": 46.912,
+      "end": 48.237,
+      "text": "shift berjenjang.",
+      "words": [
+        {
+          "word": "shift",
+          "start": 46.912,
+          "end": 47.261
+        },
+        {
+          "word": "berjenjang.",
+          "start": 47.261,
+          "end": 48.237
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "start": 48.237,
+      "end": 49.448,
+      "text": "Warung kelontong?",
+      "words": [
+        {
+          "word": "Warung",
+          "start": 48.237,
+          "end": 48.619
+        },
+        {
+          "word": "kelontong?",
+          "start": 48.619,
+          "end": 49.448
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "start": 49.448,
+      "end": 50.149,
+      "text": "Ruko sendiri",
+      "words": [
+        {
+          "word": "Ruko",
+          "start": 49.448,
+          "end": 49.703
+        },
+        {
+          "word": "sendiri",
+          "start": 49.703,
+          "end": 50.149
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "start": 50.149,
+      "end": 50.977,
+      "text": "bebas sewa,",
+      "words": [
+        {
+          "word": "bebas",
+          "start": 50.149,
+          "end": 50.467
+        },
+        {
+          "word": "sewa,",
+          "start": 50.467,
+          "end": 50.977
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "start": 50.977,
+      "end": 51.933,
+      "text": "dikelola mandiri",
+      "words": [
+        {
+          "word": "dikelola",
+          "start": 50.977,
+          "end": 51.487
+        },
+        {
+          "word": "mandiri",
+          "start": 51.487,
+          "end": 51.933
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "start": 51.933,
+      "end": 53.208,
+      "text": "bareng keluarga...",
+      "words": [
+        {
+          "word": "bareng",
+          "start": 51.933,
+          "end": 52.315
+        },
+        {
+          "word": "keluarga...",
+          "start": 52.315,
+          "end": 53.208
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "start": 53.208,
+      "end": 54.408,
+      "text": "...cuma sepuluh",
+      "words": [
+        {
+          "word": "...cuma",
+          "start": 53.208,
+          "end": 53.914
+        },
+        {
+          "word": "sepuluh",
+          "start": 53.914,
+          "end": 54.408
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "start": 54.408,
+      "end": 55.326,
+      "text": "langkah sandal",
+      "words": [
+        {
+          "word": "langkah",
+          "start": 54.408,
+          "end": 54.902
+        },
+        {
+          "word": "sandal",
+          "start": 54.902,
+          "end": 55.326
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "start": 55.326,
+      "end": 56.032,
+      "text": "jepit tanpa",
+      "words": [
+        {
+          "word": "jepit",
+          "start": 55.326,
+          "end": 55.679
+        },
+        {
+          "word": "tanpa",
+          "start": 55.679,
+          "end": 56.032
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "start": 56.032,
+      "end": 56.809,
+      "text": "biaya parkir",
+      "words": [
+        {
+          "word": "biaya",
+          "start": 56.032,
+          "end": 56.385
+        },
+        {
+          "word": "parkir",
+          "start": 56.385,
+          "end": 56.809
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "start": 56.809,
+      "end": 57.303,
+      "text": "dua ribu",
+      "words": [
+        {
+          "word": "dua",
+          "start": 56.809,
+          "end": 57.021
+        },
+        {
+          "word": "ribu",
+          "start": 57.021,
+          "end": 57.303
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "start": 57.303,
+      "end": 57.939,
+      "text": "perak!",
+      "words": [
+        {
+          "word": "perak!",
+          "start": 57.303,
+          "end": 57.939
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "start": 57.939,
+      "end": 58.709,
+      "text": "Ritel modern",
+      "words": [
+        {
+          "word": "Ritel",
+          "start": 57.939,
+          "end": 58.289
+        },
+        {
+          "word": "modern",
+          "start": 58.289,
+          "end": 58.709
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "start": 58.709,
+      "end": 59.479,
+      "text": "emang jualan",
+      "words": [
+        {
+          "word": "emang",
+          "start": 58.709,
+          "end": 59.059
+        },
+        {
+          "word": "jualan",
+          "start": 59.059,
+          "end": 59.479
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "start": 59.479,
+      "end": 60.599,
+      "text": "kenyamanan dingin",
+      "words": [
+        {
+          "word": "kenyamanan",
+          "start": 59.479,
+          "end": 60.179
+        },
+        {
+          "word": "dingin",
+          "start": 60.179,
+          "end": 60.599
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "start": 60.599,
+      "end": 61.229,
+      "text": "dan gengsi",
+      "words": [
+        {
+          "word": "dan",
+          "start": 60.599,
+          "end": 60.809
+        },
+        {
+          "word": "gengsi",
+          "start": 60.809,
+          "end": 61.229
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "start": 61.229,
+      "end": 62.07,
+      "text": "sesaat...",
+      "words": [
+        {
+          "word": "sesaat...",
+          "start": 61.229,
+          "end": 62.07
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "start": 62.07,
+      "end": 63.479,
+      "text": "...tapi warung",
+      "words": [
+        {
+          "word": "...tapi",
+          "start": 62.07,
+          "end": 62.951
+        },
+        {
+          "word": "warung",
+          "start": 62.951,
+          "end": 63.479
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "start": 63.479,
+      "end": 64.801,
+      "text": "kelontong jualan",
+      "words": [
+        {
+          "word": "kelontong",
+          "start": 63.479,
+          "end": 64.272
+        },
+        {
+          "word": "jualan",
+          "start": 64.272,
+          "end": 64.801
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "start": 64.801,
+      "end": 65.859,
+      "text": "relasi sosial",
+      "words": [
+        {
+          "word": "relasi",
+          "start": 64.801,
+          "end": 65.33
+        },
+        {
+          "word": "sosial",
+          "start": 65.33,
+          "end": 65.859
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "start": 65.859,
+      "end": 66.916,
+      "text": "dan kebutuhan",
+      "words": [
+        {
+          "word": "dan",
+          "start": 65.859,
+          "end": 66.123
+        },
+        {
+          "word": "kebutuhan",
+          "start": 66.123,
+          "end": 66.916
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "start": 66.916,
+      "end": 68.15,
+      "text": "nyata warga!",
+      "words": [
+        {
+          "word": "nyata",
+          "start": 66.916,
+          "end": 67.357
+        },
+        {
+          "word": "warga!",
+          "start": 67.357,
+          "end": 68.15
+        }
+      ]
+    }
+  ],
+  "audioFile": "kelontong-14shots-master-audio.mp3"
+}

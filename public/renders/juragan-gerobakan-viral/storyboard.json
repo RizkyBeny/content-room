@@ -1,0 +1,328 @@
+{
+  "projectId": "juragan-gerobakan-viral",
+  "title": "Gerobak Kaki Lima Ternyata Lebih Kaya Dari Gaji Lo? Ini Faktanya!",
+  "winnerHook": {
+    "id": 3,
+    "archetype": "Pengakuan Pribadi",
+    "hookText": "Dulu gue gengsi. Lo pasti juga. Lihat tukang nasi goreng. Tapi dia bisa beli mobil. Lo? Masih cicil motor. Ini bukan mitos. Ini nyata.",
+    "scores": {
+      "scrollStop": 24,
+      "cognitiveGap": 25,
+      "visualPunch": 22,
+      "commentTrigger": 24
+    },
+    "totalScore": 95,
+    "reason": "Menggunakan 'gue' dan 'lo' menciptakan kedekatan. Pengakuan gengsi memicu empati dan komentar. Skor tertinggi karena kombinasi kontras sosial dan pengakuan personal."
+  },
+  "allHookCandidates": [
+    {
+      "id": 1,
+      "archetype": "Kontras Visual Ekstrem",
+      "hookText": "Jam 6 sore. Lo pulang. Capek. Gaji UMR. Di depan gang, tukang gorengan. Antrean panjang. Dia pegang uang tebal. Lo cuma bisa lihat. Kenapa?",
+      "scores": {
+        "scrollStop": 22,
+        "cognitiveGap": 23,
+        "visualPunch": 24,
+        "commentTrigger": 21
+      },
+      "totalScore": 90,
+      "reason": "Adegan sensorik konkret (jam pulang, antrean gorengan) langsung memicu kontras sosial. Rasa iri dan penasaran membuat penonton bertahan."
+    },
+    {
+      "id": 2,
+      "archetype": "Pertanyaan Menggugat",
+      "hookText": "Lo kerja 8 jam. Dapat gaji. Tukang martabak 3 jam. Dapat lebih. Kok bisa? Jangan salah. Dia punya rahasia. Lo nggak.",
+      "scores": {
+        "scrollStop": 21,
+        "cognitiveGap": 24,
+        "visualPunch": 20,
+        "commentTrigger": 22
+      },
+      "totalScore": 87,
+      "reason": "Pertanyaan retoris memancing emosi dan perdebatan. Kalimat pendek menciptakan ritme cepat dan rasa penasaran."
+    },
+    {
+      "id": 3,
+      "archetype": "Pengakuan Pribadi",
+      "hookText": "Dulu gue gengsi. Lo pasti juga. Lihat tukang nasi goreng. Tapi dia bisa beli mobil. Lo? Masih cicil motor. Ini bukan mitos. Ini nyata.",
+      "scores": {
+        "scrollStop": 24,
+        "cognitiveGap": 25,
+        "visualPunch": 22,
+        "commentTrigger": 24
+      },
+      "totalScore": 95,
+      "reason": "Menggunakan 'gue' dan 'lo' menciptakan kedekatan. Pengakuan gengsi memicu empati dan komentar. Skor tertinggi karena kombinasi kontras sosial dan pengakuan personal."
+    },
+    {
+      "id": 4,
+      "archetype": "Statistik Mengejutkan",
+      "hookText": "Omzet gerobak lo? 30 juta. Gaji lo? 5 juta. Lo kerja kantoran. Dia kaki lima. Tapi dia lebih kaya. Kenapa?",
+      "scores": {
+        "scrollStop": 23,
+        "cognitiveGap": 22,
+        "visualPunch": 21,
+        "commentTrigger": 23
+      },
+      "totalScore": 89,
+      "reason": "Angka konkret langsung menohok. Perbandingan tajam memicu rasa tidak percaya dan keinginan untuk membuktikan."
+    },
+    {
+      "id": 5,
+      "archetype": "Dilema Moral",
+      "hookText": "Lo kuliah 4 tahun. Kerja 9 jam. Gaji 6 juta. Tukang gorengan? Lulus SD. Omzet 20 juta. Lo salah jurusan? Atau dia lebih pintar?",
+      "scores": {
+        "scrollStop": 22,
+        "cognitiveGap": 24,
+        "visualPunch": 20,
+        "commentTrigger": 25
+      },
+      "totalScore": 91,
+      "reason": "Menyentuh isu pendidikan dan kesuksesan. Memicu perdebatan sengit di komentar. Skor commentTrigger tertinggi."
+    }
+  ],
+  "characterAnchor": "Raka, a relatable 28-year-old Indonesian man with messy black hair, round glasses, wearing a dark casual t-shirt and unbuttoned flannel overshirt",
+  "totalScenes": 30,
+  "scenes": [
+    {
+      "scene": 1,
+      "act": "Hook Staccato",
+      "voText": "Dulu gue gengsi. Lo pasti juga. Lihat tukang nasi goreng. Tapi dia bisa beli mobil. Lo? Masih cicil motor. Ini bukan mitos. Ini nyata.",
+      "visualPrompt": "Vibrant 16:9 widescreen illustrated editorial slice-of-life, graphic novel urban realism, warm amber and charcoal lighting. Raka, a relatable 28-year-old Indonesian man with messy black hair, round glasses, wearing a dark casual t-shirt and unbuttoned flannel overshirt, stands on a busy Jakarta street at 7 PM, looking exhausted after work, while a nearby 'nasi goreng' cart has a long queue of customers. The contrast between Raka's tired posture and the lively cart is clear.",
+      "sfx": "whoosh",
+      "motion": "zoom_in"
+    },
+    {
+      "scene": 2,
+      "act": "Hook Staccato",
+      "voText": "Lo pulang kerja, badan lelah, dompet tipis. Tapi lihat gerobak martabak itu. Antriannya panjang. Sampai jam 9 malam.",
+      "visualPrompt": "Vibrant 16:9 widescreen illustrated editorial slice-of-life, graphic novel urban realism, warm amber and charcoal lighting. Raka, a relatable 28-year-old Indonesian man with messy black hair, round glasses, wearing a dark casual t-shirt and unbuttoned flannel overshirt, walks past a 'martabak' cart with a long line of customers. He glances at them with a mix of curiosity and envy. The cart's bright lights contrast with the dark street.",
+      "sfx": "none",
+      "motion": "pan_right"
+    },
+    {
+      "scene": 3,
+      "act": "Hook Staccato",
+      "voText": "Gue pernah mikir, ah paling untungnya receh. Ternyata gue salah besar. Angkanya bikin mata lo melek.",
+      "visualPrompt": "Vibrant 16:9 widescreen illustrated editorial slice-of-life, graphic novel urban realism, warm amber and charcoal lighting. Raka, a relatable 28-year-old Indonesian man with messy black hair, round glasses, wearing a dark casual t-shirt and unbuttoned flannel overshirt, sits on a motorcycle, counting coins with a shocked expression. In the background, a 'nasi goreng' cart owner is seen smiling while flipping fried rice.",
+      "sfx": "pop",
+      "motion": "zoom_out"
+    },
+    {
+      "scene": 4,
+      "act": "Hook Staccato",
+      "voText": "Ini bukan cerita bohong. Ini fakta di lapangan. Tukang kaki lima bisa lebih kaya dari lo yang kerja kantoran.",
+      "visualPrompt": "Vibrant 16:9 widescreen illustrated editorial slice-of-life, graphic novel urban realism, warm amber and charcoal lighting. Raka, a relatable 28-year-old Indonesian man with messy black hair, round glasses, wearing a dark casual t-shirt and unbuttoned flannel overshirt, stands in front of a 'nasi goreng' cart, looking at the owner who is counting a thick stack of cash. Raka's eyes widen in disbelief.",
+      "sfx": "cash",
+      "motion": "zoom_in"
+    },
+    {
+      "scene": 5,
+      "act": "Objection Handling",
+      "voText": "Tapi lo pasti mikir, ah itu kan cuma jualan pinggir jalan. Paling untungnya receh. Gue juga dulu mikir gitu.",
+      "visualPrompt": "Vibrant 16:9 widescreen illustrated editorial slice-of-life, graphic novel urban realism, warm amber and charcoal lighting. Raka, a relatable 28-year-old Indonesian man with messy black hair, round glasses, wearing a dark casual t-shirt and unbuttoned flannel overshirt, stands with a skeptical expression, arms crossed, in front of a small 'martabak' cart. The cart looks modest, with a few customers.",
+      "sfx": "none",
+      "motion": "pan_left"
+    },
+    {
+      "scene": 6,
+      "act": "Objection Handling",
+      "voText": "Tapi coba hitung. Satu gerobak nasi goreng bisa jual 50 porsi per malam. Harga Rp 15.000. Itu Rp 750.000 per hari.",
+      "visualPrompt": "Vibrant 16:9 widescreen illustrated editorial slice-of-life, graphic novel urban realism, warm amber and charcoal lighting. Raka, a relatable 28-year-old Indonesian man with messy black hair, round glasses, wearing a dark casual t-shirt and unbuttoned flannel overshirt, stands next to a 'nasi goreng' cart, holding a notepad and pen, calculating. The cart owner is busy cooking, and a small queue is forming. Raka's expression shifts from skepticism to surprise.",
+      "sfx": "cash",
+      "motion": "zoom_out"
+    },
+    {
+      "scene": 7,
+      "act": "Objection Handling",
+      "voText": "Dalam sebulan, 25 hari kerja, omzetnya bisa Rp 18.750.000. Itu belum dipotong modal. Masih kaget?",
+      "visualPrompt": "Vibrant 16:9 widescreen illustrated editorial slice-of-life, graphic novel urban realism, warm amber and charcoal lighting. Raka, a relatable 28-year-old Indonesian man with messy black hair, round glasses, wearing a dark casual t-shirt and unbuttoned flannel overshirt, sits on a bench, staring at his phone calculator with wide eyes. In the background, the 'nasi goreng' cart is still busy.",
+      "sfx": "cash",
+      "motion": "zoom_in"
+    },
+    {
+      "scene": 8,
+      "act": "Objection Handling",
+      "voText": "Bandingkan dengan gaji lo. UMR Jakarta 2024 sekitar Rp 5 juta. Itu pun dipotong pajak, transport, makan siang.",
+      "visualPrompt": "Vibrant 16:9 widescreen illustrated editorial slice-of-life, graphic novel urban realism, warm amber and charcoal lighting. Raka, a relatable 28-year-old Indonesian man with messy black hair, round glasses, wearing a dark casual t-shirt and unbuttoned flannel overshirt, sits at a desk in a small office, looking at his payslip with a disappointed expression. On his desk, there's a stack of bills and a calculator.",
+      "sfx": "none",
+      "motion": "pan_right"
+    },
+    {
+      "scene": 9,
+      "act": "Bedah Unit Ekonomi",
+      "voText": "Sekarang kita bedah. Modal awal gerobak nasi goreng? Sekitar Rp 8 juta. Itu sudah termasuk gerobak, peralatan masak, dan stok awal.",
+      "visualPrompt": "Vibrant 16:9 widescreen illustrated editorial slice-of-life, graphic novel urban realism, warm amber and charcoal lighting. Raka, a relatable 28-year-old Indonesian man with messy black hair, round glasses, wearing a dark casual t-shirt and unbuttoned flannel overshirt, stands next to a brand-new 'nasi goreng' cart, inspecting it with interest. The cart is simple but clean, with a wok, stove, and ingredients.",
+      "sfx": "cash",
+      "motion": "zoom_out"
+    },
+    {
+      "scene": 10,
+      "act": "Bedah Unit Ekonomi",
+      "voText": "HPP per porsi? Nasi, telur, bumbu, minyak, gas. Total sekitar Rp 7.000. Jual Rp 15.000. Margin Rp 8.000 per porsi.",
+      "visualPrompt": "Vibrant 16:9 widescreen illustrated editorial slice-of-life, graphic novel urban realism, warm amber and charcoal lighting. Raka, a relatable 28-year-old Indonesian man with messy black hair, round glasses, wearing a dark casual t-shirt and unbuttoned flannel overshirt, stands in a small kitchen, pointing at ingredients: rice, eggs, spices, oil, and a gas cylinder. He holds a calculator showing '7000'.",
+      "sfx": "pop",
+      "motion": "zoom_in"
+    },
+    {
+      "scene": 11,
+      "act": "Bedah Unit Ekonomi",
+      "voText": "50 porsi per hari, margin Rp 8.000. Profit kotor Rp 400.000 per hari. Sebulan 25 hari, Rp 10 juta.",
+      "visualPrompt": "Vibrant 16:9 widescreen illustrated editorial slice-of-life, graphic novel urban realism, warm amber and charcoal lighting. Raka, a relatable 28-year-old Indonesian man with messy black hair, round glasses, wearing a dark casual t-shirt and unbuttoned flannel overshirt, stands in front of a whiteboard with calculations: '50 porsi x Rp 8.000 = Rp 400.000/hari' and '25 hari = Rp 10.000.000/bulan'. He looks impressed.",
+      "sfx": "cash",
+      "motion": "pan_left"
+    },
+    {
+      "scene": 12,
+      "act": "Bedah Unit Ekonomi",
+      "voText": "Itu profit kotor. Kurangi sewa tempat jika ada, listrik, dan lain-lain. Anggap saja Rp 2 juta per bulan. Masih Rp 8 juta bersih.",
+      "visualPrompt": "Vibrant 16:9 widescreen illustrated editorial slice-of-life, graphic novel urban realism, warm amber and charcoal lighting. Raka, a relatable 28-year-old Indonesian man with messy black hair, round glasses, wearing a dark casual t-shirt and unbuttoned flannel overshirt, sits at a small table with a calculator and a notebook, subtracting expenses. He writes '8 juta' on the notebook with a smile.",
+      "sfx": "none",
+      "motion": "zoom_out"
+    },
+    {
+      "scene": 13,
+      "act": "Bedah Unit Ekonomi",
+      "voText": "Bandingkan dengan gaji lo Rp 5 juta. Itu pun kena potongan. Tukang nasi goreng bisa bawa pulang Rp 8 juta bersih.",
+      "visualPrompt": "Vibrant 16:9 widescreen illustrated editorial slice-of-life, graphic novel urban realism, warm amber and charcoal lighting. Raka, a relatable 28-year-old Indonesian man with messy black hair, round glasses, wearing a dark casual t-shirt and unbuttoned flannel overshirt, stands with a thoughtful expression, holding his payslip in one hand and a calculator showing '8.000.000' in the other. In the background, a 'nasi goreng' cart owner is happily serving customers.",
+      "sfx": "cash",
+      "motion": "zoom_in"
+    },
+    {
+      "scene": 14,
+      "act": "Bedah Unit Ekonomi",
+      "voText": "Belum lagi kalau jualan di lokasi strategis. Bisa lebih dari 50 porsi. Atau buka cabang. Itu namanya scale up.",
+      "visualPrompt": "Vibrant 16:9 widescreen illustrated editorial slice-of-life, graphic novel urban realism, warm amber and charcoal lighting. Raka, a relatable 28-year-old Indonesian man with messy black hair, round glasses, wearing a dark casual t-shirt and unbuttoned flannel overshirt, stands on a busy street corner, looking at two 'nasi goreng' carts with long queues. He gestures with his hand, imagining expansion.",
+      "sfx": "pop",
+      "motion": "pan_right"
+    },
+    {
+      "scene": 15,
+      "act": "Bedah Unit Ekonomi",
+      "voText": "Jadi, masih gengsi lihat tukang nasi goreng? Atau lo mau mulai hitung ulang masa depan lo?",
+      "visualPrompt": "Vibrant 16:9 widescreen illustrated editorial slice-of-life, graphic novel urban realism, warm amber and charcoal lighting. Raka, a relatable 28-year-old Indonesian man with messy black hair, round glasses, wearing a dark casual t-shirt and unbuttoned flannel overshirt, stands face-to-face with a 'nasi goreng' cart owner, offering a handshake with a respectful smile. The cart owner smiles back, and the scene is warm and hopeful.",
+      "sfx": "none",
+      "motion": "zoom_out"
+    },
+    {
+      "scene": 16,
+      "act": "BABAK 4: BEBAN OVERHEAD NOL",
+      "voText": "Sewa ruko dua puluh juta per bulan. AC mati, pelanggan kabur.",
+      "visualPrompt": "Vibrant 16:9 widescreen illustrated editorial slice-of-life, graphic novel urban realism, warm amber and charcoal lighting. Raka, a relatable 28-year-old Indonesian man with messy black hair, round glasses, wearing a dark casual t-shirt and unbuttoned flannel overshirt, stands outside a shuttered modern cafe with a 'FOR RENT' sign, comparing a thick lease contract in his hand to a simple street food cart across the road.",
+      "sfx": "cash",
+      "motion": "zoom_in"
+    },
+    {
+      "scene": 17,
+      "act": "BABAK 4: BEBAN OVERHEAD NOL",
+      "voText": "Gaji barista lima juta. Belum listrik, air, dan pajak bumi.",
+      "visualPrompt": "Vibrant 16:9 widescreen illustrated editorial slice-of-life, graphic novel urban realism, warm amber and charcoal lighting. Raka, a relatable 28-year-old Indonesian man with messy black hair, round glasses, wearing a dark casual t-shirt and unbuttoned flannel overshirt, sits at a cheap plastic table covered in bills and a calculator, looking stressed, while a sleek coffee shop interior glows behind him.",
+      "sfx": "none",
+      "motion": "pan_left"
+    },
+    {
+      "scene": 18,
+      "act": "BABAK 4: BEBAN OVERHEAD NOL",
+      "voText": "Gerobak nasi goreng? Nol sewa gedung. Nol AC. Nol gengsi.",
+      "visualPrompt": "Vibrant 16:9 widescreen illustrated editorial slice-of-life, graphic novel urban realism, warm amber and charcoal lighting. Raka, a relatable 28-year-old Indonesian man with messy black hair, round glasses, wearing a dark casual t-shirt and unbuttoned flannel overshirt, stands proudly next to a simple wooden street food cart with a wok and gas stove, on a bustling Indonesian sidewalk at dusk.",
+      "sfx": "whoosh",
+      "motion": "zoom_out"
+    },
+    {
+      "scene": 19,
+      "act": "BABAK 4: BEBAN OVERHEAD NOL",
+      "voText": "Modal awal tiga juta. Balik modal dalam dua minggu.",
+      "visualPrompt": "Vibrant 16:9 widescreen illustrated editorial slice-of-life, graphic novel urban realism, warm amber and charcoal lighting. Raka, a relatable 28-year-old Indonesian man with messy black hair, round glasses, wearing a dark casual t-shirt and unbuttoned flannel overshirt, counts a small stack of cash with a satisfied smile, his food cart and a chalkboard menu visible in the background under a dim street lamp.",
+      "sfx": "cash",
+      "motion": "pan_right"
+    },
+    {
+      "scene": 20,
+      "act": "BABAK 4: BEBAN OVERHEAD NOL",
+      "voText": "Overhead nol bukan mitos. Itu realita kaki lima.",
+      "visualPrompt": "Vibrant 16:9 widescreen illustrated editorial slice-of-life, graphic novel urban realism, warm amber and charcoal lighting. Raka, a relatable 28-year-old Indonesian man with messy black hair, round glasses, wearing a dark casual t-shirt and unbuttoned flannel overshirt, gestures broadly at a row of street food carts lining a busy Indonesian street, with customers queuing and a large '0' written on a chalkboard sign.",
+      "sfx": "pop",
+      "motion": "zoom_in"
+    },
+    {
+      "scene": 21,
+      "act": "BABAK 5: HARGA YANG HARUS DIBAYAR",
+      "voText": "Tapi jangan salah. Asap wajan panas bikin mata perih.",
+      "visualPrompt": "Vibrant 16:9 widescreen illustrated editorial slice-of-life, graphic novel urban realism, warm amber and charcoal lighting. Raka, a relatable 28-year-old Indonesian man with messy black hair, round glasses, wearing a dark casual t-shirt and unbuttoned flannel overshirt, squints and waves smoke away from his face while stir-frying in a large wok over a roaring flame at his street cart.",
+      "sfx": "whoosh",
+      "motion": "zoom_out"
+    },
+    {
+      "scene": 22,
+      "act": "BABAK 5: HARGA YANG HARUS DIBAYAR",
+      "voText": "Hujan angin? Tetap jualan. Tenda bocor, pembeli nunggu.",
+      "visualPrompt": "Vibrant 16:9 widescreen illustrated editorial slice-of-life, graphic novel urban realism, warm amber and charcoal lighting. Raka, a relatable 28-year-old Indonesian man with messy black hair, round glasses, wearing a dark casual t-shirt and unbuttoned flannel overshirt, holds a leaking tarp over his cart with one hand while serving a customer with the other, rain pouring around him on a flooded Indonesian street.",
+      "sfx": "none",
+      "motion": "pan_left"
+    },
+    {
+      "scene": 23,
+      "act": "BABAK 5: HARGA YANG HARUS DIBAYAR",
+      "voText": "Berdiri delapan jam. Kaki pegal, punggung sakit.",
+      "visualPrompt": "Vibrant 16:9 widescreen illustrated editorial slice-of-life, graphic novel urban realism, warm amber and charcoal lighting. Raka, a relatable 28-year-old Indonesian man with messy black hair, round glasses, wearing a dark casual t-shirt and unbuttoned flannel overshirt, leans against his cart, rubbing his lower back with a tired expression, as the night market crowd bustles around him.",
+      "sfx": "none",
+      "motion": "zoom_in"
+    },
+    {
+      "scene": 24,
+      "act": "BABAK 5: HARGA YANG HARUS DIBAYAR",
+      "voText": "Iuran keamanan lapak? Sepuluh ribu per hari. Wajib.",
+      "visualPrompt": "Vibrant 16:9 widescreen illustrated editorial slice-of-life, graphic novel urban realism, warm amber and charcoal lighting. Raka, a relatable 28-year-old Indonesian man with messy black hair, round glasses, wearing a dark casual t-shirt and unbuttoned flannel overshirt, hands a small folded bill to a stern-looking security officer in a uniform, while his cart sits nearby on a crowded sidewalk.",
+      "sfx": "cash",
+      "motion": "pan_right"
+    },
+    {
+      "scene": 25,
+      "act": "BABAK 5: HARGA YANG HARUS DIBAYAR",
+      "voText": "Nggak ada yang gratis. Kebebasan ada harganya.",
+      "visualPrompt": "Vibrant 16:9 widescreen illustrated editorial slice-of-life, graphic novel urban realism, warm amber and charcoal lighting. Raka, a relatable 28-year-old Indonesian man with messy black hair, round glasses, wearing a dark casual t-shirt and unbuttoned flannel overshirt, sits alone on a stool behind his cart, staring thoughtfully at the empty street after a long night, a half-eaten plate of rice beside him.",
+      "sfx": "none",
+      "motion": "zoom_out"
+    },
+    {
+      "scene": 26,
+      "act": "BABAK 6: KESIMPULAN & CTA",
+      "voText": "Tapi lihat cashflow bersihnya. Sepuluh juta per bulan.",
+      "visualPrompt": "Vibrant 16:9 widescreen illustrated editorial slice-of-life, graphic novel urban realism, warm amber and charcoal lighting. Raka, a relatable 28-year-old Indonesian man with messy black hair, round glasses, wearing a dark casual t-shirt and unbuttoned flannel overshirt, holds a simple notebook showing a handwritten monthly profit calculation, smiling confidently at his cart.",
+      "sfx": "cash",
+      "motion": "zoom_in"
+    },
+    {
+      "scene": 27,
+      "act": "BABAK 6: KESIMPULAN & CTA",
+      "voText": "Gaji kantoran UMR? Tiga juta. Habis buat kos dan makan.",
+      "visualPrompt": "Vibrant 16:9 widescreen illustrated editorial slice-of-life, graphic novel urban realism, warm amber and charcoal lighting. Raka, a relatable 28-year-old Indonesian man with messy black hair, round glasses, wearing a dark casual t-shirt and unbuttoned flannel overshirt, stands in front of a generic office building, comparing a payslip in one hand with a small stack of cash in the other, looking unconvinced.",
+      "sfx": "none",
+      "motion": "pan_left"
+    },
+    {
+      "scene": 28,
+      "act": "BABAK 6: KESIMPULAN & CTA",
+      "voText": "Bisnis rakyat bukan soal gengsi. Ini soal merdeka finansial.",
+      "visualPrompt": "Vibrant 16:9 widescreen illustrated editorial slice-of-life, graphic novel urban realism, warm amber and charcoal lighting. Raka, a relatable 28-year-old Indonesian man with messy black hair, round glasses, wearing a dark casual t-shirt and unbuttoned flannel overshirt, stands tall with arms crossed, a proud smile on his face, as the sun rises behind his food cart on a quiet Indonesian street.",
+      "sfx": "pop",
+      "motion": "zoom_out"
+    },
+    {
+      "scene": 29,
+      "act": "BABAK 6: KESIMPULAN & CTA",
+      "voText": "Lo mau tetap gengsi, atau mulai hitung ulang?",
+      "visualPrompt": "Vibrant 16:9 widescreen illustrated editorial slice-of-life, graphic novel urban realism, warm amber and charcoal lighting. Raka, a relatable 28-year-old Indonesian man with messy black hair, round glasses, wearing a dark casual t-shirt and unbuttoned flannel overshirt, points directly at the viewer with a challenging grin, his cart and a chalkboard menu in the background.",
+      "sfx": "whoosh",
+      "motion": "pan_right"
+    },
+    {
+      "scene": 30,
+      "act": "BABAK 6: KESIMPULAN & CTA",
+      "voText": "Komentar di bawah. Gua tunggu jawaban lo.",
+      "visualPrompt": "Vibrant 16:9 widescreen illustrated editorial slice-of-life, graphic novel urban realism, warm amber and charcoal lighting. Raka, a relatable 28-year-old Indonesian man with messy black hair, round glasses, wearing a dark casual t-shirt and unbuttoned flannel overshirt, leans casually against his cart, holding a smartphone with a comment bubble icon floating above it, inviting viewers to respond.",
+      "sfx": "none",
+      "motion": "zoom_in"
+    }
+  ]
+}

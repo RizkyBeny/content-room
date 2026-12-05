@@ -1,0 +1,1968 @@
+<!DOCTYPE html>
+<html lang="id" data-resolution="portrait">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1080, height=1920">
+  <title>Minimarket vs Warung Kelontong (14-Shot Viral Shorts 9:16)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800;900&family=JetBrains+Mono:wght@600;700;800&family=Space+Grotesk:wght@700;800&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body, html {
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: #090C12;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .stage {
+      position: relative;
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: #0A0D14;
+    }
+    .shot-layer {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      will-change: transform, opacity;
+    }
+    .shot-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    /* Ambient cinematic gradient overlays */
+    .vignette-top {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 380px;
+      background: linear-gradient(180deg, rgba(9, 12, 18, 0.88) 0%, rgba(9, 12, 18, 0.35) 60%, transparent 100%);
+      pointer-events: none;
+      z-index: 10;
+    }
+    .vignette-bottom {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 620px;
+      background: linear-gradient(0deg, rgba(9, 12, 18, 0.94) 0%, rgba(9, 12, 18, 0.55) 65%, transparent 100%);
+      pointer-events: none;
+      z-index: 10;
+    }
+
+    /* Channel Identity Badge */
+    .channel-badge {
+      position: absolute;
+      top: 75px;
+      left: 55px;
+      z-index: 25;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: rgba(14, 18, 24, 0.85);
+      border: 1px solid rgba(229, 169, 60, 0.45);
+      backdrop-filter: blur(12px);
+      padding: 10px 20px;
+      border-radius: 999px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+    }
+    .channel-dot {
+      width: 12px;
+      height: 12px;
+      background: #E5A93C;
+      border-radius: 50%;
+      box-shadow: 0 0 10px #E5A93C;
+    }
+    .channel-title {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      color: #F8FAFC;
+      text-transform: uppercase;
+      font-family: 'Space Grotesk', sans-serif;
+    }
+
+    /* Dynamic Topic Pill */
+    .topic-pill {
+      position: absolute;
+      top: 145px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 25;
+      background: rgba(229, 169, 60, 0.15);
+      border: 1.5px solid rgba(229, 169, 60, 0.8);
+      backdrop-filter: blur(16px);
+      padding: 12px 28px;
+      border-radius: 999px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 8px 32px rgba(229, 169, 60, 0.25);
+    }
+    .topic-text {
+      font-size: 24px;
+      font-weight: 900;
+      letter-spacing: 1.2px;
+      color: #E5A93C;
+      text-transform: uppercase;
+      font-family: 'Space Grotesk', sans-serif;
+    }
+
+    /* Interactive HUD Card (Shot 8: Buku Kasbon Kultural) */
+    .hud-card {
+      position: absolute;
+      bottom: 580px;
+      left: 50%;
+      transform: translateX(-50%) scale(0.95);
+      opacity: 0;
+      width: 960px;
+      background: rgba(14, 18, 24, 0.95);
+      border: 2px solid rgba(229, 169, 60, 0.75);
+      border-radius: 24px;
+      padding: 28px 36px;
+      z-index: 28;
+      backdrop-filter: blur(20px);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8), 0 0 40px rgba(229, 169, 60, 0.2);
+    }
+    .hud-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px solid rgba(229, 169, 60, 0.3);
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+    }
+    .hud-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 26px;
+      font-weight: 800;
+      color: #E5A93C;
+      letter-spacing: 1px;
+    }
+    .hud-badge {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 18px;
+      font-weight: 700;
+      background: rgba(46, 204, 113, 0.2);
+      border: 1px solid #2ECC71;
+      color: #2ECC71;
+      padding: 4px 14px;
+      border-radius: 8px;
+    }
+    .hud-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 22px;
+      font-weight: 700;
+      color: #F8FAFC;
+    }
+    .hud-row.total {
+      margin-top: 8px;
+      padding-top: 14px;
+      border-top: 2px dashed rgba(229, 169, 60, 0.5);
+      border-bottom: none;
+      font-size: 26px;
+      font-weight: 900;
+      color: #E5A93C;
+    }
+
+    /* Subtitles / Autocaption Karaoke - Minimalist 2-Word Micro-Pill (100% Image 2 Parity) */
+    .captions-wrapper {
+      position: absolute;
+      bottom: 340px;
+      left: 0;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 30;
+      pointer-events: none;
+      text-align: center;
+    }
+    .caption-pill {
+      display: none;
+      opacity: 0;
+      background: rgba(14, 18, 24, 0.85);
+      border: 1.5px solid rgba(255, 255, 255, 0.16);
+      border-radius: 999px;
+      padding: 10px 28px;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.75);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 34px;
+      font-weight: 800;
+      line-height: 1.25;
+      letter-spacing: 0.2px;
+      color: #F8FAFC;
+      white-space: nowrap;
+      text-align: center;
+      transform-origin: center center;
+    }
+    .word-span {
+      display: inline-block;
+      margin: 0 5px;
+      color: rgba(248, 250, 252, 0.88);
+      font-weight: 800;
+      transform-origin: center center;
+    }
+  </style>
+</head>
+<body data-duration="68.15">
+  <div class="stage" id="root" data-composition-id="main" data-start="0" data-duration="68.15" data-width="1080" data-height="1920">
+    <!-- 14 Shot Layers -->
+    
+    <div class="shot-layer" id="shot-1">
+      <img class="shot-img" src="assets/rigid-01-minimarket-vs-kelontong-split.jpg" alt="Shot 1" />
+    </div>
+    <div class="shot-layer" id="shot-2">
+      <img class="shot-img" src="assets/rigid-02-warung-ramai-motor-tetangga.jpg" alt="Shot 2" />
+    </div>
+    <div class="shot-layer" id="shot-3">
+      <img class="shot-img" src="assets/rigid-03-minimarket-kemasan-jumbo.jpg" alt="Shot 3" />
+    </div>
+    <div class="shot-layer" id="shot-4">
+      <img class="shot-img" src="assets/rigid-04-minimarket-telur-pack-kasir.jpg" alt="Shot 4" />
+    </div>
+    <div class="shot-layer" id="shot-5">
+      <img class="shot-img" src="assets/rigid-05-kelontong-bisa-ngecer-telur.jpg" alt="Shot 5" />
+    </div>
+    <div class="shot-layer" id="shot-6">
+      <img class="shot-img" src="assets/rigid-06-kelontong-sachet-ketengan.jpg" alt="Shot 6" />
+    </div>
+    <div class="shot-layer" id="shot-7">
+      <img class="shot-img" src="assets/rigid-07-buku-kasbon-batik-close.jpg" alt="Shot 7" />
+    </div>
+    <div class="shot-layer" id="shot-8">
+      <img class="shot-img" src="assets/rigid-08-kasbon-kepercayaan-warga.jpg" alt="Shot 8" />
+    </div>
+    <div class="shot-layer" id="shot-9">
+      <img class="shot-img" src="assets/rigid-09-minimarket-ac-dingin-overhead.jpg" alt="Shot 9" />
+    </div>
+    <div class="shot-layer" id="shot-10">
+      <img class="shot-img" src="assets/rigid-10-minimarket-beban-karyawan-sewa.jpg" alt="Shot 10" />
+    </div>
+    <div class="shot-layer" id="shot-11">
+      <img class="shot-img" src="assets/rigid-11-kelontong-keluarga-teras-rumah.jpg" alt="Shot 11" />
+    </div>
+    <div class="shot-layer" id="shot-12">
+      <img class="shot-img" src="assets/rigid-12-sandal-jepit-bebas-parkir.jpg" alt="Shot 12" />
+    </div>
+    <div class="shot-layer" id="shot-13">
+      <img class="shot-img" src="assets/rigid-13-kontras-gengsi-vs-relasi.jpg" alt="Shot 13" />
+    </div>
+    <div class="shot-layer" id="shot-14">
+      <img class="shot-img" src="assets/rigid-14-juragan-pov-senja-cuan.jpg" alt="Shot 14" />
+    </div>
+
+    <!-- Cinematic Vignettes -->
+    <div class="vignette-top"></div>
+    <div class="vignette-bottom"></div>
+
+    <!-- Juragan POV Badge -->
+    <div class="channel-badge">
+      <div class="channel-dot"></div>
+      <div class="channel-title">Juragan POV • Riset Lapangan</div>
+    </div>
+
+    <!-- Dynamic Topic Pill -->
+    <div class="topic-pill">
+      <div class="topic-text" id="topic-label">DILEMA RITEL MODERN</div>
+    </div>
+
+    <!-- Interactive HUD Card (Shot 8: Buku Kasbon Kultural) -->
+    <div class="hud-card" id="hud-kasbon">
+      <div class="hud-header">
+        <div class="hud-title">BUKU BON KAS KULTURAL</div>
+        <div class="hud-badge">SALING PERCAYA</div>
+      </div>
+      <div class="hud-row">
+        <span>Telur 2 butir + Royco (Bu Joko)</span>
+        <span style="color: #2ECC71;">Rp 6.000</span>
+      </div>
+      <div class="hud-row">
+        <span>Beras 1 Liter (Pak RT)</span>
+        <span style="color: #2ECC71;">Rp 14.000</span>
+      </div>
+      <div class="hud-row">
+        <span>Rokok Ketengan 3 btg (Dimas)</span>
+        <span style="color: #2ECC71;">Rp 9.000</span>
+      </div>
+      <div class="hud-row total">
+        <span>TOTAL KASBON MINGGUAN</span>
+        <span>Rp 185.000</span>
+      </div>
+    </div>
+
+    <!-- Captions Bar (Minimalist 2-Word Micro-Pill Capsule) -->
+    <div class="captions-wrapper">
+      
+      <div class="caption-pill" id="cp-0">
+        
+        <span class="word-span" id="w-0-0">Pernah</span> 
+        <span class="word-span" id="w-0-1">mikir</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-1">
+        
+        <span class="word-span" id="w-1-0">nggak?</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-2">
+        
+        <span class="word-span" id="w-2-0">Di</span> 
+        <span class="word-span" id="w-2-1">depan</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-3">
+        
+        <span class="word-span" id="w-3-0">minimarket</span> 
+        <span class="word-span" id="w-3-1">modern</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-4">
+        
+        <span class="word-span" id="w-4-0">ber-AC</span> 
+        <span class="word-span" id="w-4-1">megah...</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-5">
+        
+        <span class="word-span" id="w-5-0">...warung</span> 
+        <span class="word-span" id="w-5-1">kelontong</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-6">
+        
+        <span class="word-span" id="w-6-0">seberangnya</span> 
+        <span class="word-span" id="w-6-1">justru</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-7">
+        
+        <span class="word-span" id="w-7-0">tetap</span> 
+        <span class="word-span" id="w-7-1">ramai</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-8">
+        
+        <span class="word-span" id="w-8-0">dan</span> 
+        <span class="word-span" id="w-8-1">nggak</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-9">
+        
+        <span class="word-span" id="w-9-0">pernah</span> 
+        <span class="word-span" id="w-9-1">sepi?</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-10">
+        
+        <span class="word-span" id="w-10-0">Di</span> 
+        <span class="word-span" id="w-10-1">minimarket,</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-11">
+        
+        <span class="word-span" id="w-11-0">kita</span> 
+        <span class="word-span" id="w-11-1">dipaksa</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-12">
+        
+        <span class="word-span" id="w-12-0">beli</span> 
+        <span class="word-span" id="w-12-1">kemasan</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-13">
+        
+        <span class="word-span" id="w-13-0">besar</span> 
+        <span class="word-span" id="w-13-1">atau</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-14">
+        
+        <span class="word-span" id="w-14-0">volume</span> 
+        <span class="word-span" id="w-14-1">jumbo...</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-15">
+        
+        <span class="word-span" id="w-15-0">...bikin</span> 
+        <span class="word-span" id="w-15-1">struk</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-16">
+        
+        <span class="word-span" id="w-16-0">belanjaan</span> 
+        <span class="word-span" id="w-16-1">langsung</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-17">
+        
+        <span class="word-span" id="w-17-0">membengkak</span> 
+        <span class="word-span" id="w-17-1">padahal</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-18">
+        
+        <span class="word-span" id="w-18-0">cuma</span> 
+        <span class="word-span" id="w-18-1">butuh</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-19">
+        
+        <span class="word-span" id="w-19-0">masak</span> 
+        <span class="word-span" id="w-19-1">malam</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-20">
+        
+        <span class="word-span" id="w-20-0">ini.</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-21">
+        
+        <span class="word-span" id="w-21-0">Senjata</span> 
+        <span class="word-span" id="w-21-1">pertama</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-22">
+        
+        <span class="word-span" id="w-22-0">warung</span> 
+        <span class="word-span" id="w-22-1">kelontong:</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-23">
+        
+        <span class="word-span" id="w-23-0">kekuatan</span> 
+        <span class="word-span" id="w-23-1">ngecer</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-24">
+        
+        <span class="word-span" id="w-24-0">yang</span> 
+        <span class="word-span" id="w-24-1">super</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-25">
+        
+        <span class="word-span" id="w-25-0">fleksibel!</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-26">
+        
+        <span class="word-span" id="w-26-0">Bisa</span> 
+        <span class="word-span" id="w-26-1">beli</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-27">
+        
+        <span class="word-span" id="w-27-0">telur</span> 
+        <span class="word-span" id="w-27-1">dua</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-28">
+        
+        <span class="word-span" id="w-28-0">butir,</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-29">
+        
+        <span class="word-span" id="w-29-0">rokok</span> 
+        <span class="word-span" id="w-29-1">ketengan,</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-30">
+        
+        <span class="word-span" id="w-30-0">atau</span> 
+        <span class="word-span" id="w-30-1">bumbu</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-31">
+        
+        <span class="word-span" id="w-31-0">seribuan.</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-32">
+        
+        <span class="word-span" id="w-32-0">Senjata</span> 
+        <span class="word-span" id="w-32-1">kedua</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-33">
+        
+        <span class="word-span" id="w-33-0">yang</span> 
+        <span class="word-span" id="w-33-1">mustahil</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-34">
+        
+        <span class="word-span" id="w-34-0">ditiru</span> 
+        <span class="word-span" id="w-34-1">ritel</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-35">
+        
+        <span class="word-span" id="w-35-0">modern:</span> 
+        <span class="word-span" id="w-35-1">Buku</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-36">
+        
+        <span class="word-span" id="w-36-0">Bon</span> 
+        <span class="word-span" id="w-36-1">Kultural!</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-37">
+        
+        <span class="word-span" id="w-37-0">Sistem</span> 
+        <span class="word-span" id="w-37-1">utang</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-38">
+        
+        <span class="word-span" id="w-38-0">saling</span> 
+        <span class="word-span" id="w-38-1">percaya</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-39">
+        
+        <span class="word-span" id="w-39-0">yang</span> 
+        <span class="word-span" id="w-39-1">bikin</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-40">
+        
+        <span class="word-span" id="w-40-0">belanja</span> 
+        <span class="word-span" id="w-40-1">warga</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-41">
+        
+        <span class="word-span" id="w-41-0">tetap</span> 
+        <span class="word-span" id="w-41-1">muter.</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-42">
+        
+        <span class="word-span" id="w-42-0">Belum</span> 
+        <span class="word-span" id="w-42-1">lagi</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-43">
+        
+        <span class="word-span" id="w-43-0">operasional.</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-44">
+        
+        <span class="word-span" id="w-44-0">Minimarket</span> 
+        <span class="word-span" id="w-44-1">nanggung</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-45">
+        
+        <span class="word-span" id="w-45-0">beban</span> 
+        <span class="word-span" id="w-45-1">AC</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-46">
+        
+        <span class="word-span" id="w-46-0">dingin</span> 
+        <span class="word-span" id="w-46-1">24</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-47">
+        
+        <span class="word-span" id="w-47-0">jam...</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-48">
+        
+        <span class="word-span" id="w-48-0">...sewa</span> 
+        <span class="word-span" id="w-48-1">ruko</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-49">
+        
+        <span class="word-span" id="w-49-0">ratusan</span> 
+        <span class="word-span" id="w-49-1">juta,</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-50">
+        
+        <span class="word-span" id="w-50-0">plus</span> 
+        <span class="word-span" id="w-50-1">beban</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-51">
+        
+        <span class="word-span" id="w-51-0">gaji</span> 
+        <span class="word-span" id="w-51-1">karyawan</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-52">
+        
+        <span class="word-span" id="w-52-0">shift</span> 
+        <span class="word-span" id="w-52-1">berjenjang.</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-53">
+        
+        <span class="word-span" id="w-53-0">Warung</span> 
+        <span class="word-span" id="w-53-1">kelontong?</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-54">
+        
+        <span class="word-span" id="w-54-0">Ruko</span> 
+        <span class="word-span" id="w-54-1">sendiri</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-55">
+        
+        <span class="word-span" id="w-55-0">bebas</span> 
+        <span class="word-span" id="w-55-1">sewa,</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-56">
+        
+        <span class="word-span" id="w-56-0">dikelola</span> 
+        <span class="word-span" id="w-56-1">mandiri</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-57">
+        
+        <span class="word-span" id="w-57-0">bareng</span> 
+        <span class="word-span" id="w-57-1">keluarga...</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-58">
+        
+        <span class="word-span" id="w-58-0">...cuma</span> 
+        <span class="word-span" id="w-58-1">sepuluh</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-59">
+        
+        <span class="word-span" id="w-59-0">langkah</span> 
+        <span class="word-span" id="w-59-1">sandal</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-60">
+        
+        <span class="word-span" id="w-60-0">jepit</span> 
+        <span class="word-span" id="w-60-1">tanpa</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-61">
+        
+        <span class="word-span" id="w-61-0">biaya</span> 
+        <span class="word-span" id="w-61-1">parkir</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-62">
+        
+        <span class="word-span" id="w-62-0">dua</span> 
+        <span class="word-span" id="w-62-1">ribu</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-63">
+        
+        <span class="word-span" id="w-63-0">perak!</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-64">
+        
+        <span class="word-span" id="w-64-0">Ritel</span> 
+        <span class="word-span" id="w-64-1">modern</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-65">
+        
+        <span class="word-span" id="w-65-0">emang</span> 
+        <span class="word-span" id="w-65-1">jualan</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-66">
+        
+        <span class="word-span" id="w-66-0">kenyamanan</span> 
+        <span class="word-span" id="w-66-1">dingin</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-67">
+        
+        <span class="word-span" id="w-67-0">dan</span> 
+        <span class="word-span" id="w-67-1">gengsi</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-68">
+        
+        <span class="word-span" id="w-68-0">sesaat...</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-69">
+        
+        <span class="word-span" id="w-69-0">...tapi</span> 
+        <span class="word-span" id="w-69-1">warung</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-70">
+        
+        <span class="word-span" id="w-70-0">kelontong</span> 
+        <span class="word-span" id="w-70-1">jualan</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-71">
+        
+        <span class="word-span" id="w-71-0">relasi</span> 
+        <span class="word-span" id="w-71-1">sosial</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-72">
+        
+        <span class="word-span" id="w-72-0">dan</span> 
+        <span class="word-span" id="w-72-1">kebutuhan</span>
+      </div>
+      
+      <div class="caption-pill" id="cp-73">
+        
+        <span class="word-span" id="w-73-0">nyata</span> 
+        <span class="word-span" id="w-73-1">warga!</span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    // GSAP Animation for 14 Shots
+    
+    // Shot 1 (DILEMA RITEL MODERN • 0.00s - 4.17s)
+    tl.to('#shot-1', {
+      opacity: 1,
+      duration: 0,
+      ease: 'power2.out',
+      onStart: () => {
+        document.getElementById('topic-label').innerText = "DILEMA RITEL MODERN";
+      }
+    }, 0.00);
+
+    tl.fromTo('#shot-1 img', {
+      scale: 1,
+      y: 0
+    }, {
+      scale: 1.04,
+      y: -6,
+      duration: 4.42,
+      ease: 'none'
+    }, 0.00);
+
+    
+    tl.to('#shot-1', {
+      opacity: 0,
+      duration: 0.22,
+      ease: 'power2.in'
+    }, 3.95);
+    
+
+    // Shot 2 (WARUNG RAMAI PEMBELI • 4.17s - 8.02s)
+    tl.to('#shot-2', {
+      opacity: 1,
+      duration: 0.22,
+      ease: 'power2.out',
+      onStart: () => {
+        document.getElementById('topic-label').innerText = "WARUNG RAMAI PEMBELI";
+      }
+    }, 4.17);
+
+    tl.fromTo('#shot-2 img', {
+      scale: 1.05,
+      y: -6
+    }, {
+      scale: 1.01,
+      y: 0,
+      duration: 4.10,
+      ease: 'none'
+    }, 4.17);
+
+    
+    tl.to('#shot-2', {
+      opacity: 0,
+      duration: 0.22,
+      ease: 'power2.in'
+    }, 7.80);
+    
+
+    // Shot 3 (SERBA JUMBO DI MINIMARKET • 8.02s - 12.39s)
+    tl.to('#shot-3', {
+      opacity: 1,
+      duration: 0.22,
+      ease: 'power2.out',
+      onStart: () => {
+        document.getElementById('topic-label').innerText = "SERBA JUMBO DI MINIMARKET";
+      }
+    }, 8.02);
+
+    tl.fromTo('#shot-3 img', {
+      scale: 1,
+      y: 0
+    }, {
+      scale: 1.05,
+      y: 6,
+      duration: 4.62,
+      ease: 'none'
+    }, 8.02);
+
+    
+    tl.to('#shot-3', {
+      opacity: 0,
+      duration: 0.22,
+      ease: 'power2.in'
+    }, 12.17);
+    
+
+    // Shot 4 (STRUK KASIR MEMBENGKAK • 12.39s - 17.32s)
+    tl.to('#shot-4', {
+      opacity: 1,
+      duration: 0.22,
+      ease: 'power2.out',
+      onStart: () => {
+        document.getElementById('topic-label').innerText = "STRUK KASIR MEMBENGKAK";
+      }
+    }, 12.39);
+
+    tl.fromTo('#shot-4 img', {
+      scale: 1.04,
+      y: 6
+    }, {
+      scale: 1,
+      y: -4,
+      duration: 5.18,
+      ease: 'none'
+    }, 12.39);
+
+    
+    tl.to('#shot-4', {
+      opacity: 0,
+      duration: 0.22,
+      ease: 'power2.in'
+    }, 17.10);
+    
+
+    // Shot 5 (KEKUATAN NGECER WARGA • 17.32s - 22.60s)
+    tl.to('#shot-5', {
+      opacity: 1,
+      duration: 0.22,
+      ease: 'power2.out',
+      onStart: () => {
+        document.getElementById('topic-label').innerText = "KEKUATAN NGECER WARGA";
+      }
+    }, 17.32);
+
+    tl.fromTo('#shot-5 img', {
+      scale: 1,
+      y: 0
+    }, {
+      scale: 1.04,
+      y: -6,
+      duration: 5.53,
+      ease: 'none'
+    }, 17.32);
+
+    
+    tl.to('#shot-5', {
+      opacity: 0,
+      duration: 0.22,
+      ease: 'power2.in'
+    }, 22.38);
+    
+
+    // Shot 6 (KETENGAN & SACHET SERIBU • 22.60s - 27.80s)
+    tl.to('#shot-6', {
+      opacity: 1,
+      duration: 0.22,
+      ease: 'power2.out',
+      onStart: () => {
+        document.getElementById('topic-label').innerText = "KETENGAN & SACHET SERIBU";
+      }
+    }, 22.60);
+
+    tl.fromTo('#shot-6 img', {
+      scale: 1.05,
+      y: -6
+    }, {
+      scale: 1.01,
+      y: 4,
+      duration: 5.45,
+      ease: 'none'
+    }, 22.60);
+
+    
+    tl.to('#shot-6', {
+      opacity: 0,
+      duration: 0.22,
+      ease: 'power2.in'
+    }, 27.58);
+    
+
+    // Shot 7 (BUKU BON KAS KULTURAL • 27.80s - 33.76s)
+    tl.to('#shot-7', {
+      opacity: 1,
+      duration: 0.22,
+      ease: 'power2.out',
+      onStart: () => {
+        document.getElementById('topic-label').innerText = "BUKU BON KAS KULTURAL";
+      }
+    }, 27.80);
+
+    tl.fromTo('#shot-7 img', {
+      scale: 1,
+      y: 0
+    }, {
+      scale: 1.04,
+      y: 0,
+      duration: 6.21,
+      ease: 'none'
+    }, 27.80);
+
+    
+    tl.to('#shot-7', {
+      opacity: 0,
+      duration: 0.22,
+      ease: 'power2.in'
+    }, 33.54);
+    
+
+    // Shot 8 (SISTEM SALING PERCAYA • 33.76s - 37.85s)
+    tl.to('#shot-8', {
+      opacity: 1,
+      duration: 0.22,
+      ease: 'power2.out',
+      onStart: () => {
+        document.getElementById('topic-label').innerText = "SISTEM SALING PERCAYA";
+      }
+    }, 33.76);
+
+    tl.fromTo('#shot-8 img', {
+      scale: 1.05,
+      y: 6
+    }, {
+      scale: 1,
+      y: -4,
+      duration: 4.34,
+      ease: 'none'
+    }, 33.76);
+
+    
+    tl.to('#shot-8', {
+      opacity: 0,
+      duration: 0.22,
+      ease: 'power2.in'
+    }, 37.63);
+    
+
+    // Shot 9 (BIAYA OVERHEAD RAKSASA • 37.85s - 43.43s)
+    tl.to('#shot-9', {
+      opacity: 1,
+      duration: 0.22,
+      ease: 'power2.out',
+      onStart: () => {
+        document.getElementById('topic-label').innerText = "BIAYA OVERHEAD RAKSASA";
+      }
+    }, 37.85);
+
+    tl.fromTo('#shot-9 img', {
+      scale: 1,
+      y: 0
+    }, {
+      scale: 1.04,
+      y: -6,
+      duration: 5.82,
+      ease: 'none'
+    }, 37.85);
+
+    
+    tl.to('#shot-9', {
+      opacity: 0,
+      duration: 0.22,
+      ease: 'power2.in'
+    }, 43.21);
+    
+
+    // Shot 10 (SEWA RUKO & GAJI KARYAWAN • 43.43s - 48.24s)
+    tl.to('#shot-10', {
+      opacity: 1,
+      duration: 0.22,
+      ease: 'power2.out',
+      onStart: () => {
+        document.getElementById('topic-label').innerText = "SEWA RUKO & GAJI KARYAWAN";
+      }
+    }, 43.43);
+
+    tl.fromTo('#shot-10 img', {
+      scale: 1.05,
+      y: -6
+    }, {
+      scale: 1.01,
+      y: 0,
+      duration: 5.06,
+      ease: 'none'
+    }, 43.43);
+
+    
+    tl.to('#shot-10', {
+      opacity: 0,
+      duration: 0.22,
+      ease: 'power2.in'
+    }, 48.02);
+    
+
+    // Shot 11 (RUKO SENDIRI BEBAS SEWA • 48.24s - 53.21s)
+    tl.to('#shot-11', {
+      opacity: 1,
+      duration: 0.22,
+      ease: 'power2.out',
+      onStart: () => {
+        document.getElementById('topic-label').innerText = "RUKO SENDIRI BEBAS SEWA";
+      }
+    }, 48.24);
+
+    tl.fromTo('#shot-11 img', {
+      scale: 1,
+      y: 0
+    }, {
+      scale: 1.05,
+      y: 6,
+      duration: 5.22,
+      ease: 'none'
+    }, 48.24);
+
+    
+    tl.to('#shot-11', {
+      opacity: 0,
+      duration: 0.22,
+      ease: 'power2.in'
+    }, 52.99);
+    
+
+    // Shot 12 (10 LANGKAH BEBAS PARKIR • 53.21s - 57.94s)
+    tl.to('#shot-12', {
+      opacity: 1,
+      duration: 0.22,
+      ease: 'power2.out',
+      onStart: () => {
+        document.getElementById('topic-label').innerText = "10 LANGKAH BEBAS PARKIR";
+      }
+    }, 53.21);
+
+    tl.fromTo('#shot-12 img', {
+      scale: 1.05,
+      y: 6
+    }, {
+      scale: 1,
+      y: -4,
+      duration: 4.98,
+      ease: 'none'
+    }, 53.21);
+
+    
+    tl.to('#shot-12', {
+      opacity: 0,
+      duration: 0.22,
+      ease: 'power2.in'
+    }, 57.72);
+    
+
+    // Shot 13 (KENYAMANAN VS RELASI • 57.94s - 62.07s)
+    tl.to('#shot-13', {
+      opacity: 1,
+      duration: 0.22,
+      ease: 'power2.out',
+      onStart: () => {
+        document.getElementById('topic-label').innerText = "KENYAMANAN VS RELASI";
+      }
+    }, 57.94);
+
+    tl.fromTo('#shot-13 img', {
+      scale: 1,
+      y: 0
+    }, {
+      scale: 1.04,
+      y: -6,
+      duration: 4.38,
+      ease: 'none'
+    }, 57.94);
+
+    
+    tl.to('#shot-13', {
+      opacity: 0,
+      duration: 0.22,
+      ease: 'power2.in'
+    }, 61.85);
+    
+
+    // Shot 14 (CUAN AKAR RUMPUT • 62.07s - 68.15s)
+    tl.to('#shot-14', {
+      opacity: 1,
+      duration: 0.22,
+      ease: 'power2.out',
+      onStart: () => {
+        document.getElementById('topic-label').innerText = "CUAN AKAR RUMPUT";
+      }
+    }, 62.07);
+
+    tl.fromTo('#shot-14 img', {
+      scale: 1.05,
+      y: -4
+    }, {
+      scale: 1,
+      y: 0,
+      duration: 6.08,
+      ease: 'none'
+    }, 62.07);
+
+    
+    
+
+    // HUD Card Animation (Shot 8: Buku Kasbon Kultural)
+    
+    tl.fromTo('#hud-kasbon', {
+      opacity: 0,
+      y: 35,
+      scale: 0.94
+    }, {
+      opacity: 1,
+      y: 0,
+      scale: 1,
+      duration: 0.45,
+      ease: 'back.out(1.5)'
+    }, 33.76);
+
+    tl.to('#hud-kasbon', {
+      opacity: 0,
+      y: -25,
+      scale: 0.96,
+      duration: 0.35,
+      ease: 'power2.in'
+    }, 37.50);
+    
+
+    // Phrases & Karaoke Word Synchronizations (Minimalist 2-Word Micro-Pills)
+    
+    // Phrase 0: "Pernah mikir" (0.00s - 0.77s)
+    tl.set('#cp-0', { display: 'inline-block', opacity: 1 }, 0.00);
+    tl.set('#cp-0', { display: 'none', opacity: 0 }, 0.77);
+    
+    tl.set('#w-0-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 0.00);
+    tl.set('#w-0-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 0.42);
+    
+    tl.set('#w-0-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 0.42);
+    tl.set('#w-0-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 0.77);
+    
+
+    // Phrase 1: "nggak?" (0.77s - 1.39s)
+    tl.set('#cp-1', { display: 'inline-block', opacity: 1 }, 0.77);
+    tl.set('#cp-1', { display: 'none', opacity: 0 }, 1.39);
+    
+    tl.set('#w-1-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 0.77);
+    tl.set('#w-1-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 1.39);
+    
+
+    // Phrase 2: "Di depan" (1.39s - 1.88s)
+    tl.set('#cp-2', { display: 'inline-block', opacity: 1 }, 1.39);
+    tl.set('#cp-2', { display: 'none', opacity: 0 }, 1.88);
+    
+    tl.set('#w-2-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 1.39);
+    tl.set('#w-2-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 1.53);
+    
+    tl.set('#w-2-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 1.53);
+    tl.set('#w-2-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 1.88);
+    
+
+    // Phrase 3: "minimarket modern" (1.88s - 2.99s)
+    tl.set('#cp-3', { display: 'inline-block', opacity: 1 }, 1.88);
+    tl.set('#cp-3', { display: 'none', opacity: 0 }, 2.99);
+    
+    tl.set('#w-3-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 1.88);
+    tl.set('#w-3-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 2.57);
+    
+    tl.set('#w-3-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 2.57);
+    tl.set('#w-3-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 2.99);
+    
+
+    // Phrase 4: "ber-AC megah..." (2.99s - 4.17s)
+    tl.set('#cp-4', { display: 'inline-block', opacity: 1 }, 2.99);
+    tl.set('#cp-4', { display: 'none', opacity: 0 }, 4.17);
+    
+    tl.set('#w-4-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 2.99);
+    tl.set('#w-4-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 3.41);
+    
+    tl.set('#w-4-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 3.41);
+    tl.set('#w-4-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 4.17);
+    
+
+    // Phrase 5: "...warung kelontong" (4.17s - 5.33s)
+    tl.set('#cp-5', { display: 'inline-block', opacity: 1 }, 4.17);
+    tl.set('#cp-5', { display: 'none', opacity: 0 }, 5.33);
+    
+    tl.set('#w-5-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 4.17);
+    tl.set('#w-5-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 4.83);
+    
+    tl.set('#w-5-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 4.83);
+    tl.set('#w-5-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 5.33);
+    
+
+    // Phrase 6: "seberangnya justru" (5.33s - 6.26s)
+    tl.set('#cp-6', { display: 'inline-block', opacity: 1 }, 5.33);
+    tl.set('#cp-6', { display: 'none', opacity: 0 }, 6.26);
+    
+    tl.set('#w-6-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 5.33);
+    tl.set('#w-6-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 5.93);
+    
+    tl.set('#w-6-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 5.93);
+    tl.set('#w-6-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 6.26);
+    
+
+    // Phrase 7: "tetap ramai" (6.26s - 6.81s)
+    tl.set('#cp-7', { display: 'inline-block', opacity: 1 }, 6.26);
+    tl.set('#cp-7', { display: 'none', opacity: 0 }, 6.81);
+    
+    tl.set('#w-7-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 6.26);
+    tl.set('#w-7-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 6.54);
+    
+    tl.set('#w-7-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 6.54);
+    tl.set('#w-7-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 6.81);
+    
+
+    // Phrase 8: "dan nggak" (6.81s - 7.25s)
+    tl.set('#cp-8', { display: 'inline-block', opacity: 1 }, 6.81);
+    tl.set('#cp-8', { display: 'none', opacity: 0 }, 7.25);
+    
+    tl.set('#w-8-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 6.81);
+    tl.set('#w-8-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 6.98);
+    
+    tl.set('#w-8-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 6.98);
+    tl.set('#w-8-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 7.25);
+    
+
+    // Phrase 9: "pernah sepi?" (7.25s - 8.02s)
+    tl.set('#cp-9', { display: 'inline-block', opacity: 1 }, 7.25);
+    tl.set('#cp-9', { display: 'none', opacity: 0 }, 8.02);
+    
+    tl.set('#w-9-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 7.25);
+    tl.set('#w-9-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 7.58);
+    
+    tl.set('#w-9-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 7.58);
+    tl.set('#w-9-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 8.02);
+    
+
+    // Phrase 10: "Di minimarket," (8.02s - 9.12s)
+    tl.set('#cp-10', { display: 'inline-block', opacity: 1 }, 8.02);
+    tl.set('#cp-10', { display: 'none', opacity: 0 }, 9.12);
+    
+    tl.set('#w-10-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 8.02);
+    tl.set('#w-10-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 8.16);
+    
+    tl.set('#w-10-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 8.16);
+    tl.set('#w-10-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 9.12);
+    
+
+    // Phrase 11: "kita dipaksa" (9.12s - 9.87s)
+    tl.set('#cp-11', { display: 'inline-block', opacity: 1 }, 9.12);
+    tl.set('#cp-11', { display: 'none', opacity: 0 }, 9.87);
+    
+    tl.set('#w-11-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 9.12);
+    tl.set('#w-11-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 9.39);
+    
+    tl.set('#w-11-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 9.39);
+    tl.set('#w-11-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 9.87);
+    
+
+    // Phrase 12: "beli kemasan" (9.87s - 10.62s)
+    tl.set('#cp-12', { display: 'inline-block', opacity: 1 }, 9.87);
+    tl.set('#cp-12', { display: 'none', opacity: 0 }, 10.62);
+    
+    tl.set('#w-12-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 9.87);
+    tl.set('#w-12-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 10.14);
+    
+    tl.set('#w-12-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 10.14);
+    tl.set('#w-12-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 10.62);
+    
+
+    // Phrase 13: "besar atau" (10.62s - 11.23s)
+    tl.set('#cp-13', { display: 'inline-block', opacity: 1 }, 10.62);
+    tl.set('#cp-13', { display: 'none', opacity: 0 }, 11.23);
+    
+    tl.set('#w-13-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 10.62);
+    tl.set('#w-13-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 10.96);
+    
+    tl.set('#w-13-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 10.96);
+    tl.set('#w-13-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 11.23);
+    
+
+    // Phrase 14: "volume jumbo..." (11.23s - 12.39s)
+    tl.set('#cp-14', { display: 'inline-block', opacity: 1 }, 11.23);
+    tl.set('#cp-14', { display: 'none', opacity: 0 }, 12.39);
+    
+    tl.set('#w-14-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 11.23);
+    tl.set('#w-14-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 11.64);
+    
+    tl.set('#w-14-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 11.64);
+    tl.set('#w-14-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 12.39);
+    
+
+    // Phrase 15: "...bikin struk" (12.39s - 13.43s)
+    tl.set('#cp-15', { display: 'inline-block', opacity: 1 }, 12.39);
+    tl.set('#cp-15', { display: 'none', opacity: 0 }, 13.43);
+    
+    tl.set('#w-15-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 12.39);
+    tl.set('#w-15-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 13.11);
+    
+    tl.set('#w-15-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 13.11);
+    tl.set('#w-15-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 13.43);
+    
+
+    // Phrase 16: "belanjaan langsung" (13.43s - 14.53s)
+    tl.set('#cp-16', { display: 'inline-block', opacity: 1 }, 13.43);
+    tl.set('#cp-16', { display: 'none', opacity: 0 }, 14.53);
+    
+    tl.set('#w-16-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 13.43);
+    tl.set('#w-16-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 14.02);
+    
+    tl.set('#w-16-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 14.02);
+    tl.set('#w-16-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 14.53);
+    
+
+    // Phrase 17: "membengkak padahal" (14.53s - 15.64s)
+    tl.set('#cp-17', { display: 'inline-block', opacity: 1 }, 14.53);
+    tl.set('#cp-17', { display: 'none', opacity: 0 }, 15.64);
+    
+    tl.set('#w-17-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 14.53);
+    tl.set('#w-17-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 15.18);
+    
+    tl.set('#w-17-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 15.18);
+    tl.set('#w-17-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 15.64);
+    
+
+    // Phrase 18: "cuma butuh" (15.64s - 16.22s)
+    tl.set('#cp-18', { display: 'inline-block', opacity: 1 }, 15.64);
+    tl.set('#cp-18', { display: 'none', opacity: 0 }, 16.22);
+    
+    tl.set('#w-18-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 15.64);
+    tl.set('#w-18-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 15.90);
+    
+    tl.set('#w-18-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 15.90);
+    tl.set('#w-18-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 16.22);
+    
+
+    // Phrase 19: "masak malam" (16.22s - 16.87s)
+    tl.set('#cp-19', { display: 'inline-block', opacity: 1 }, 16.22);
+    tl.set('#cp-19', { display: 'none', opacity: 0 }, 16.87);
+    
+    tl.set('#w-19-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 16.22);
+    tl.set('#w-19-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 16.55);
+    
+    tl.set('#w-19-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 16.55);
+    tl.set('#w-19-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 16.87);
+    
+
+    // Phrase 20: "ini." (16.87s - 17.32s)
+    tl.set('#cp-20', { display: 'inline-block', opacity: 1 }, 16.87);
+    tl.set('#cp-20', { display: 'none', opacity: 0 }, 17.32);
+    
+    tl.set('#w-20-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 16.87);
+    tl.set('#w-20-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 17.32);
+    
+
+    // Phrase 21: "Senjata pertama" (17.32s - 18.44s)
+    tl.set('#cp-21', { display: 'inline-block', opacity: 1 }, 17.32);
+    tl.set('#cp-21', { display: 'none', opacity: 0 }, 18.44);
+    
+    tl.set('#w-21-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 17.32);
+    tl.set('#w-21-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 17.88);
+    
+    tl.set('#w-21-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 17.88);
+    tl.set('#w-21-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 18.44);
+    
+
+    // Phrase 22: "warung kelontong:" (18.44s - 19.72s)
+    tl.set('#cp-22', { display: 'inline-block', opacity: 1 }, 18.44);
+    tl.set('#cp-22', { display: 'none', opacity: 0 }, 19.72);
+    
+    tl.set('#w-22-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 18.44);
+    tl.set('#w-22-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 18.92);
+    
+    tl.set('#w-22-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 18.92);
+    tl.set('#w-22-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 19.72);
+    
+
+    // Phrase 23: "kekuatan ngecer" (19.72s - 20.84s)
+    tl.set('#cp-23', { display: 'inline-block', opacity: 1 }, 19.72);
+    tl.set('#cp-23', { display: 'none', opacity: 0 }, 20.84);
+    
+    tl.set('#w-23-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 19.72);
+    tl.set('#w-23-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 20.36);
+    
+    tl.set('#w-23-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 20.36);
+    tl.set('#w-23-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 20.84);
+    
+
+    // Phrase 24: "yang super" (20.84s - 21.56s)
+    tl.set('#cp-24', { display: 'inline-block', opacity: 1 }, 20.84);
+    tl.set('#cp-24', { display: 'none', opacity: 0 }, 21.56);
+    
+    tl.set('#w-24-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 20.84);
+    tl.set('#w-24-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 21.16);
+    
+    tl.set('#w-24-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 21.16);
+    tl.set('#w-24-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 21.56);
+    
+
+    // Phrase 25: "fleksibel!" (21.56s - 22.60s)
+    tl.set('#cp-25', { display: 'inline-block', opacity: 1 }, 21.56);
+    tl.set('#cp-25', { display: 'none', opacity: 0 }, 22.60);
+    
+    tl.set('#w-25-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 21.56);
+    tl.set('#w-25-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 22.60);
+    
+
+    // Phrase 26: "Bisa beli" (22.60s - 23.26s)
+    tl.set('#cp-26', { display: 'inline-block', opacity: 1 }, 22.60);
+    tl.set('#cp-26', { display: 'none', opacity: 0 }, 23.26);
+    
+    tl.set('#w-26-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 22.60);
+    tl.set('#w-26-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 22.93);
+    
+    tl.set('#w-26-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 22.93);
+    tl.set('#w-26-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 23.26);
+    
+
+    // Phrase 27: "telur dua" (23.26s - 23.92s)
+    tl.set('#cp-27', { display: 'inline-block', opacity: 1 }, 23.26);
+    tl.set('#cp-27', { display: 'none', opacity: 0 }, 23.92);
+    
+    tl.set('#w-27-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 23.26);
+    tl.set('#w-27-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 23.68);
+    
+    tl.set('#w-27-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 23.68);
+    tl.set('#w-27-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 23.92);
+    
+
+    // Phrase 28: "butir," (23.92s - 24.67s)
+    tl.set('#cp-28', { display: 'inline-block', opacity: 1 }, 23.92);
+    tl.set('#cp-28', { display: 'none', opacity: 0 }, 24.67);
+    
+    tl.set('#w-28-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 23.92);
+    tl.set('#w-28-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 24.67);
+    
+
+    // Phrase 29: "rokok ketengan," (24.67s - 26.07s)
+    tl.set('#cp-29', { display: 'inline-block', opacity: 1 }, 24.67);
+    tl.set('#cp-29', { display: 'none', opacity: 0 }, 26.07);
+    
+    tl.set('#w-29-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 24.67);
+    tl.set('#w-29-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 25.08);
+    
+    tl.set('#w-29-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 25.08);
+    tl.set('#w-29-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 26.07);
+    
+
+    // Phrase 30: "atau bumbu" (26.07s - 26.81s)
+    tl.set('#cp-30', { display: 'inline-block', opacity: 1 }, 26.07);
+    tl.set('#cp-30', { display: 'none', opacity: 0 }, 26.81);
+    
+    tl.set('#w-30-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 26.07);
+    tl.set('#w-30-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 26.40);
+    
+    tl.set('#w-30-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 26.40);
+    tl.set('#w-30-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 26.81);
+    
+
+    // Phrase 31: "seribuan." (26.81s - 27.80s)
+    tl.set('#cp-31', { display: 'inline-block', opacity: 1 }, 26.81);
+    tl.set('#cp-31', { display: 'none', opacity: 0 }, 27.80);
+    
+    tl.set('#w-31-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 26.81);
+    tl.set('#w-31-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 27.80);
+    
+
+    // Phrase 32: "Senjata kedua" (27.80s - 28.98s)
+    tl.set('#cp-32', { display: 'inline-block', opacity: 1 }, 27.80);
+    tl.set('#cp-32', { display: 'none', opacity: 0 }, 28.98);
+    
+    tl.set('#w-32-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 27.80);
+    tl.set('#w-32-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 28.49);
+    
+    tl.set('#w-32-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 28.49);
+    tl.set('#w-32-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 28.98);
+    
+
+    // Phrase 33: "yang mustahil" (28.98s - 30.15s)
+    tl.set('#cp-33', { display: 'inline-block', opacity: 1 }, 28.98);
+    tl.set('#cp-33', { display: 'none', opacity: 0 }, 30.15);
+    
+    tl.set('#w-33-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 28.98);
+    tl.set('#w-33-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 29.37);
+    
+    tl.set('#w-33-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 29.37);
+    tl.set('#w-33-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 30.15);
+    
+
+    // Phrase 34: "ditiru ritel" (30.15s - 31.22s)
+    tl.set('#cp-34', { display: 'inline-block', opacity: 1 }, 30.15);
+    tl.set('#cp-34', { display: 'none', opacity: 0 }, 31.22);
+    
+    tl.set('#w-34-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 30.15);
+    tl.set('#w-34-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 30.73);
+    
+    tl.set('#w-34-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 30.73);
+    tl.set('#w-34-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 31.22);
+    
+
+    // Phrase 35: "modern: Buku" (31.22s - 32.30s)
+    tl.set('#cp-35', { display: 'inline-block', opacity: 1 }, 31.22);
+    tl.set('#cp-35', { display: 'none', opacity: 0 }, 32.30);
+    
+    tl.set('#w-35-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 31.22);
+    tl.set('#w-35-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 31.91);
+    
+    tl.set('#w-35-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 31.91);
+    tl.set('#w-35-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 32.30);
+    
+
+    // Phrase 36: "Bon Kultural!" (32.30s - 33.76s)
+    tl.set('#cp-36', { display: 'inline-block', opacity: 1 }, 32.30);
+    tl.set('#cp-36', { display: 'none', opacity: 0 }, 33.76);
+    
+    tl.set('#w-36-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 32.30);
+    tl.set('#w-36-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 32.59);
+    
+    tl.set('#w-36-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 32.59);
+    tl.set('#w-36-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 33.76);
+    
+
+    // Phrase 37: "Sistem utang" (33.76s - 34.53s)
+    tl.set('#cp-37', { display: 'inline-block', opacity: 1 }, 33.76);
+    tl.set('#cp-37', { display: 'none', opacity: 0 }, 34.53);
+    
+    tl.set('#w-37-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 33.76);
+    tl.set('#w-37-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 34.18);
+    
+    tl.set('#w-37-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 34.18);
+    tl.set('#w-37-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 34.53);
+    
+
+    // Phrase 38: "saling percaya" (34.53s - 35.43s)
+    tl.set('#cp-38', { display: 'inline-block', opacity: 1 }, 34.53);
+    tl.set('#cp-38', { display: 'none', opacity: 0 }, 35.43);
+    
+    tl.set('#w-38-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 34.53);
+    tl.set('#w-38-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 34.94);
+    
+    tl.set('#w-38-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 34.94);
+    tl.set('#w-38-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 35.43);
+    
+
+    // Phrase 39: "yang bikin" (35.43s - 36.05s)
+    tl.set('#cp-39', { display: 'inline-block', opacity: 1 }, 35.43);
+    tl.set('#cp-39', { display: 'none', opacity: 0 }, 36.05);
+    
+    tl.set('#w-39-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 35.43);
+    tl.set('#w-39-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 35.70);
+    
+    tl.set('#w-39-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 35.70);
+    tl.set('#w-39-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 36.05);
+    
+
+    // Phrase 40: "belanja warga" (36.05s - 36.88s)
+    tl.set('#cp-40', { display: 'inline-block', opacity: 1 }, 36.05);
+    tl.set('#cp-40', { display: 'none', opacity: 0 }, 36.88);
+    
+    tl.set('#w-40-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 36.05);
+    tl.set('#w-40-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 36.54);
+    
+    tl.set('#w-40-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 36.54);
+    tl.set('#w-40-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 36.88);
+    
+
+    // Phrase 41: "tetap muter." (36.88s - 37.85s)
+    tl.set('#cp-41', { display: 'inline-block', opacity: 1 }, 36.88);
+    tl.set('#cp-41', { display: 'none', opacity: 0 }, 37.85);
+    
+    tl.set('#w-41-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 36.88);
+    tl.set('#w-41-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 37.23);
+    
+    tl.set('#w-41-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 37.23);
+    tl.set('#w-41-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 37.85);
+    
+
+    // Phrase 42: "Belum lagi" (37.85s - 38.61s)
+    tl.set('#cp-42', { display: 'inline-block', opacity: 1 }, 37.85);
+    tl.set('#cp-42', { display: 'none', opacity: 0 }, 38.61);
+    
+    tl.set('#w-42-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 37.85);
+    tl.set('#w-42-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 38.28);
+    
+    tl.set('#w-42-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 38.28);
+    tl.set('#w-42-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 38.61);
+    
+
+    // Phrase 43: "operasional." (38.61s - 39.88s)
+    tl.set('#cp-43', { display: 'inline-block', opacity: 1 }, 38.61);
+    tl.set('#cp-43', { display: 'none', opacity: 0 }, 39.88);
+    
+    tl.set('#w-43-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 38.61);
+    tl.set('#w-43-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 39.88);
+    
+
+    // Phrase 44: "Minimarket nanggung" (39.88s - 41.40s)
+    tl.set('#cp-44', { display: 'inline-block', opacity: 1 }, 39.88);
+    tl.set('#cp-44', { display: 'none', opacity: 0 }, 41.40);
+    
+    tl.set('#w-44-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 39.88);
+    tl.set('#w-44-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 40.73);
+    
+    tl.set('#w-44-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 40.73);
+    tl.set('#w-44-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 41.40);
+    
+
+    // Phrase 45: "beban AC" (41.40s - 41.99s)
+    tl.set('#cp-45', { display: 'inline-block', opacity: 1 }, 41.40);
+    tl.set('#cp-45', { display: 'none', opacity: 0 }, 41.99);
+    
+    tl.set('#w-45-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 41.40);
+    tl.set('#w-45-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 41.82);
+    
+    tl.set('#w-45-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 41.82);
+    tl.set('#w-45-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 41.99);
+    
+
+    // Phrase 46: "dingin 24" (41.99s - 42.67s)
+    tl.set('#cp-46', { display: 'inline-block', opacity: 1 }, 41.99);
+    tl.set('#cp-46', { display: 'none', opacity: 0 }, 42.67);
+    
+    tl.set('#w-46-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 41.99);
+    tl.set('#w-46-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 42.50);
+    
+    tl.set('#w-46-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 42.50);
+    tl.set('#w-46-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 42.67);
+    
+
+    // Phrase 47: "jam..." (42.67s - 43.43s)
+    tl.set('#cp-47', { display: 'inline-block', opacity: 1 }, 42.67);
+    tl.set('#cp-47', { display: 'none', opacity: 0 }, 43.43);
+    
+    tl.set('#w-47-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 42.67);
+    tl.set('#w-47-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 43.43);
+    
+
+    // Phrase 48: "...sewa ruko" (43.43s - 44.40s)
+    tl.set('#cp-48', { display: 'inline-block', opacity: 1 }, 43.43);
+    tl.set('#cp-48', { display: 'none', opacity: 0 }, 44.40);
+    
+    tl.set('#w-48-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 43.43);
+    tl.set('#w-48-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 44.12);
+    
+    tl.set('#w-48-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 44.12);
+    tl.set('#w-48-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 44.40);
+    
+
+    // Phrase 49: "ratusan juta," (44.40s - 45.45s)
+    tl.set('#cp-49', { display: 'inline-block', opacity: 1 }, 44.40);
+    tl.set('#cp-49', { display: 'none', opacity: 0 }, 45.45);
+    
+    tl.set('#w-49-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 44.40);
+    tl.set('#w-49-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 44.89);
+    
+    tl.set('#w-49-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 44.89);
+    tl.set('#w-49-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 45.45);
+    
+
+    // Phrase 50: "plus beban" (45.45s - 46.08s)
+    tl.set('#cp-50', { display: 'inline-block', opacity: 1 }, 45.45);
+    tl.set('#cp-50', { display: 'none', opacity: 0 }, 46.08);
+    
+    tl.set('#w-50-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 45.45);
+    tl.set('#w-50-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 45.73);
+    
+    tl.set('#w-50-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 45.73);
+    tl.set('#w-50-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 46.08);
+    
+
+    // Phrase 51: "gaji karyawan" (46.08s - 46.91s)
+    tl.set('#cp-51', { display: 'inline-block', opacity: 1 }, 46.08);
+    tl.set('#cp-51', { display: 'none', opacity: 0 }, 46.91);
+    
+    tl.set('#w-51-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 46.08);
+    tl.set('#w-51-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 46.35);
+    
+    tl.set('#w-51-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 46.35);
+    tl.set('#w-51-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 46.91);
+    
+
+    // Phrase 52: "shift berjenjang." (46.91s - 48.24s)
+    tl.set('#cp-52', { display: 'inline-block', opacity: 1 }, 46.91);
+    tl.set('#cp-52', { display: 'none', opacity: 0 }, 48.24);
+    
+    tl.set('#w-52-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 46.91);
+    tl.set('#w-52-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 47.26);
+    
+    tl.set('#w-52-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 47.26);
+    tl.set('#w-52-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 48.24);
+    
+
+    // Phrase 53: "Warung kelontong?" (48.24s - 49.45s)
+    tl.set('#cp-53', { display: 'inline-block', opacity: 1 }, 48.24);
+    tl.set('#cp-53', { display: 'none', opacity: 0 }, 49.45);
+    
+    tl.set('#w-53-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 48.24);
+    tl.set('#w-53-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 48.62);
+    
+    tl.set('#w-53-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 48.62);
+    tl.set('#w-53-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 49.45);
+    
+
+    // Phrase 54: "Ruko sendiri" (49.45s - 50.15s)
+    tl.set('#cp-54', { display: 'inline-block', opacity: 1 }, 49.45);
+    tl.set('#cp-54', { display: 'none', opacity: 0 }, 50.15);
+    
+    tl.set('#w-54-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 49.45);
+    tl.set('#w-54-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 49.70);
+    
+    tl.set('#w-54-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 49.70);
+    tl.set('#w-54-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 50.15);
+    
+
+    // Phrase 55: "bebas sewa," (50.15s - 50.98s)
+    tl.set('#cp-55', { display: 'inline-block', opacity: 1 }, 50.15);
+    tl.set('#cp-55', { display: 'none', opacity: 0 }, 50.98);
+    
+    tl.set('#w-55-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 50.15);
+    tl.set('#w-55-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 50.47);
+    
+    tl.set('#w-55-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 50.47);
+    tl.set('#w-55-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 50.98);
+    
+
+    // Phrase 56: "dikelola mandiri" (50.98s - 51.93s)
+    tl.set('#cp-56', { display: 'inline-block', opacity: 1 }, 50.98);
+    tl.set('#cp-56', { display: 'none', opacity: 0 }, 51.93);
+    
+    tl.set('#w-56-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 50.98);
+    tl.set('#w-56-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 51.49);
+    
+    tl.set('#w-56-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 51.49);
+    tl.set('#w-56-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 51.93);
+    
+
+    // Phrase 57: "bareng keluarga..." (51.93s - 53.21s)
+    tl.set('#cp-57', { display: 'inline-block', opacity: 1 }, 51.93);
+    tl.set('#cp-57', { display: 'none', opacity: 0 }, 53.21);
+    
+    tl.set('#w-57-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 51.93);
+    tl.set('#w-57-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 52.31);
+    
+    tl.set('#w-57-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 52.31);
+    tl.set('#w-57-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 53.21);
+    
+
+    // Phrase 58: "...cuma sepuluh" (53.21s - 54.41s)
+    tl.set('#cp-58', { display: 'inline-block', opacity: 1 }, 53.21);
+    tl.set('#cp-58', { display: 'none', opacity: 0 }, 54.41);
+    
+    tl.set('#w-58-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 53.21);
+    tl.set('#w-58-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 53.91);
+    
+    tl.set('#w-58-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 53.91);
+    tl.set('#w-58-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 54.41);
+    
+
+    // Phrase 59: "langkah sandal" (54.41s - 55.33s)
+    tl.set('#cp-59', { display: 'inline-block', opacity: 1 }, 54.41);
+    tl.set('#cp-59', { display: 'none', opacity: 0 }, 55.33);
+    
+    tl.set('#w-59-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 54.41);
+    tl.set('#w-59-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 54.90);
+    
+    tl.set('#w-59-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 54.90);
+    tl.set('#w-59-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 55.33);
+    
+
+    // Phrase 60: "jepit tanpa" (55.33s - 56.03s)
+    tl.set('#cp-60', { display: 'inline-block', opacity: 1 }, 55.33);
+    tl.set('#cp-60', { display: 'none', opacity: 0 }, 56.03);
+    
+    tl.set('#w-60-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 55.33);
+    tl.set('#w-60-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 55.68);
+    
+    tl.set('#w-60-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 55.68);
+    tl.set('#w-60-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 56.03);
+    
+
+    // Phrase 61: "biaya parkir" (56.03s - 56.81s)
+    tl.set('#cp-61', { display: 'inline-block', opacity: 1 }, 56.03);
+    tl.set('#cp-61', { display: 'none', opacity: 0 }, 56.81);
+    
+    tl.set('#w-61-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 56.03);
+    tl.set('#w-61-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 56.38);
+    
+    tl.set('#w-61-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 56.38);
+    tl.set('#w-61-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 56.81);
+    
+
+    // Phrase 62: "dua ribu" (56.81s - 57.30s)
+    tl.set('#cp-62', { display: 'inline-block', opacity: 1 }, 56.81);
+    tl.set('#cp-62', { display: 'none', opacity: 0 }, 57.30);
+    
+    tl.set('#w-62-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 56.81);
+    tl.set('#w-62-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 57.02);
+    
+    tl.set('#w-62-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 57.02);
+    tl.set('#w-62-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 57.30);
+    
+
+    // Phrase 63: "perak!" (57.30s - 57.94s)
+    tl.set('#cp-63', { display: 'inline-block', opacity: 1 }, 57.30);
+    tl.set('#cp-63', { display: 'none', opacity: 0 }, 57.94);
+    
+    tl.set('#w-63-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 57.30);
+    tl.set('#w-63-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 57.94);
+    
+
+    // Phrase 64: "Ritel modern" (57.94s - 58.71s)
+    tl.set('#cp-64', { display: 'inline-block', opacity: 1 }, 57.94);
+    tl.set('#cp-64', { display: 'none', opacity: 0 }, 58.71);
+    
+    tl.set('#w-64-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 57.94);
+    tl.set('#w-64-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 58.29);
+    
+    tl.set('#w-64-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 58.29);
+    tl.set('#w-64-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 58.71);
+    
+
+    // Phrase 65: "emang jualan" (58.71s - 59.48s)
+    tl.set('#cp-65', { display: 'inline-block', opacity: 1 }, 58.71);
+    tl.set('#cp-65', { display: 'none', opacity: 0 }, 59.48);
+    
+    tl.set('#w-65-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 58.71);
+    tl.set('#w-65-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 59.06);
+    
+    tl.set('#w-65-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 59.06);
+    tl.set('#w-65-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 59.48);
+    
+
+    // Phrase 66: "kenyamanan dingin" (59.48s - 60.60s)
+    tl.set('#cp-66', { display: 'inline-block', opacity: 1 }, 59.48);
+    tl.set('#cp-66', { display: 'none', opacity: 0 }, 60.60);
+    
+    tl.set('#w-66-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 59.48);
+    tl.set('#w-66-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 60.18);
+    
+    tl.set('#w-66-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 60.18);
+    tl.set('#w-66-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 60.60);
+    
+
+    // Phrase 67: "dan gengsi" (60.60s - 61.23s)
+    tl.set('#cp-67', { display: 'inline-block', opacity: 1 }, 60.60);
+    tl.set('#cp-67', { display: 'none', opacity: 0 }, 61.23);
+    
+    tl.set('#w-67-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 60.60);
+    tl.set('#w-67-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 60.81);
+    
+    tl.set('#w-67-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 60.81);
+    tl.set('#w-67-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 61.23);
+    
+
+    // Phrase 68: "sesaat..." (61.23s - 62.07s)
+    tl.set('#cp-68', { display: 'inline-block', opacity: 1 }, 61.23);
+    tl.set('#cp-68', { display: 'none', opacity: 0 }, 62.07);
+    
+    tl.set('#w-68-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 61.23);
+    tl.set('#w-68-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 62.07);
+    
+
+    // Phrase 69: "...tapi warung" (62.07s - 63.48s)
+    tl.set('#cp-69', { display: 'inline-block', opacity: 1 }, 62.07);
+    tl.set('#cp-69', { display: 'none', opacity: 0 }, 63.48);
+    
+    tl.set('#w-69-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 62.07);
+    tl.set('#w-69-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 62.95);
+    
+    tl.set('#w-69-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 62.95);
+    tl.set('#w-69-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 63.48);
+    
+
+    // Phrase 70: "kelontong jualan" (63.48s - 64.80s)
+    tl.set('#cp-70', { display: 'inline-block', opacity: 1 }, 63.48);
+    tl.set('#cp-70', { display: 'none', opacity: 0 }, 64.80);
+    
+    tl.set('#w-70-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 63.48);
+    tl.set('#w-70-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 64.27);
+    
+    tl.set('#w-70-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 64.27);
+    tl.set('#w-70-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 64.80);
+    
+
+    // Phrase 71: "relasi sosial" (64.80s - 65.86s)
+    tl.set('#cp-71', { display: 'inline-block', opacity: 1 }, 64.80);
+    tl.set('#cp-71', { display: 'none', opacity: 0 }, 65.86);
+    
+    tl.set('#w-71-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 64.80);
+    tl.set('#w-71-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 65.33);
+    
+    tl.set('#w-71-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 65.33);
+    tl.set('#w-71-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 65.86);
+    
+
+    // Phrase 72: "dan kebutuhan" (65.86s - 66.92s)
+    tl.set('#cp-72', { display: 'inline-block', opacity: 1 }, 65.86);
+    tl.set('#cp-72', { display: 'none', opacity: 0 }, 66.92);
+    
+    tl.set('#w-72-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 65.86);
+    tl.set('#w-72-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 66.12);
+    
+    tl.set('#w-72-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 66.12);
+    tl.set('#w-72-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 66.92);
+    
+
+    // Phrase 73: "nyata warga!" (66.92s - 68.15s)
+    tl.set('#cp-73', { display: 'inline-block', opacity: 1 }, 66.92);
+    tl.set('#cp-73', { display: 'none', opacity: 0 }, 68.15);
+    
+    tl.set('#w-73-0', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 66.92);
+    tl.set('#w-73-0', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 67.36);
+    
+    tl.set('#w-73-1', { color: '#FFB800', fontWeight: '900', scale: 1.06, textShadow: '0 0 14px rgba(255, 184, 0, 0.65)' }, 67.36);
+    tl.set('#w-73-1', { color: 'rgba(248, 250, 252, 0.88)', fontWeight: '800', scale: 1.0, textShadow: 'none' }, 68.15);
+    
+
+    // Window Expose for HyperFrames frame-by-frame puppeteer renderer
+    window.__totalDuration = 68.15;
+    window.__duration = 68.15;
+    window.__timelines = {};
+    window.__timelines["main"] = tl;
+    window.__timelines[0] = tl;
+    window.__gsapTimeline = tl;
+    window.__seekTimeline = function(timeSec) {
+      tl.seek(timeSec);
+    };
+    window.__renderFrame = (timeInSeconds) => {
+      tl.seek(timeInSeconds);
+    };
+  </script>
+</body>
+</html>

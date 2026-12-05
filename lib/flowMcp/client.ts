@@ -162,11 +162,15 @@ export class FlowMcpClient {
     project: string;
     scenes: string[];
     aspect_ratio?: '9:16' | '16:9' | '1:1';
+    references?: Array<{ image: string; name: string }>;
+    scene_references?: string[][];
   }): Promise<{ output_dir: string; jobs: FlowJobView[] }> {
     return this.callTool<{ output_dir: string; jobs: FlowJobView[] }>('agent', {
       project: args.project,
       scenes: args.scenes,
       aspect_ratio: args.aspect_ratio ?? '9:16',
+      ...(args.references?.length ? { references: args.references } : {}),
+      ...(args.scene_references?.length ? { scene_references: args.scene_references } : {}),
     });
   }
 

@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "historyId": "f143e4e4-c320-45e0-af0a-a08422417a80",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/scene-01.jpg": {
+      "hash": "ddbc701af02160f9be3db652fe5eb6b533b193565e7a0212c04a1e820d7aafcd",
+      "content": "/Users/beny/.cache/hyperframes/history/f143e4e4-c320-45e0-af0a-a08422417a80/blobs/dd/ddbc701af02160f9be3db652fe5eb6b533b193565e7a0212c04a1e820d7aafcd"
+    },
+    "assets/scene-11.jpg": {
+      "hash": "be3fe72d84c0ba52dcc027519d75bbdc0b5af68eb75255c101cdfc7f6f922eb8",
+      "content": "/Users/beny/.cache/hyperframes/history/f143e4e4-c320-45e0-af0a-a08422417a80/blobs/be/be3fe72d84c0ba52dcc027519d75bbdc0b5af68eb75255c101cdfc7f6f922eb8"
+    },
+    "assets/scene-13.jpg": {
+      "hash": "8a1626a36c435f437c36c705ca2a79fc11231e5a080321537cfa7a3f4873a44d",
+      "content": "/Users/beny/.cache/hyperframes/history/f143e4e4-c320-45e0-af0a-a08422417a80/blobs/8a/8a1626a36c435f437c36c705ca2a79fc11231e5a080321537cfa7a3f4873a44d"
+    },
+    "assets/scene-29.jpg": {
+      "hash": "ad33f3848ca412dc18bbbecadadb0e96a014dfe62d0a4bfd42fa563751f99117",
+      "content": "/Users/beny/.cache/hyperframes/history/f143e4e4-c320-45e0-af0a-a08422417a80/blobs/ad/ad33f3848ca412dc18bbbecadadb0e96a014dfe62d0a4bfd42fa563751f99117"
+    },
+    "assets/scene-30.jpg": {
+      "hash": "b3e6d031f0c76105e1e84739c10265c91526eca6e895b03804b6a50a95d54011",
+      "content": "/Users/beny/.cache/hyperframes/history/f143e4e4-c320-45e0-af0a-a08422417a80/blobs/b3/b3e6d031f0c76105e1e84739c10265c91526eca6e895b03804b6a50a95d54011"
+    },
+    "index.html": {
+      "hash": "47bd002290400383e85914573581645b26237e35bfa564bb11c2294522aa6a15",
+      "content": "/Users/beny/.cache/hyperframes/history/f143e4e4-c320-45e0-af0a-a08422417a80/blobs/47/47bd002290400383e85914573581645b26237e35bfa564bb11c2294522aa6a15"
+    },
+    "assets/scene-06.jpg": {
+      "hash": "2d7808e811b1ed93cf85d4b68833806096940fda73b6b4e9b1e5557b75d65d0f",
+      "content": "/Users/beny/.cache/hyperframes/history/f143e4e4-c320-45e0-af0a-a08422417a80/blobs/2d/2d7808e811b1ed93cf85d4b68833806096940fda73b6b4e9b1e5557b75d65d0f"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "84fc39f2-e720-4437-9ff9-9174e4defe0a",
+      "completedAt": 1795688699644,
+      "output": "/Users/beny/Documents/Project-self/Content-automation/hyperframes-workspace/reels-clip-01-gengsi-vs-mobil/raw-render.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

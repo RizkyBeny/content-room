@@ -1,0 +1,135 @@
+{
+  "projectId": "ngontrak-vs-kpr-reels",
+  "title": "POV: 10 Tahun Ngontrak vs KPR, Siapa yang Lebih Kaya?",
+  "hookText": "Sabtu pagi, jam empat lewat empat puluh. Lu berdiri di depan kontrakan nomor tujuh. Kunci kecil karatan di tangan, tiga kardus di belakang.",
+  "scenes": [
+    {
+      "shot": 1,
+      "segment": "Hook",
+      "voText": "Sabtu pagi, jam empat lewat empat puluh. Lu berdiri di depan kontrakan nomor tujuh. Kunci kecil karatan di tangan, tiga kardus di belakang.",
+      "sfx": "whoosh",
+      "characters": [
+        "Lu"
+      ],
+      "visualPrompt": "2D semi-realistic comic graphic novel noir style, gritty urban Indonesia atmosphere, warm amber vs cool slate shadows, vertical 9:16 portrait composition. A man in his early 30s stands firmly on cracked pavement in front of a weathered rented house numbered 7, holding a small rusty key, three cardboard boxes stacked behind him. Early morning light, muted colors, full-body shot, grounded, no fog at legs, no floating torso."
+    },
+    {
+      "shot": 2,
+      "segment": "Kontras",
+      "voText": "Dulu Fajar bilang, ngontrak itu cuma bayarin rumah orang.",
+      "sfx": "pop",
+      "characters": [
+        "Fajar"
+      ],
+      "visualPrompt": "2D semi-realistic comic graphic novel noir style, gritty urban Indonesia atmosphere, warm amber vs cool slate shadows, vertical 9:16 portrait composition. Fajar, a man in his late 30s wearing a neat office shirt, stands confidently on a modern apartment balcony, smirking while holding a coffee cup. Cool slate shadows dominate, knee-up shot, grounded on balcony floor, no fog at legs, no floating torso."
+    },
+    {
+      "shot": 3,
+      "segment": "Kontras",
+      "voText": "Sekarang Fajar punya rumah sidik jari. Tapi tabungannya tinggal dua koma sembilan juta. Sementara lu, yang ngontrak sepuluh tahun, punya investasi empat ratus enam puluh juta.",
+      "sfx": "cash",
+      "characters": [
+        "Lu",
+        "Fajar"
+      ],
+      "visualPrompt": "2D semi-realistic comic graphic novel noir style, gritty urban Indonesia atmosphere, warm amber vs cool slate shadows, vertical 9:16 portrait composition. Split composition: on the left, Fajar stands proudly in front of a new minimalist house with a fingerprint scanner on the door, but his wallet looks thin; on the right, Lu stands calmly holding a investment portfolio statement showing a large number. Both full-body, grounded on pavement, no fog at legs, no floating torso."
+    },
+    {
+      "shot": 4,
+      "segment": "Konflik",
+      "voText": "Sepuluh tahun disiplin investasi. Setiap bulan, lu sisihkan dua juta.",
+      "sfx": "none",
+      "characters": [
+        "Lu"
+      ],
+      "visualPrompt": "2D semi-realistic comic graphic novel noir style, gritty urban Indonesia atmosphere, warm amber vs cool slate shadows, vertical 9:16 portrait composition. Lu sits at a simple wooden desk in a modest rented room, carefully writing in a financial journal, with a calculator and stacks of coins. Warm amber light from a desk lamp, knee-up shot, grounded on floor, no fog at legs, no floating torso."
+    },
+    {
+      "shot": 5,
+      "segment": "Konflik",
+      "voText": "Saat pasar saham anjlok merah, Fajar nyindir di pantry kantor.",
+      "sfx": "whoosh",
+      "characters": [
+        "Fajar"
+      ],
+      "visualPrompt": "2D semi-realistic comic graphic novel noir style, gritty urban Indonesia atmosphere, warm amber vs cool slate shadows, vertical 9:16 portrait composition. Fajar leans against a office pantry counter, smirking sarcastically while pointing at a smartphone showing a red stock chart. Cool slate shadows, knee-up shot, grounded on floor, no fog at legs, no floating torso."
+    },
+    {
+      "shot": 6,
+      "segment": "Konflik",
+      "voText": "Tapi lu tenang. Karena lu punya dana darurat.",
+      "sfx": "pop",
+      "characters": [
+        "Lu"
+      ],
+      "visualPrompt": "2D semi-realistic comic graphic novel noir style, gritty urban Indonesia atmosphere, warm amber vs cool slate shadows, vertical 9:16 portrait composition. Lu stands calmly in a small but tidy room, holding a emergency fund savings book with a slight smile. Warm amber light, full-body shot, grounded on floor, no fog at legs, no floating torso."
+    },
+    {
+      "shot": 7,
+      "segment": "Konflik",
+      "voText": "Lu tetap tenang. Karena lu tahu, ini bagian dari rencana.",
+      "sfx": "none",
+      "characters": [
+        "Lu"
+      ],
+      "visualPrompt": "2D semi-realistic comic graphic novel noir style, gritty urban Indonesia atmosphere, warm amber vs cool slate shadows, vertical 9:16 portrait composition. Lu stands by a window, looking out thoughtfully, holding a cup of tea. Soft morning light, knee-up shot, grounded on floor, no fog at legs, no floating torso."
+    },
+    {
+      "shot": 8,
+      "segment": "Payoff",
+      "voText": "Efek compounding membalikkan keadaan.",
+      "sfx": "cash",
+      "characters": [],
+      "visualPrompt": "2D semi-realistic comic graphic novel noir style, gritty urban Indonesia atmosphere, warm amber vs cool slate shadows, vertical 9:16 portrait composition. A dramatic visual of a growing stack of gold coins and a upward-trending graph, with a glowing effect. No characters, focus on the coins and graph, grounded on a wooden table, no fog, no floating objects."
+    },
+    {
+      "shot": 9,
+      "segment": "Payoff",
+      "voText": "Hari terakhir di kontrakan nomor tujuh. Lu pindah ke rumah baru impian.",
+      "sfx": "whoosh",
+      "characters": [
+        "Lu"
+      ],
+      "visualPrompt": "2D semi-realistic comic graphic novel noir style, gritty urban Indonesia atmosphere, warm amber vs cool slate shadows, vertical 9:16 portrait composition. Lu stands in front of a beautiful new house, holding a key, with a moving truck behind him. Warm sunset light, full-body shot, grounded on pavement, no fog at legs, no floating torso."
+    },
+    {
+      "shot": 10,
+      "segment": "Payoff",
+      "voText": "DP besar. Tanpa stres.",
+      "sfx": "cash",
+      "characters": [
+        "Lu"
+      ],
+      "visualPrompt": "2D semi-realistic comic graphic novel noir style, gritty urban Indonesia atmosphere, warm amber vs cool slate shadows, vertical 9:16 portrait composition. Close-up of Lu's hand holding a house key with a tag that says 'DP 50%', with a relieved smile visible in the background. Warm amber light, knee-up shot, grounded on floor, no fog at legs, no floating torso."
+    },
+    {
+      "shot": 11,
+      "segment": "Payoff",
+      "voText": "Kunci karatan itu, kini disimpan di laci.",
+      "sfx": "pop",
+      "characters": [],
+      "visualPrompt": "2D semi-realistic comic graphic novel noir style, gritty urban Indonesia atmosphere, warm amber vs cool slate shadows, vertical 9:16 portrait composition. A rusty key lies inside a wooden drawer, next to a old photo of the rented house. Soft light, no characters, grounded on drawer bottom, no fog, no floating objects."
+    },
+    {
+      "shot": 12,
+      "segment": "CTA",
+      "voText": "Keputusan terbaik gak selalu terlihat hebat di awal.",
+      "sfx": "none",
+      "characters": [
+        "Lu"
+      ],
+      "visualPrompt": "2D semi-realistic comic graphic novel noir style, gritty urban Indonesia atmosphere, warm amber vs cool slate shadows, vertical 9:16 portrait composition. Lu stands confidently on the porch of his new home, looking back at the camera with a wise expression. Warm amber light, full-body shot, grounded on pavement, no fog at legs, no floating torso."
+    },
+    {
+      "shot": 13,
+      "segment": "CTA",
+      "voText": "Lu tim ngontrak dulu atau tim langsung KPR? Komen di bawah.",
+      "sfx": "pop",
+      "characters": [
+        "Lu",
+        "Fajar"
+      ],
+      "visualPrompt": "2D semi-realistic comic graphic novel noir style, gritty urban Indonesia atmosphere, warm amber vs cool slate shadows, vertical 9:16 portrait composition. Split screen: Lu on the left giving a thumbs up, Fajar on the right looking thoughtful. Both standing on pavement, full-body, no fog at legs, no floating torso."
+    }
+  ]
+}
